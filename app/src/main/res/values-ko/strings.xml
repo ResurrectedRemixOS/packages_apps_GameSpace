@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">더블 탭으로 절전 모드 전환 끄기</string>
+    <string name="double_tap_to_sleep_summary">게임 중 상태 표시줄 더블 탭으로 절전 모드 전환을 끕니다</string>
+    <string name="incoming_call">수신 전화…</string>
+    <string name="crosshair_settings_title">사용자 지정 조준선</string>
+    <string name="crosshair_settings_summary">화면 중앙에 사용자 지정 조준선을 표시합니다</string>
+    <string name="tile_crosshair">조준선</string>
+    <string name="crosshair_style_title">조준선 스타일</string>
+    <string name="crosshair_style_entry">스타일 %1$d</string>
+    <string name="crosshair_color_title">조준선 색상</string>
+    <string name="crosshair_color_green">"녹색"</string>
+    <string name="crosshair_color_red">"빨간색"</string>
+    <string name="crosshair_color_cyan">"녹청색"</string>
+    <string name="crosshair_color_yellow">"노란색"</string>
+    <string name="crosshair_color_white">"흰색"</string>
+    <string name="crosshair_color_blue">"파란색"</string>
+    <string name="crosshair_size_title">"크기"</string>
+    <string name="crosshair_opacity_title">불투명도</string>
+    <string name="crosshair_offset_x_title">X 오프셋</string>
+    <string name="crosshair_offset_y_title">Y 오프셋</string>
+    <string name="crosshair_reset_position_title">위치 초기화</string>
+    <string name="music_player_enabled_title">게임 내 음악 컨트롤러</string>
+    <string name="music_player_enabled_summary">플로팅 사이드바에 전체 미디어 재생 컨트롤을 표시합니다</string>
+    <string name="no_music_playing">재생 중인 음악 없음</string>
+    <string name="tap_to_play">탭하여 재생 시작</string>
+</resources>

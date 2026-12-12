@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="panel_gauge_fps_unit">fps</string>
+    <string name="panel_gauge_battery">"ბატარეა"</string>
+    <string name="panel_gauge_temp">ტემპ.</string>
+    <string name="panel_auto_brightness">სიკაშკაშის თვითმორგება</string>
+    <string name="game_driver_summary">%1$s დრაივერი</string>
+    <string name="icon_idle_opacity_summary">რამდენად ჩანს კიდის ჩანართი თამაშის დროს</string>
+</resources>

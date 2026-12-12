@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"گیمز"</string>
+    <string name="settings_tab_settings">"ترتیبات"</string>
+    <string name="settings_options_subtitle">ہر سیشن کو بہترین محسوس کروائیں۔</string>
+    <string name="settings_crosshair_subtitle">اپنا ریٹیکل منتخب کریں۔ اپنا نشانہ باریک کریں۔</string>
+    <string name="settings_notifications">کالز اور اطلاعات</string>
+    <string name="settings_display">ڈسپلے اور اشارے</string>
+    <string name="settings_sidebar">سائڈ بار</string>
+    <string name="library_empty_title">کھیل کے لیے جگہ بنائیں</string>
+    <string name="library_empty_summary">کارکردگی اور گیم کے اندر کنٹرولز کے انتظام کے لیے ایک گیم شامل کریں۔</string>
+    <string name="library_hero_title">آپ کے لیے تیار ہے</string>
+    <string name="library_hero_summary">آپ کی گیمز اور ان کی ترتیبات، سب ایک جگہ پر۔</string>
+    <string name="game_options_title">گیم کے اختیارات</string>
+    <string name="game_remove_title">گیم ہٹائیں</string>
+    <string name="game_remove_message">کیا %1$s کو آپ کی لائبریری سے ہٹانا ہے؟</string>
+    <string name="game_remove_action">ہٹائیں</string>
+    <string name="game_launch_unavailable">یہ گیم اس وقت شروع نہیں ہو سکتی۔</string>
+    <string name="game_driver_default">"ڈیفالٹ"</string>
+    <string name="game_driver_native">"اصل"</string>
+    <string name="app_picker_search">"ایپس تلاش کریں"</string>
+    <string name="app_picker_empty">دکھانے کے لیے کوئی ایپ نہیں</string>
+    <string name="app_picker_no_results">"کوئی مماثل ایپ نہیں ہے"</string>
+    <string name="app_picker_load_error">آپ کی ایپس لوڈ نہیں ہو سکیں</string>
+    <string name="action_retry">"دوبارہ کوشش کریں"</string>
+    <string name="action_back">"پیچھے"</string>
+    <string name="search_clear">"تلاش صاف کریں"</string>
+    <string name="crosshair_preview">کراس ہیئر کا پیش نظارہ</string>
+    <string name="crosshair_appearance">"ہیئت"</string>
+    <string name="crosshair_position">مقام</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

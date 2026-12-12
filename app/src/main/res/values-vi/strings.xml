@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Tắt chạm đúp để ngủ</string>
+    <string name="double_tap_to_sleep_summary">Tắt chạm đúp thanh trạng thái để ngủ khi đang chơi</string>
+    <string name="incoming_call">Cuộc gọi đến…</string>
+    <string name="crosshair_settings_title">Tâm ngắm tùy chỉnh</string>
+    <string name="crosshair_settings_summary">Hiện lớp phủ tâm ngắm tùy chỉnh ở giữa màn hình</string>
+    <string name="tile_crosshair">Tâm ngắm</string>
+    <string name="crosshair_style_title">Kiểu tâm ngắm</string>
+    <string name="crosshair_style_entry">Kiểu %1$d</string>
+    <string name="crosshair_color_title">Màu tâm ngắm</string>
+    <string name="crosshair_color_green">"Xanh lục"</string>
+    <string name="crosshair_color_red">"Đỏ"</string>
+    <string name="crosshair_color_cyan">"Lục lam"</string>
+    <string name="crosshair_color_yellow">"Vàng"</string>
+    <string name="crosshair_color_white">"Trắng"</string>
+    <string name="crosshair_color_blue">"Lam"</string>
+    <string name="crosshair_size_title">"Kích thước"</string>
+    <string name="crosshair_opacity_title">Độ mờ</string>
+    <string name="crosshair_offset_x_title">Lệch X</string>
+    <string name="crosshair_offset_y_title">Lệch Y</string>
+    <string name="crosshair_reset_position_title">Đặt lại vị trí</string>
+    <string name="music_player_enabled_title">Điều khiển nhạc trong trò chơi</string>
+    <string name="music_player_enabled_summary">Hiện điều khiển phát nhạc chung bên trong thanh bên nổi</string>
+    <string name="no_music_playing">Không có nhạc đang phát</string>
+    <string name="tap_to_play">Chạm để bắt đầu phát</string>
+</resources>

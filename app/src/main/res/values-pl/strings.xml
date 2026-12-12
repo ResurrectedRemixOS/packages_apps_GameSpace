@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Wyłącz podwójne stuknięcie, by uśpić</string>
+    <string name="double_tap_to_sleep_summary">Wyłącz uśpienie przez podwójne stuknięcie paska stanu podczas gry</string>
+    <string name="incoming_call">Połączenie przychodzące…</string>
+    <string name="crosshair_settings_title">Własny celownik</string>
+    <string name="crosshair_settings_summary">Pokaż na ekranie niestandardowe nakładki celownika na środku</string>
+    <string name="tile_crosshair">Celownik</string>
+    <string name="crosshair_style_title">Styl celownika</string>
+    <string name="crosshair_style_entry">Styl %1$d</string>
+    <string name="crosshair_color_title">Kolor celownika</string>
+    <string name="crosshair_color_green">"Zielony"</string>
+    <string name="crosshair_color_red">"Czerwony"</string>
+    <string name="crosshair_color_cyan">"Cyjan"</string>
+    <string name="crosshair_color_yellow">"Żółty"</string>
+    <string name="crosshair_color_white">"Biały"</string>
+    <string name="crosshair_color_blue">"Niebieski"</string>
+    <string name="crosshair_size_title">"Rozmiar"</string>
+    <string name="crosshair_opacity_title">Krycie</string>
+    <string name="crosshair_offset_x_title">Przesunięcie X</string>
+    <string name="crosshair_offset_y_title">Przesunięcie Y</string>
+    <string name="crosshair_reset_position_title">Zresetuj pozycję</string>
+    <string name="music_player_enabled_title">Sterownik muzyki w grze</string>
+    <string name="music_player_enabled_summary">Pokazuj globalne sterowanie odtwarzaniem multimediów w pływającym pasku bocznym</string>
+    <string name="no_music_playing">Nic nie jest odtwarzane</string>
+    <string name="tap_to_play">Stuknij, aby rozpocząć odtwarzanie</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Spiele"</string>
+    <string name="settings_tab_settings">"Einstellungen"</string>
+    <string name="settings_options_subtitle">Mach jede Sitzung richtig gut.</string>
+    <string name="settings_crosshair_subtitle">Wähle dein Fadenkreuz. Feinjustiere dein Zielen.</string>
+    <string name="settings_notifications">Anrufe und Benachrichtigungen</string>
+    <string name="settings_display">Anzeige und Gesten</string>
+    <string name="settings_sidebar">Seitenleiste</string>
+    <string name="library_empty_title">Platz zum Spielen schaffen</string>
+    <string name="library_empty_summary">Füge ein Spiel hinzu, um seine Leistung und die Steuerung im Spiel zu verwalten.</string>
+    <string name="library_hero_title">Bereit, wenn du es bist</string>
+    <string name="library_hero_summary">Deine Spiele und ihre Einstellungen, alles an einem Ort.</string>
+    <string name="game_options_title">Spieloptionen</string>
+    <string name="game_remove_title">Spiel entfernen</string>
+    <string name="game_remove_message">%1$s aus deiner Bibliothek entfernen?</string>
+    <string name="game_remove_action">Entfernen</string>
+    <string name="game_launch_unavailable">Dieses Spiel kann gerade nicht gestartet werden.</string>
+    <string name="game_driver_default">"Standard"</string>
+    <string name="game_driver_native">"Nativ"</string>
+    <string name="app_picker_search">"Apps finden"</string>
+    <string name="app_picker_empty">Keine Apps zum Anzeigen</string>
+    <string name="app_picker_no_results">"Keine passenden Apps"</string>
+    <string name="app_picker_load_error">Deine Apps konnten nicht geladen werden</string>
+    <string name="action_retry">"Noch einmal versuchen"</string>
+    <string name="action_back">"Zurück"</string>
+    <string name="search_clear">"Suche zurücksetzen"</string>
+    <string name="crosshair_preview">Vorschau des Fadenkreuzes</string>
+    <string name="crosshair_appearance">"Darstellung"</string>
+    <string name="crosshair_position">Position</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

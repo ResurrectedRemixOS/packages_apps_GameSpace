@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_search_title">Serĉi</string>
+    <string name="ringer_mode_vibrate">Vibri</string>
+    <string name="save">Konservi</string>
+    <string name="tile_settings">Agordoj</string>
+    <string name="tile_location">Loko</string>
+    <string name="tile_mic_privacy">Mikrofono</string>
+    <string name="tile_screenshot">Ekrankopio</string>
+</resources>

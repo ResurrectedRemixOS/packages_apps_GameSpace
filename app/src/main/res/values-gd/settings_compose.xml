@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">Geamannan</string>
+    <string name="settings_tab_settings">Roghainnean</string>
+    <string name="game_driver_default">Bun-roghainn</string>
+    <string name="game_driver_native">Tùsail</string>
+    <string name="app_picker_search">Lorg aplacaidean</string>
+    <string name="action_retry">Feuch ris a‑rithist</string>
+    <string name="action_back">Air ais</string>
+    <string name="search_clear">Falamhaich an lorg</string>
+</resources>

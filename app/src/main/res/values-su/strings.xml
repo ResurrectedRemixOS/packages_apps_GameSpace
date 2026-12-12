@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="tile_settings">Sétingan</string>
+    <string name="tile_location">Lokasi</string>
+    <string name="tile_camera_privacy">Kaméra</string>
+    <string name="tile_mic_privacy">Mikrofon</string>
+</resources>

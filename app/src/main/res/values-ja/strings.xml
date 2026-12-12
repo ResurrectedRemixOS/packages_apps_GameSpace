@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">ダブルタップでスリープを無効にする</string>
+    <string name="double_tap_to_sleep_summary">ゲーム中はステータスバーのダブルタップでスリープしないようにします</string>
+    <string name="incoming_call">着信中…</string>
+    <string name="crosshair_settings_title">カスタム照準</string>
+    <string name="crosshair_settings_summary">画面中央に独自の照準オーバーレイを表示します</string>
+    <string name="tile_crosshair">照準</string>
+    <string name="crosshair_style_title">照準のスタイル</string>
+    <string name="crosshair_style_entry">スタイル %1$d</string>
+    <string name="crosshair_color_title">照準の色</string>
+    <string name="crosshair_color_green">"緑"</string>
+    <string name="crosshair_color_red">"赤"</string>
+    <string name="crosshair_color_cyan">"シアン"</string>
+    <string name="crosshair_color_yellow">"黄"</string>
+    <string name="crosshair_color_white">"白"</string>
+    <string name="crosshair_color_blue">"青"</string>
+    <string name="crosshair_size_title">"サイズ"</string>
+    <string name="crosshair_opacity_title">不透明度</string>
+    <string name="crosshair_offset_x_title">X オフセット</string>
+    <string name="crosshair_offset_y_title">Y オフセット</string>
+    <string name="crosshair_reset_position_title">位置をリセット</string>
+    <string name="music_player_enabled_title">ゲーム内の音楽コントローラー</string>
+    <string name="music_player_enabled_summary">フローティングサイドバー内にメディア再生の操作を表示します</string>
+    <string name="no_music_playing">再生中の音楽はありません</string>
+    <string name="tap_to_play">タップして再生を開始</string>
+</resources>

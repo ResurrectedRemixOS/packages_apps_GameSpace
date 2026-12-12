@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Hry"</string>
+    <string name="settings_tab_settings">"Nastavení"</string>
+    <string name="settings_options_subtitle">Ať každá relace působí správně.</string>
+    <string name="settings_crosshair_subtitle">Vyber si zaměřovač. Doladit můžeš mířidlo.</string>
+    <string name="settings_notifications">Hovory a oznámení</string>
+    <string name="settings_display">Displej a gesta</string>
+    <string name="settings_sidebar">Postranní panel</string>
+    <string name="library_empty_title">Udělej místo pro hraní</string>
+    <string name="library_empty_summary">Přidej hru a spravuj její výkon a ovládání ve hře.</string>
+    <string name="library_hero_title">Připraveno, až budeš chtít</string>
+    <string name="library_hero_summary">Tvoje hry a jejich nastavení, vše na jednom místě.</string>
+    <string name="game_options_title">Možnosti hry</string>
+    <string name="game_remove_title">Odebrat hru</string>
+    <string name="game_remove_message">Odebrat %1$s z knihovny?</string>
+    <string name="game_remove_action">Odstranit</string>
+    <string name="game_launch_unavailable">Tuto hru teď nelze spustit.</string>
+    <string name="game_driver_default">"Výchozí"</string>
+    <string name="game_driver_native">"Nativní"</string>
+    <string name="app_picker_search">"Hledat v aplikacích"</string>
+    <string name="app_picker_empty">Žádné aplikace k zobrazení</string>
+    <string name="app_picker_no_results">"Žádné odpovídající aplikace"</string>
+    <string name="app_picker_load_error">Aplikace se nepodařilo načíst</string>
+    <string name="action_retry">"Zkusit znovu"</string>
+    <string name="action_back">"Zpět"</string>
+    <string name="search_clear">"Vymazat vyhledávání"</string>
+    <string name="crosshair_preview">Náhled zaměřovače</string>
+    <string name="crosshair_appearance">"Vzhled"</string>
+    <string name="crosshair_position">Pozice</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

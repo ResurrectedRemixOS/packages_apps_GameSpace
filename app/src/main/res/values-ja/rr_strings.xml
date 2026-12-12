@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="panel_gauge_fps_unit">fps</string>
+    <string name="panel_gauge_battery">"バッテリー"</string>
+    <string name="panel_gauge_temp">温度</string>
+    <string name="panel_auto_brightness">明るさの自動調節</string>
+    <string name="game_driver_summary">%1$s ドライバー</string>
+    <string name="icon_idle_opacity_summary">ゲーム中にエッジタブを表示する度合い</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"თამაშები"</string>
+    <string name="settings_tab_settings">"პარამეტრები"</string>
+    <string name="settings_options_subtitle">გახადეთ ყველა სესია სწორად შეგრძნებული.</string>
+    <string name="settings_crosshair_subtitle">აირჩიეთ სამიზნე. დაარეგულირეთ დამიზნება.</string>
+    <string name="settings_notifications">ზარები და შეტყობინებები</string>
+    <string name="settings_display">ეკრანი და ჟესტები</string>
+    <string name="settings_sidebar">გვერდითი პანელი</string>
+    <string name="library_empty_title">ადგილი სათამაშოდ</string>
+    <string name="library_empty_summary">დაამატეთ თამაში, რომ მართოთ მისი მუშაობა და თამაშში მართვის პარამეტრები.</string>
+    <string name="library_hero_title">მზად ხართ, როცა გსურთ</string>
+    <string name="library_hero_summary">თქვენი თამაშები და მათი პარამეტრები ერთ ადგილას.</string>
+    <string name="game_options_title">თამაშის პარამეტრები</string>
+    <string name="game_remove_title">თამაშის წაშლა</string>
+    <string name="game_remove_message">წაიშალოს %1$s თქვენი ბიბლიოთეკიდან?</string>
+    <string name="game_remove_action">წაშლა</string>
+    <string name="game_launch_unavailable">ამ თამაშის გაშვება ახლა შეუძლებელია.</string>
+    <string name="game_driver_default">"ნაგულისხმევი"</string>
+    <string name="game_driver_native">"მკვიდრი"</string>
+    <string name="app_picker_search">"აპების ძიება"</string>
+    <string name="app_picker_empty">საჩვენებელი აპები არ არის</string>
+    <string name="app_picker_no_results">"შესატყვისი აპები არ არის"</string>
+    <string name="app_picker_load_error">თქვენი აპების ჩატვირთვა ვერ მოხერხდა</string>
+    <string name="action_retry">"ხელახლა ცდა"</string>
+    <string name="action_back">"უკან"</string>
+    <string name="search_clear">"ძიების გასუფთავება"</string>
+    <string name="crosshair_preview">სამიზნის გადახედვა</string>
+    <string name="crosshair_appearance">"იერსახე"</string>
+    <string name="crosshair_position">მდებარეობა</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

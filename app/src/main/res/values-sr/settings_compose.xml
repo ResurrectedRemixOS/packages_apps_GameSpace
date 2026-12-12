@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Игре"</string>
+    <string name="settings_tab_settings">"Подешавања"</string>
+    <string name="settings_options_subtitle">Нека свака сесија буде правилна.</string>
+    <string name="settings_crosshair_subtitle">Изаберите нишан. Подесите циљање.</string>
+    <string name="settings_notifications">Позиви и обавештења</string>
+    <string name="settings_display">Приказ и покрети</string>
+    <string name="settings_sidebar">Бочна трака</string>
+    <string name="library_empty_title">Направите простор за игру</string>
+    <string name="library_empty_summary">Додајте игру да бисте управљали њеним перформансама и контролама у игри.</string>
+    <string name="library_hero_title">Спремно кад сте ви</string>
+    <string name="library_hero_summary">Ваше игре и њихова подешавања, на једном месту.</string>
+    <string name="game_options_title">Опције игре</string>
+    <string name="game_remove_title">Уклони игру</string>
+    <string name="game_remove_action">Уклони</string>
+    <string name="game_launch_unavailable">Ова игра се тренутно не може покренути.</string>
+    <string name="game_driver_default">"Подразумевано"</string>
+    <string name="game_driver_native">"Изворни"</string>
+    <string name="app_picker_search">"Претражите апликације"</string>
+    <string name="app_picker_empty">Нема апликација за приказ</string>
+    <string name="app_picker_no_results">"Нема апликација које се подударају"</string>
+    <string name="app_picker_load_error">Не могу да учитам ваше апликације</string>
+    <string name="action_retry">"Пробај поново"</string>
+    <string name="action_back">"Назад"</string>
+    <string name="search_clear">"Брисање претраге"</string>
+    <string name="crosshair_preview">Преглед нишана</string>
+    <string name="crosshair_appearance">"Изглед"</string>
+    <string name="crosshair_position">Pozicija</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

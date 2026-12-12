@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">Games</string>
+    <string name="settings_tab_settings">"Instellingen"</string>
+    <string name="settings_options_subtitle">Zorg dat elke sessie goed voelt.</string>
+    <string name="settings_crosshair_subtitle">Kies je richtpunt. Stel je mikpunt fijn af.</string>
+    <string name="settings_notifications">Gesprekken en meldingen</string>
+    <string name="settings_display">Scherm en gebaren</string>
+    <string name="settings_sidebar">Zijbalk</string>
+    <string name="library_empty_title">Ruimte maken om te spelen</string>
+    <string name="library_empty_summary">Voeg een game toe om de prestaties en in-gamebediening te beheren.</string>
+    <string name="library_hero_title">Klaar wanneer jij dat bent</string>
+    <string name="library_hero_summary">Je games en hun instellingen, allemaal op één plek.</string>
+    <string name="game_options_title">Gameopties</string>
+    <string name="game_remove_title">Game verwijderen</string>
+    <string name="game_remove_message">%1$s uit je bibliotheek verwijderen?</string>
+    <string name="game_remove_action">Verwijderen</string>
+    <string name="game_launch_unavailable">Deze game kan nu niet worden gestart.</string>
+    <string name="game_driver_default">"Standaard"</string>
+    <string name="game_driver_native">"Systeemeigen"</string>
+    <string name="app_picker_search">"Apps zoeken"</string>
+    <string name="app_picker_empty">Geen apps om te tonen</string>
+    <string name="app_picker_no_results">"Geen overeenkomende apps"</string>
+    <string name="app_picker_load_error">Je apps konden niet worden geladen</string>
+    <string name="action_retry">"Opnieuw proberen"</string>
+    <string name="action_back">"Terug"</string>
+    <string name="search_clear">"Zoekopdracht wissen"</string>
+    <string name="crosshair_preview">Voorbeeld van richtpunt</string>
+    <string name="crosshair_appearance">"Weergave"</string>
+    <string name="crosshair_position">Positie</string>
+    <string name="settings_value_dp">%1$d dp</string>
+    <plurals name="library_game_count">
+        <item quantity="one">%d game</item>
+        <item quantity="other">%d games</item>
+    </plurals>
+    <plurals name="quick_start_app_count">
+        <item quantity="one">%d app geselecteerd</item>
+        <item quantity="other">%d apps geselecteerd</item>
+    </plurals>
+</resources>

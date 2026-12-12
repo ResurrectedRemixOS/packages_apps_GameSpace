@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Игри"</string>
+    <string name="settings_tab_settings">"Настройки"</string>
+    <string name="settings_options_subtitle">Направи всяка сесия да се усеща правилно.</string>
+    <string name="settings_crosshair_subtitle">Избери прицела си. Настрой прицелването си.</string>
+    <string name="settings_notifications">Обаждания и известия</string>
+    <string name="settings_display">Дисплей и жестове</string>
+    <string name="settings_sidebar">Страничен панел</string>
+    <string name="library_empty_title">Освободи място за игра</string>
+    <string name="library_empty_summary">Добави игра, за да управляваш нейната производителност и контролите в играта.</string>
+    <string name="library_hero_title">Готово, когато си готов</string>
+    <string name="library_hero_summary">Игрите ти и техните настройки, всичко на едно място.</string>
+    <string name="game_options_title">Опции за играта</string>
+    <string name="game_remove_title">Премахни играта</string>
+    <string name="game_remove_message">Да се премахне ли %1$s от библиотеката ти?</string>
+    <string name="game_remove_action">Премахване</string>
+    <string name="game_launch_unavailable">Тази игра не може да се стартира в момента.</string>
+    <string name="game_driver_default">"По подразбиране"</string>
+    <string name="game_driver_native">"Стандартни процеси"</string>
+    <string name="app_picker_search">"Търсене в приложенията"</string>
+    <string name="app_picker_empty">Няма приложения за показване</string>
+    <string name="app_picker_no_results">"Няма съответстващи приложения"</string>
+    <string name="app_picker_load_error">Приложенията ти не можаха да се заредят</string>
+    <string name="action_retry">"Нов опит"</string>
+    <string name="action_back">"Назад"</string>
+    <string name="search_clear">"Изчистване на търсенето"</string>
+    <string name="crosshair_preview">Преглед на прицела</string>
+    <string name="crosshair_appearance">"Облик"</string>
+    <string name="crosshair_position">Позиция</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

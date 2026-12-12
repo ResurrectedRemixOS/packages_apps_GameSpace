@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Žaidimai"</string>
+    <string name="settings_tab_settings">"Nustatymai"</string>
+    <string name="settings_options_subtitle">Kad kiekvienas seansas jaustųsi tinkamai.</string>
+    <string name="settings_crosshair_subtitle">Pasirinkite taikiklį. Tiksliai sureguliuokite taikymą.</string>
+    <string name="settings_notifications">Skambučiai ir pranešimai</string>
+    <string name="settings_display">Ekranas ir gestai</string>
+    <string name="settings_sidebar">Šoninė juosta</string>
+    <string name="library_empty_title">Sukurkite vietos žaidimui</string>
+    <string name="library_empty_summary">Pridėkite žaidimą, kad tvarkytumėte jo našumą ir valdiklius žaidimo metu.</string>
+    <string name="library_hero_title">Pasiruošę, kai jūs</string>
+    <string name="library_hero_summary">Jūsų žaidimai ir jų nustatymai vienoje vietoje.</string>
+    <string name="game_options_title">Žaidimo parinktys</string>
+    <string name="game_remove_title">Pašalinti žaidimą</string>
+    <string name="game_remove_message">Pašalinti %1$s iš bibliotekos?</string>
+    <string name="game_remove_action">Pašalinti</string>
+    <string name="game_launch_unavailable">Šio žaidimo dabar paleisti negalima.</string>
+    <string name="game_driver_default">"Numatytasis"</string>
+    <string name="game_driver_native">"Savasis"</string>
+    <string name="app_picker_search">"Paieškos programos"</string>
+    <string name="app_picker_empty">Nėra programų</string>
+    <string name="app_picker_no_results">"Nėra jokių atitinkančių programų"</string>
+    <string name="app_picker_load_error">Nepavyko įkelti programų</string>
+    <string name="action_retry">"Bandyti dar kartą"</string>
+    <string name="action_back">"Atgal"</string>
+    <string name="search_clear">"Išvalyti paiešką"</string>
+    <string name="crosshair_preview">Taikiklio peržiūra</string>
+    <string name="crosshair_appearance">"Išvaizda"</string>
+    <string name="crosshair_position">Padėtis</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

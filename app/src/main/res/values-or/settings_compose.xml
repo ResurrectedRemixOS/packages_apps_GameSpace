@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"ଗେମ୍‌"</string>
+    <string name="settings_tab_settings">"ସେଟିଂସ"</string>
+    <string name="settings_options_subtitle">ପ୍ରତ୍ୟେକ ସେସନ୍ ଠିକ୍ ଲାଗେ, ସେଥିପାଇଁ କରନ୍ତୁ।</string>
+    <string name="settings_crosshair_subtitle">ଆପଣଙ୍କ ରେଟିକଲ ବାଛନ୍ତୁ। ଲକ୍ଷ୍ୟ ସୂକ୍ଷ୍ମ ଭାବେ ସଜାନ୍ତୁ।</string>
+    <string name="settings_notifications">କଲ୍ ଓ ବିଜ୍ଞପ୍ତି</string>
+    <string name="settings_display">ଡିସ୍‌ପ୍ଲେ ଓ ଅଙ୍ଗଭଙ୍ଗୀ</string>
+    <string name="settings_sidebar">ସାଇଡବାର</string>
+    <string name="library_empty_title">ଖେଳ ପାଇଁ ଜାଗା କରନ୍ତୁ</string>
+    <string name="library_empty_summary">ଏହାର କାର୍ଯ୍ୟକ୍ଷମତା ଓ ଇନ-ଗେମ୍ ନିୟନ୍ତ୍ରଣ ପରିଚାଳନା ପାଇଁ ଏକ ଗେମ୍ ଯୋଗ କରନ୍ତୁ।</string>
+    <string name="library_hero_title">ଆପଣ ପ୍ରସ୍ତୁତ ହେଲେ ସବୁ ଠିକ୍ ଅଛି</string>
+    <string name="library_hero_summary">ଆପଣଙ୍କ ଗେମ୍ ଓ ସେମାନଙ୍କ ସେଟିଂସ, ସବୁ ଗୋଟିଏ ସ୍ଥାନରେ।</string>
+    <string name="game_options_title">ଗେମ୍ ବିକଳ୍ପ</string>
+    <string name="game_remove_title">ଗେମ କାଢ଼ି ଦିଅନ୍ତୁ</string>
+    <string name="game_remove_message">ଆପଣଙ୍କ ଲାଇବ୍ରେରୀରୁ %1$s କାଢ଼ିବେ?</string>
+    <string name="game_remove_action">କାଢ଼ନ୍ତୁ</string>
+    <string name="game_launch_unavailable">ଏହି ଗେମ୍ ଏବେ ଆରମ୍ଭ ହୋଇପାରିବ ନାହିଁ।</string>
+    <string name="game_driver_default">"ଡିଫଲ୍ଟ"</string>
+    <string name="game_driver_native">"ମୂଳ"</string>
+    <string name="app_picker_search">"ଆପ ସର୍ଚ୍ଚ କରନ୍ତୁ"</string>
+    <string name="app_picker_empty">କୌଣସି ଆପ୍ ଦେଖାଯାଉନାହିଁ</string>
+    <string name="app_picker_no_results">"ମେଳ ହେଉଥିବା ଆପ୍ସ ନାହିଁ"</string>
+    <string name="app_picker_load_error">ଆପଗୁଡ଼ିକ ଲୋଡ୍ ହୋଇପାରିଲା ନାହିଁ</string>
+    <string name="action_retry">"ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ"</string>
+    <string name="action_back">"ପଛକୁ ଫେରନ୍ତୁ"</string>
+    <string name="search_clear">"ସର୍ଚ୍ଚ ଖାଲି କରନ୍ତୁ"</string>
+    <string name="crosshair_preview">କ୍ରସହେୟାର ପ୍ରିଭ୍ୟୁ</string>
+    <string name="crosshair_appearance">"ଏପିଏରେନ୍ସ"</string>
+    <string name="crosshair_position">ସ୍ଥିତି</string>
+    <string name="settings_value_dp">%1$d dp</string>
+    <plurals name="library_game_count">
+        <item quantity="one">%d ଟି ଗେମ</item>
+        <item quantity="other">%d ଟି ଗେମ</item>
+    </plurals>
+    <plurals name="quick_start_app_count">
+        <item quantity="one">%d ଟି ଆପ ବାଛାଯାଇଛି</item>
+        <item quantity="other">%d ଟି ଆପ ବାଛାଯାଇଛି</item>
+    </plurals>
+</resources>

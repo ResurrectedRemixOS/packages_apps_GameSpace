@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_search_title">Sykje</string>
+    <string name="in_game_calls_no_action">Gjin aksje</string>
+    <string name="ringer_mode_silent">Stil</string>
+    <string name="ringer_mode_vibrate">Trille</string>
+    <string name="save">Bewarje</string>
+    <string name="tile_settings">Ynstellingen</string>
+    <string name="tile_flashlight">Bûslampe</string>
+    <string name="tile_location">Lokaasje</string>
+    <string name="tile_camera_privacy">Kamera</string>
+    <string name="tile_caffeine">Kafeïne</string>
+    <string name="tile_profiles">Profilen</string>
+    <string name="tile_screenshot">Skermôfdruk</string>
+    <string name="cd_dismiss">Slute</string>
+    <string name="crosshair_color_green">Grien</string>
+    <string name="crosshair_color_red">Read</string>
+    <string name="crosshair_color_blue">Blau</string>
+</resources>

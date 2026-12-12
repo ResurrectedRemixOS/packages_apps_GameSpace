@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"கேம்ஸ்"</string>
+    <string name="settings_tab_settings">"அமைப்புகள்"</string>
+    <string name="settings_options_subtitle">ஒவ்வொரு அமர்வும் சரியாக உணரச் செய்யுங்கள்.</string>
+    <string name="settings_crosshair_subtitle">உங்கள் குறியைத் தேர்ந்தெடுக்கவும். உங்கள் இலக்கைச் சரிசெய்யவும்.</string>
+    <string name="settings_notifications">அழைப்புகள் &amp; அறிவிப்புகள்</string>
+    <string name="settings_display">காட்சி &amp; சைகைகள்</string>
+    <string name="settings_sidebar">பக்கப்பட்டை</string>
+    <string name="library_empty_title">விளையாடுவதற்கு இடம் உருவாக்கு</string>
+    <string name="library_empty_summary">அதன் செயல்திறன் மற்றும் விளையாட்டுக்குள் கட்டுப்பாடுகளை நிர்வகிக்க ஒரு விளையாட்டைச் சேர்க்கவும்.</string>
+    <string name="library_hero_title">நீங்கள் தயாரானதும்</string>
+    <string name="library_hero_summary">உங்கள் விளையாட்டுகளும் அவற்றின் அமைப்புகளும், ஒரே இடத்தில்.</string>
+    <string name="game_options_title">விளையாட்டு விருப்பங்கள்</string>
+    <string name="game_remove_title">விளையாட்டை அகற்று</string>
+    <string name="game_remove_message">%1$s ஐ உங்கள் நூலகத்திலிருந்து அகற்றவா?</string>
+    <string name="game_remove_action">அகற்று</string>
+    <string name="game_launch_unavailable">இந்த விளையாட்டை இப்போது தொடங்க முடியாது.</string>
+    <string name="game_driver_default">"இயல்பு"</string>
+    <string name="game_driver_native">"உள்ளகம்"</string>
+    <string name="app_picker_search">"ஆப்ஸில் தேடுக"</string>
+    <string name="app_picker_empty">காட்ட ஆப்ஸ் இல்லை</string>
+    <string name="app_picker_no_results">"பொருந்தும் ஆப்ஸ் இல்லை"</string>
+    <string name="app_picker_load_error">உங்கள் ஆப்ஸை ஏற்ற முடியவில்லை</string>
+    <string name="action_retry">"மீண்டும் முயல்க"</string>
+    <string name="action_back">"பின்செல்"</string>
+    <string name="search_clear">"தேடலை அழி"</string>
+    <string name="crosshair_preview">குறுக்கு இலக்கு முன்னோட்டம்</string>
+    <string name="crosshair_appearance">"தோற்றம்"</string>
+    <string name="crosshair_position">நிலை</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

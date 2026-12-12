@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="save">Саклау</string>
+    <string name="tile_wifi">Wi-Fi</string>
+    <string name="tile_settings">Көйләүләр</string>
+    <string name="tile_location">Урнашу урыны</string>
+    <string name="tile_battery_saver">Батарея саклагыч</string>
+    <string name="tile_camera_privacy">Камера</string>
+    <string name="tile_mic_privacy">Микрофон</string>
+    <string name="tile_caffeine">Кофеин</string>
+    <string name="tile_profiles">Профильләр</string>
+</resources>

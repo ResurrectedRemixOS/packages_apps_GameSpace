@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Game"</string>
+    <string name="settings_tab_settings">"Setelan"</string>
+    <string name="settings_options_subtitle">Buat setiap sesi terasa pas.</string>
+    <string name="settings_crosshair_subtitle">Pilih bidikan Anda. Atur bidik dengan presisi.</string>
+    <string name="settings_notifications">Panggilan &amp; notifikasi</string>
+    <string name="settings_display">Layar &amp; gerakan</string>
+    <string name="settings_sidebar">Bilah sisi</string>
+    <string name="library_empty_title">Beri ruang untuk bermain</string>
+    <string name="library_empty_summary">Tambahkan game untuk mengatur performa dan kontrol dalam game.</string>
+    <string name="library_hero_title">Siap kapan pun Anda mau</string>
+    <string name="library_hero_summary">Game dan setelannya, semua di satu tempat.</string>
+    <string name="game_options_title">Opsi game</string>
+    <string name="game_remove_title">Hapus game</string>
+    <string name="game_remove_message">Hapus %1$s dari pustaka Anda?</string>
+    <string name="game_remove_action">Hapus</string>
+    <string name="game_launch_unavailable">Game ini tidak dapat dibuka saat ini.</string>
+    <string name="game_driver_default">Default</string>
+    <string name="game_driver_native">"Asli"</string>
+    <string name="app_picker_search">"Telusuri aplikasi"</string>
+    <string name="app_picker_empty">Tidak ada aplikasi untuk ditampilkan</string>
+    <string name="app_picker_no_results">"Tidak ada yang cocok"</string>
+    <string name="app_picker_load_error">Tidak dapat memuat aplikasi Anda</string>
+    <string name="action_retry">"Coba lagi"</string>
+    <string name="action_back">"Kembali"</string>
+    <string name="search_clear">Hapus pencarian</string>
+    <string name="crosshair_preview">Pratinjau bidikan</string>
+    <string name="crosshair_appearance">"Tampilan"</string>
+    <string name="crosshair_position">Posisi</string>
+    <string name="settings_value_dp">%1$d dp</string>
+    <plurals name="library_game_count">
+        <item quantity="other">%d game</item>
+    </plurals>
+    <plurals name="quick_start_app_count">
+        <item quantity="other">%d aplikasi dipilih</item>
+    </plurals>
+</resources>

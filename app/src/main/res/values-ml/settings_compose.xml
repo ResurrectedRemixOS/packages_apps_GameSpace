@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"ഗെയിമുകള്‍"</string>
+    <string name="settings_tab_settings">"ക്രമീകരണം"</string>
+    <string name="settings_options_subtitle">ഓരോ സെഷനും ശരിയായി തോന്നിക്കൂ.</string>
+    <string name="settings_crosshair_subtitle">നിങ്ങളുടെ റെറ്റിക്കിൾ തിരഞ്ഞെടുക്കുക. ലക്ഷ്യം സൂക്ഷ്മമായി ക്രമീകരിക്കുക.</string>
+    <string name="settings_notifications">കോളുകളും അറിയിപ്പുകളും</string>
+    <string name="settings_display">ഡിസ്പ്ലേയും ജെസ്ചറുകളും</string>
+    <string name="settings_sidebar">സൈഡ്ബാർ</string>
+    <string name="library_empty_title">കളിക്കാൻ ഇടം ഒരുക്കുക</string>
+    <string name="library_empty_summary">പ്രകടനവും ഇൻ-ഗെയിം നിയന്ത്രണങ്ങളും നിയന്ത്രിക്കാൻ ഒരു ഗെയിം ചേർക്കുക.</string>
+    <string name="library_hero_title">നിങ്ങൾ തയ്യാറാകുമ്പോൾ</string>
+    <string name="library_hero_summary">നിങ്ങളുടെ ഗെയിമുകളും അവയുടെ ക്രമീകരണങ്ങളും ഒരിടത്ത്.</string>
+    <string name="game_options_title">ഗെയിം ഓപ്ഷനുകൾ</string>
+    <string name="game_remove_title">ഗെയിം നീക്കം ചെയ്യുക</string>
+    <string name="game_remove_message">%1$s നിങ്ങളുടെ ലൈബ്രറിയിൽ നിന്ന് നീക്കം ചെയ്യണോ?</string>
+    <string name="game_remove_action">നീക്കം ചെയ്യുക</string>
+    <string name="game_launch_unavailable">ഈ ഗെയിം ഇപ്പോൾ തുറക്കാനാവില്ല.</string>
+    <string name="game_driver_default">"ഡിഫോൾട്ട്"</string>
+    <string name="game_driver_native">"നേറ്റീവ്"</string>
+    <string name="app_picker_search">"ആപ്പുകൾ തിരയുക"</string>
+    <string name="app_picker_empty">കാണിക്കാൻ ആപ്പുകളില്ല</string>
+    <string name="app_picker_no_results">"പൊരുത്തമുള്ള ആപ്പുകളില്ല"</string>
+    <string name="app_picker_load_error">നിങ്ങളുടെ ആപ്പുകൾ ലോഡ് ചെയ്യാനായില്ല</string>
+    <string name="action_retry">"വീണ്ടും ശ്രമിക്കുക"</string>
+    <string name="action_back">"മടങ്ങുക"</string>
+    <string name="search_clear">"തിരയൽ മായ്ക്കുക"</string>
+    <string name="crosshair_preview">ക്രോസ്ഹെയർ പ്രിവ്യൂ</string>
+    <string name="crosshair_appearance">"ദൃശ്യപരത"</string>
+    <string name="crosshair_position">സ്ഥാനം</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Skakel dubbeltik-om-te-slaap af</string>
+    <string name="double_tap_to_sleep_summary">Skakel statusbalk-dubbeltik-om-te-slaap af terwyl in-speletjie</string>
+    <string name="incoming_call">Inkomende oproep…</string>
+    <string name="crosshair_settings_title">Pasgemaakte kruisdraad</string>
+    <string name="crosshair_settings_summary">Wys gesentreerde pasgemaakte mikkruisdraad-oorlae op die skerm</string>
+    <string name="tile_crosshair">Kruisdraad</string>
+    <string name="crosshair_style_title">Kruisdraadstyl</string>
+    <string name="crosshair_style_entry">Styl %1$d</string>
+    <string name="crosshair_color_title">Kruisdraadkleur</string>
+    <string name="crosshair_color_green">"Groen"</string>
+    <string name="crosshair_color_red">"Rooi"</string>
+    <string name="crosshair_color_cyan">"Siaan"</string>
+    <string name="crosshair_color_yellow">"Geel"</string>
+    <string name="crosshair_color_white">"Wit"</string>
+    <string name="crosshair_color_blue">"Blou"</string>
+    <string name="crosshair_size_title">"Grootte"</string>
+    <string name="crosshair_opacity_title">Ondoorsigtigheid</string>
+    <string name="crosshair_offset_x_title">X-verskuiwing</string>
+    <string name="crosshair_offset_y_title">Y-verskuiwing</string>
+    <string name="crosshair_reset_position_title">Stel posisie terug</string>
+    <string name="music_player_enabled_title">In-speletjie-musiekbeheer</string>
+    <string name="music_player_enabled_summary">Wys globale mediaspeelbeheer binne die swewende kantbalk</string>
+    <string name="no_music_playing">Geen musiek speel nie</string>
+    <string name="tap_to_play">Tik om te begin speel</string>
+</resources>

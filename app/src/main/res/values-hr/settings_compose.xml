@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Igre"</string>
+    <string name="settings_tab_settings">"Postavke"</string>
+    <string name="settings_options_subtitle">Neka svaka sesija bude savršena.</string>
+    <string name="settings_crosshair_subtitle">Odaberite nišan. Fino podesite cilj.</string>
+    <string name="settings_notifications">Pozivi i obavijesti</string>
+    <string name="settings_display">Zaslon i geste</string>
+    <string name="settings_sidebar">側邊欄</string>
+    <string name="library_empty_title">Napravite mjesta za igru</string>
+    <string name="library_empty_summary">Dodajte igru za upravljanje njezinim performansama i kontrolama unutar igre.</string>
+    <string name="library_hero_title">Spremno kad ste vi</string>
+    <string name="library_hero_summary">Vaše igre i njihove postavke, na jednom mjestu.</string>
+    <string name="game_options_title">Opcije igre</string>
+    <string name="game_remove_title">Ukloni igru</string>
+    <string name="game_remove_message">Ukloniti %1$s iz vaše biblioteke?</string>
+    <string name="game_remove_action">Ukloni</string>
+    <string name="game_launch_unavailable">Ova igra trenutačno ne može biti pokrenuta.</string>
+    <string name="game_driver_default">"Zadano"</string>
+    <string name="game_driver_native">"Nativni procesi"</string>
+    <string name="app_picker_search">"Pretraži aplikacije"</string>
+    <string name="app_picker_empty">Nema aplikacija za prikaz</string>
+    <string name="app_picker_no_results">"Nema podudarnih aplikacija"</string>
+    <string name="app_picker_load_error">Vaše aplikacije nije bilo moguće učitati</string>
+    <string name="action_retry">"Pokušajte ponovno"</string>
+    <string name="action_back">"Natrag"</string>
+    <string name="search_clear">"Brisanje pretraživanja"</string>
+    <string name="crosshair_preview">Pregled nišana</string>
+    <string name="crosshair_appearance">"Izgled"</string>
+    <string name="crosshair_position">Položaj</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

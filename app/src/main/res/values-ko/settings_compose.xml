@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"게임"</string>
+    <string name="settings_tab_settings">"설정"</string>
+    <string name="settings_options_subtitle">모든 세션을 제대로 느껴보세요.</string>
+    <string name="settings_crosshair_subtitle">조준선을 고르고 에임을 세밀하게 조정하세요.</string>
+    <string name="settings_notifications">통화 및 알림</string>
+    <string name="settings_display">디스플레이 및 제스처</string>
+    <string name="settings_sidebar">사이드바</string>
+    <string name="library_empty_title">플레이할 공간 만들기</string>
+    <string name="library_empty_summary">게임을 추가해 성능과 게임 내 조작을 관리하세요.</string>
+    <string name="library_hero_title">준비되었습니다</string>
+    <string name="library_hero_summary">게임과 설정을 한곳에서 관리하세요.</string>
+    <string name="game_options_title">게임 옵션</string>
+    <string name="game_remove_title">게임 삭제</string>
+    <string name="game_remove_message">라이브러리에서 %1$s을(를) 삭제할까요?</string>
+    <string name="game_remove_action">제거</string>
+    <string name="game_launch_unavailable">지금은 이 게임을 실행할 수 없습니다.</string>
+    <string name="game_driver_default">"기본값"</string>
+    <string name="game_driver_native">"기본"</string>
+    <string name="app_picker_search">"앱 검색"</string>
+    <string name="app_picker_empty">표시할 앱이 없습니다</string>
+    <string name="app_picker_no_results">"일치하는 앱 없음"</string>
+    <string name="app_picker_load_error">앱을 불러올 수 없습니다</string>
+    <string name="action_retry">"다시 시도"</string>
+    <string name="action_back">"뒤로"</string>
+    <string name="search_clear">"검색창 지우기"</string>
+    <string name="crosshair_preview">조준선 미리보기</string>
+    <string name="crosshair_appearance">"디자인"</string>
+    <string name="crosshair_position">위치</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Igre"</string>
+    <string name="settings_tab_settings">"Postavke"</string>
+    <string name="settings_options_subtitle">Neka svaka sesija bude pravi osjećaj.</string>
+    <string name="settings_crosshair_subtitle">Odaberite nišan. Podesite cilj.</string>
+    <string name="settings_notifications">Pozivi i obavještenja</string>
+    <string name="settings_display">Prikaz i pokreti</string>
+    <string name="settings_sidebar">Bočna traka</string>
+    <string name="library_empty_title">Napravite mjesta za igru</string>
+    <string name="library_empty_summary">Dodajte igru da upravljate njenim performansama i kontrolama u igri.</string>
+    <string name="library_hero_title">Spremni kad ste vi</string>
+    <string name="library_hero_summary">Vaše igre i njihove postavke, sve na jednom mjestu.</string>
+    <string name="game_options_title">Opcije igre</string>
+    <string name="game_remove_title">Ukloni igru</string>
+    <string name="game_remove_message">Ukloniti %1$s iz biblioteke?</string>
+    <string name="game_remove_action">Ukloni</string>
+    <string name="game_launch_unavailable">Ova igra se trenutno ne može pokrenuti.</string>
+    <string name="game_driver_default">"Zadano"</string>
+    <string name="game_driver_native">"Izvorni"</string>
+    <string name="app_picker_search">"Pretražite aplikacije"</string>
+    <string name="app_picker_empty">Nema aplikacija za prikaz</string>
+    <string name="app_picker_no_results">"Nema podudarnih aplikacija"</string>
+    <string name="app_picker_load_error">Aplikacije nije moguće učitati</string>
+    <string name="action_retry">"Pokušaj ponovo"</string>
+    <string name="action_back">"Nazad"</string>
+    <string name="search_clear">"Obriši pretragu"</string>
+    <string name="crosshair_preview">Pregled nišana</string>
+    <string name="crosshair_appearance">"Izgled"</string>
+    <string name="crosshair_position">Položaj</string>
+    <string name="settings_value_dp">%1$d dp</string>
+    <plurals name="library_game_count">
+        <item quantity="one">%d igra</item>
+        <item quantity="few">%d igre</item>
+        <item quantity="other">%d igara</item>
+    </plurals>
+    <plurals name="quick_start_app_count">
+        <item quantity="one">%d aplikacija odabrana</item>
+        <item quantity="few">%d aplikacije odabrane</item>
+        <item quantity="other">%d aplikacija odabrano</item>
+    </plurals>
+</resources>

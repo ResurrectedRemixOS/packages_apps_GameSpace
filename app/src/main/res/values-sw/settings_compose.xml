@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Michezo"</string>
+    <string name="settings_tab_settings">"Mipangilio"</string>
+    <string name="settings_options_subtitle">Fanya kila kipindi kiwe sawa.</string>
+    <string name="settings_crosshair_subtitle">Chagua mstari wako wa kulenga. Rekebisha lengo lako vizuri.</string>
+    <string name="settings_notifications">Simu na arifa</string>
+    <string name="settings_display">Onyesho na miguso</string>
+    <string name="settings_sidebar">Upau wa kando</string>
+    <string name="library_empty_title">Toa nafasi kwa mchezo</string>
+    <string name="library_empty_summary">Ongeza mchezo ili kusimamia utendaji wake na vidhibiti vya ndani ya mchezo.</string>
+    <string name="library_hero_title">Tayari unapokuwa tayari</string>
+    <string name="library_hero_summary">Michezo yako na mipangilio yake, yote mahali pamoja.</string>
+    <string name="game_options_title">Chaguo za mchezo</string>
+    <string name="game_remove_title">Ondoa mchezo</string>
+    <string name="game_remove_message">Ungependa kuondoa %1$s kwenye maktaba yako?</string>
+    <string name="game_remove_action">Ondoa</string>
+    <string name="game_launch_unavailable">Mchezo huu hauwezi kuanzishwa kwa sasa.</string>
+    <string name="game_driver_default">"Chaguomsingi"</string>
+    <string name="game_driver_native">"Asili"</string>
+    <string name="app_picker_search">"Tafuta programu"</string>
+    <string name="app_picker_empty">Hakuna programu za kuonyesha</string>
+    <string name="app_picker_no_results">"Hakuna programu zinazolingana"</string>
+    <string name="app_picker_load_error">Imeshindwa kupakia programu zako</string>
+    <string name="action_retry">"Jaribu tena"</string>
+    <string name="action_back">"Nyuma"</string>
+    <string name="search_clear">"Futa utafutaji"</string>
+    <string name="crosshair_preview">Onyesho la kukagua mstari wa kulenga</string>
+    <string name="crosshair_appearance">"Mwonekano"</string>
+    <string name="crosshair_position">Nafasi</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

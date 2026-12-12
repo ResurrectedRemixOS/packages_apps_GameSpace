@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Spēles"</string>
+    <string name="settings_tab_settings">"Iestatījumi"</string>
+    <string name="settings_options_subtitle">Padariet katru sesiju patīkamu.</string>
+    <string name="settings_crosshair_subtitle">Izvēlieties tēmēkli. Precizējiet mērķēšanu.</string>
+    <string name="settings_notifications">Zvani un paziņojumi</string>
+    <string name="settings_display">Displejs un žesti</string>
+    <string name="settings_sidebar">Sānjosla</string>
+    <string name="library_empty_title">Vietas spēlēm</string>
+    <string name="library_empty_summary">Pievienojiet spēli, lai pārvaldītu tās veiktspēju un spēles vadību.</string>
+    <string name="library_hero_title">Gatavs, kad esat gatavs</string>
+    <string name="library_hero_summary">Jūsu spēles un to iestatījumi, viss vienuviet.</string>
+    <string name="game_options_title">Spēles opcijas</string>
+    <string name="game_remove_title">Noņemt spēli</string>
+    <string name="game_remove_message">Noņemt %1$s no bibliotēkas?</string>
+    <string name="game_remove_action">Noņemt</string>
+    <string name="game_launch_unavailable">Šo spēli pašlaik nevar palaist.</string>
+    <string name="game_driver_default">"Noklusējums"</string>
+    <string name="game_driver_native">"Vietējie"</string>
+    <string name="app_picker_search">"Meklēt lietotnes"</string>
+    <string name="app_picker_empty">Nav lietotņu, ko rādīt</string>
+    <string name="app_picker_no_results">"Nav atbilstošu lietotņu"</string>
+    <string name="app_picker_load_error">Nevarēja ielādēt jūsu lietotnes</string>
+    <string name="action_retry">"Mēģināt vēlreiz"</string>
+    <string name="action_back">"Atpakaļ"</string>
+    <string name="search_clear">"Notīrīt meklēšanas lauku"</string>
+    <string name="crosshair_preview">Tēmēkļa priekšskatījums</string>
+    <string name="crosshair_appearance">"Izskats"</string>
+    <string name="crosshair_position">Novietojums</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

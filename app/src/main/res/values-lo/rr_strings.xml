@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="panel_gauge_fps_unit">fps</string>
+    <string name="panel_gauge_battery">"ແບັດເຕີຣີ"</string>
+    <string name="panel_gauge_temp">ອຸນຫະພູມ</string>
+    <string name="panel_auto_brightness">ຄວາມສະຫວ່າງອັດຕະໂນມັດ</string>
+    <string name="game_driver_summary">ໄດເວີ %1$s</string>
+    <string name="icon_idle_opacity_summary">ແຖບຂອບຈະເຫັນໄດ້ຊັດເຈນແນວໃດຕອນທ່ານຫຼິ້ນ</string>
+</resources>

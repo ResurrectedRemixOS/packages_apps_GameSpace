@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Dupla koppintásos alvás letiltása</string>
+    <string name="double_tap_to_sleep_summary">Az állapotsor dupla koppintással történő altatásának letiltása játék közben</string>
+    <string name="incoming_call">Bejövő hívás…</string>
+    <string name="crosshair_settings_title">Egyedi célkereszt</string>
+    <string name="crosshair_settings_summary">Középre igazított egyéni célzókeresztek megjelenítése a képernyőn</string>
+    <string name="tile_crosshair">Célkereszt</string>
+    <string name="crosshair_style_title">Célkereszt stílusa</string>
+    <string name="crosshair_style_entry">%1$d. stílus</string>
+    <string name="crosshair_color_title">Célkereszt színe</string>
+    <string name="crosshair_color_green">"Zöld"</string>
+    <string name="crosshair_color_red">"Piros"</string>
+    <string name="crosshair_color_cyan">"Zöldeskék"</string>
+    <string name="crosshair_color_yellow">"Sárga"</string>
+    <string name="crosshair_color_white">"Fehér"</string>
+    <string name="crosshair_color_blue">"Kék"</string>
+    <string name="crosshair_size_title">"Méret"</string>
+    <string name="crosshair_opacity_title">Átlátszatlanság</string>
+    <string name="crosshair_offset_x_title">X eltolás</string>
+    <string name="crosshair_offset_y_title">Y eltolás</string>
+    <string name="crosshair_reset_position_title">Pozíció visszaállítása</string>
+    <string name="music_player_enabled_title">Játékon belüli zenevezérlő</string>
+    <string name="music_player_enabled_summary">Globális médialejátszás-vezérlők megjelenítése a lebegő oldalsávban</string>
+    <string name="no_music_playing">Nincs lejátszott zene</string>
+    <string name="tap_to_play">Koppints a lejátszás indításához</string>
+</resources>

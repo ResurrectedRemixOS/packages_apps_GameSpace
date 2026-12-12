@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Nonaktifkan ketuk dua kali untuk tidur</string>
+    <string name="double_tap_to_sleep_summary">Nonaktifkan ketuk dua kali bilah status untuk tidur saat dalam game</string>
+    <string name="incoming_call">Panggilan masuk…</string>
+    <string name="crosshair_settings_title">Bidikan Kustom</string>
+    <string name="crosshair_settings_summary">Tampilkan lapisan bidikan kustom di tengah layar</string>
+    <string name="tile_crosshair">Bidikan</string>
+    <string name="crosshair_style_title">Gaya bidikan</string>
+    <string name="crosshair_style_entry">Gaya %1$d</string>
+    <string name="crosshair_color_title">Warna bidikan</string>
+    <string name="crosshair_color_green">"Hijau"</string>
+    <string name="crosshair_color_red">"Merah"</string>
+    <string name="crosshair_color_cyan">"Sian"</string>
+    <string name="crosshair_color_yellow">"Kuning"</string>
+    <string name="crosshair_color_white">"Putih"</string>
+    <string name="crosshair_color_blue">"Biru"</string>
+    <string name="crosshair_size_title">"Ukuran"</string>
+    <string name="crosshair_opacity_title">Opasitas</string>
+    <string name="crosshair_offset_x_title">Geser X</string>
+    <string name="crosshair_offset_y_title">Geser Y</string>
+    <string name="crosshair_reset_position_title">Atur ulang posisi</string>
+    <string name="music_player_enabled_title">Pengontrol Musik dalam Game</string>
+    <string name="music_player_enabled_summary">Tampilkan kontrol pemutaran media global di dalam sidebar mengambang</string>
+    <string name="no_music_playing">Tidak ada musik diputar</string>
+    <string name="tap_to_play">Ketuk untuk mulai memutar</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"গেম"</string>
+    <string name="settings_tab_settings">"ছেটিং"</string>
+    <string name="settings_options_subtitle">প্ৰতিটো সেশ্বন ঠিকভাৱে অনুভৱ কৰক।</string>
+    <string name="settings_crosshair_subtitle">আপোনাৰ ৰেটিকল বাছনি কৰক। লক্ষ্য সূক্ষ্মভাৱে সাজক।</string>
+    <string name="settings_notifications">কল আৰু জাননী</string>
+    <string name="settings_display">প্ৰদৰ্শন আৰু ভঙ্গিমা</string>
+    <string name="settings_sidebar">ছাইডবাৰ</string>
+    <string name="library_empty_title">খেলৰ বাবে ঠাই কৰক</string>
+    <string name="library_empty_summary">ইয়াৰ কাৰ্যক্ষমতা আৰু গেমৰ ভিতৰৰ নিয়ন্ত্ৰণ পৰিচালনাৰ বাবে এটা গেম যোগ কৰক।</string>
+    <string name="library_hero_title">আপুনি সাজু হ\'লেই</string>
+    <string name="library_hero_summary">আপোনাৰ গেমবোৰ আৰু সিহতৰ ছেটিং, সকলো এঠাইতে।</string>
+    <string name="game_options_title">গেমৰ বিকল্প</string>
+    <string name="game_remove_title">গেম আঁতৰাওক</string>
+    <string name="game_remove_message">%1$s আপোনাৰ লাইব্ৰেৰীৰ পৰা আঁতৰাবনে?</string>
+    <string name="game_remove_action">আঁতৰাওক</string>
+    <string name="game_launch_unavailable">এই গেমটো এতিয়া আৰম্ভ কৰিব নোৱাৰি।</string>
+    <string name="game_driver_default">"ডিফ’ল্ট"</string>
+    <string name="game_driver_native">"স্থানীয়"</string>
+    <string name="app_picker_search">"এপ্‌সমূহ সন্ধান কৰক"</string>
+    <string name="app_picker_empty">দেখুৱাবলৈ কোনো এপ নাই</string>
+    <string name="app_picker_no_results">"কোনো মিলা এপ্‌ নাই"</string>
+    <string name="app_picker_load_error">আপোনাৰ এপসমূহ লোড কৰিব নোৱাৰি</string>
+    <string name="action_retry">"পুনৰ চেষ্টা কৰক"</string>
+    <string name="action_back">"উভতি যাওক"</string>
+    <string name="search_clear">"সন্ধান কৰা বস্তুবোৰ মচক"</string>
+    <string name="crosshair_preview">ক্ৰছহেয়াৰৰ পূৰ্বদৰ্শন</string>
+    <string name="crosshair_appearance">"ৰূপ"</string>
+    <string name="crosshair_position">স্থান</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

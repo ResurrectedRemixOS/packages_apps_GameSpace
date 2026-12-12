@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Spel"</string>
+    <string name="settings_tab_settings">"Inställningar"</string>
+    <string name="settings_options_subtitle">Gör varje spelpass rätt.</string>
+    <string name="settings_crosshair_subtitle">Välj din siktpunkt. Finjustera siktet.</string>
+    <string name="settings_notifications">Samtal och aviseringar</string>
+    <string name="settings_display">Skärm och gester</string>
+    <string name="settings_sidebar">Sidofält</string>
+    <string name="library_empty_title">Skapa utrymme för spel</string>
+    <string name="library_empty_summary">Lägg till ett spel för att hantera dess prestanda och kontroller i spelet.</string>
+    <string name="library_hero_title">Redo när du är det</string>
+    <string name="library_hero_summary">Dina spel och deras inställningar, samlade på ett ställe.</string>
+    <string name="game_options_title">Spelalternativ</string>
+    <string name="game_remove_title">Ta bort spel</string>
+    <string name="game_remove_action">Ta bort</string>
+    <string name="game_launch_unavailable">Spelet kan inte startas just nu.</string>
+    <string name="game_driver_default">"Standard"</string>
+    <string name="game_driver_native">"Inbyggt"</string>
+    <string name="app_picker_search">"Sök efter appar"</string>
+    <string name="app_picker_empty">Inga appar att visa</string>
+    <string name="app_picker_no_results">"Inga matchande appar"</string>
+    <string name="app_picker_load_error">Kunde inte läsa in dina appar</string>
+    <string name="action_retry">"Försök igen"</string>
+    <string name="action_back">"Tillbaka"</string>
+    <string name="search_clear">"Rensa sökning"</string>
+    <string name="crosshair_preview">Förhandsvisning av sikte</string>
+    <string name="crosshair_appearance">"Utseende"</string>
+    <string name="crosshair_position">Position</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

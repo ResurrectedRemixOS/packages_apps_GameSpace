@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">Zûcs</string>
+    <string name="settings_tab_settings">Impostazions</string>
+    <string name="game_driver_default">Predefinide</string>
+    <string name="game_driver_native">Natîf</string>
+    <string name="app_picker_search">Cîr tes aplicazions</string>
+    <string name="action_retry">Torne prove</string>
+    <string name="action_back">Indaûr</string>
+    <string name="search_clear">Nete la ricercje</string>
+    <string name="crosshair_appearance">Aspiet</string>
+    <string name="crosshair_position">Posizion</string>
+</resources>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="game_list_title">Biblioteca</string>
+    <string name="app_search_title">Chirca</string>
+    <string name="in_game_calls_no_action">Nissuna atzione</string>
+    <string name="ringer_mode_silent">A sa muda</string>
+    <string name="ringer_mode_vibrate">Vibra</string>
+    <string name="game_mode_unsupported">Non suportadu</string>
+    <string name="save">Sarva</string>
+    <string name="tile_wifi">Wi-Fi</string>
+    <string name="tile_settings">Cunfiguratziones</string>
+    <string name="tile_flashlight">Tortza</string>
+    <string name="tile_location">Positzione</string>
+    <string name="tile_battery_saver">Rispàrmiu de bateria</string>
+    <string name="tile_hotspot">Puntu de atzessu Wi-Fi</string>
+    <string name="tile_camera_privacy">Fotocàmera</string>
+    <string name="tile_mic_privacy">Micròfonu</string>
+    <string name="tile_caffeine">Cafeina</string>
+    <string name="tile_cast">Trasmissione</string>
+    <string name="tile_profiles">Profilos</string>
+    <string name="tile_screenshot">Ischermada</string>
+    <string name="cd_accept">Atzeta</string>
+    <string name="cd_dismiss">Iscarta</string>
+    <string name="crosshair_color_green">Birde</string>
+    <string name="crosshair_color_red">Ruju</string>
+    <string name="crosshair_color_cyan">Asulu</string>
+    <string name="crosshair_color_yellow">Grogu</string>
+    <string name="crosshair_color_white">Biancu</string>
+    <string name="crosshair_color_blue">Biaitu</string>
+    <string name="crosshair_size_title">Mannària</string>
+</resources>

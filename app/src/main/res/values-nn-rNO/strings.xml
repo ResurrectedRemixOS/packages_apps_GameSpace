@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="game_list_title">Bibliotek</string>
+    <string name="app_search_title">Søk</string>
+    <string name="stay_awake_title">Hald skjermen på</string>
+    <string name="in_game_calls_no_action">Inga handling</string>
+    <string name="ringer_mode_silent">Lydlaus</string>
+    <string name="ringer_mode_vibrate">Vibrer</string>
+    <string name="game_mode_unsupported">Ikkje støtta</string>
+    <string name="game_mode_performance">Yting</string>
+    <string name="game_mode_battery">Batteri</string>
+    <string name="save">Lagra</string>
+    <string name="tile_stay_awake">Hald skjermen på</string>
+    <string name="tile_wifi">Wi-Fi</string>
+    <string name="tile_settings">Innstillingar</string>
+    <string name="tile_mobile_data">Mobildata</string>
+    <string name="tile_flashlight">Lommelykt</string>
+    <string name="tile_dark_mode">Mørkt modus</string>
+    <string name="tile_location">Posisjon</string>
+    <string name="tile_battery_saver">Batterisparing</string>
+    <string name="tile_hotspot">Wi-Fi-sone</string>
+    <string name="tile_night_light">Nattlys</string>
+    <string name="tile_data_saver">Datasparing</string>
+    <string name="tile_camera_privacy">Kamera</string>
+    <string name="tile_mic_privacy">Mikrofon</string>
+    <string name="tile_profiles">Profilar</string>
+    <string name="tile_screenshot">Skjermbilete</string>
+    <string name="cd_reject">Avvis</string>
+    <string name="cd_accept">Godta</string>
+    <string name="cd_dismiss">Lukk</string>
+    <string name="crosshair_color_green">Grøn</string>
+    <string name="crosshair_color_red">Raud</string>
+    <string name="crosshair_color_yellow">Gul</string>
+    <string name="crosshair_color_white">Kvit</string>
+    <string name="crosshair_color_blue">Blå</string>
+    <string name="crosshair_size_title">Storleik</string>
+</resources>

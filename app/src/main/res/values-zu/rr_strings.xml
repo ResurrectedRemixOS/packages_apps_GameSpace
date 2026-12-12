@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="panel_gauge_fps_unit">fps</string>
+    <string name="panel_gauge_battery">"Ibhethri"</string>
+    <string name="panel_gauge_temp">Izinga lokushisa</string>
+    <string name="panel_auto_brightness">Ukukhanya okuzenzakalelayo</string>
+    <string name="game_driver_summary">Umshayeli we-%1$s</string>
+    <string name="icon_idle_opacity_summary">Ukuthi ithebhu yomphetho ibonakala kangakanani uma udlala</string>
+</resources>

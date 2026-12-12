@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Тоглоом"</string>
+    <string name="settings_tab_settings">"Тохиргоо"</string>
+    <string name="settings_options_subtitle">Тоглолт бүрийг таатай болгоно.</string>
+    <string name="settings_crosshair_subtitle">Тэмдэглэгээгээ сонгож, нишанаа нарийн тохируулна уу.</string>
+    <string name="settings_notifications">Дуудлага &amp; мэдэгдэл</string>
+    <string name="settings_display">Дэлгэц &amp; зангаа</string>
+    <string name="settings_sidebar">Хажуугийн самбар</string>
+    <string name="library_empty_title">Тоглоомд зай гаргах</string>
+    <string name="library_empty_summary">Гүйцэтгэл ба тоглоомын удирдлагыг удирдахын тулд тоглоом нэмнэ үү.</string>
+    <string name="library_hero_title">Бэлэн үед</string>
+    <string name="library_hero_summary">Таны тоглоом ба тэдгээрийн тохиргоо бүгд нэг дор.</string>
+    <string name="game_options_title">Тоглоомын сонголт</string>
+    <string name="game_remove_title">Тоглоомыг хасах</string>
+    <string name="game_remove_message">%1$s-г сангаасаа хасах уу?</string>
+    <string name="game_remove_action">Хасах</string>
+    <string name="game_launch_unavailable">Энэ тоглоомыг одоогоор эхлүүлэх боломжгүй.</string>
+    <string name="game_driver_default">"Өгөгдмөл"</string>
+    <string name="game_driver_native">"Үндсэн"</string>
+    <string name="app_picker_search">"Апп хайх"</string>
+    <string name="app_picker_empty">Харуулах апп байхгүй</string>
+    <string name="app_picker_no_results">"Таарах апп байхгүй"</string>
+    <string name="app_picker_load_error">Таны аппуудыг ачаалж чадсангүй</string>
+    <string name="action_retry">"Дахин оролдох"</string>
+    <string name="action_back">"Буцах"</string>
+    <string name="search_clear">"Хайлтыг цэвэрлэх"</string>
+    <string name="crosshair_preview">Тэмдэглэгээний урьдчилсан харагдац</string>
+    <string name="crosshair_appearance">"Харагдах байдал"</string>
+    <string name="crosshair_position">Байрлал</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

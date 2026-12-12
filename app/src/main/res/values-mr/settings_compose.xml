@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"गेम"</string>
+    <string name="settings_tab_settings">"सेटिंग्ज"</string>
+    <string name="settings_options_subtitle">प्रत्येक सत्र योग्य वाटू द्या.</string>
+    <string name="settings_crosshair_subtitle">तुमचे रेटिकल निवडा. तुमचा नेम बारीक करा.</string>
+    <string name="settings_notifications">कॉल आणि सूचना</string>
+    <string name="settings_display">डिस्प्ले आणि गेश्चर्स</string>
+    <string name="settings_sidebar">साइडबार</string>
+    <string name="library_empty_title">खेळासाठी जागा करा</string>
+    <string name="library_empty_summary">कार्यक्षमता आणि इन-गेम नियंत्रणे व्यवस्थापित करण्यासाठी गेम जोडा.</string>
+    <string name="library_hero_title">तुम्ही तयार असताना सुरू करा</string>
+    <string name="library_hero_summary">तुमचे गेम आणि त्यांच्या सेटिंग्ज, सर्व एकाच ठिकाणी.</string>
+    <string name="game_options_title">गेम पर्याय</string>
+    <string name="game_remove_title">गेम काढा</string>
+    <string name="game_remove_message">%1$s तुमच्या लायब्ररीतून काढायचा?</string>
+    <string name="game_remove_action">काढा</string>
+    <string name="game_launch_unavailable">हा गेम सध्या सुरू करता येणार नाही.</string>
+    <string name="game_driver_default">"डीफॉल्ट"</string>
+    <string name="game_driver_native">"मूळ"</string>
+    <string name="app_picker_search">"अ‍ॅप्स शोधा"</string>
+    <string name="app_picker_empty">दाखवण्यासाठी ॲप नाहीत</string>
+    <string name="app_picker_no_results">"जुळणारी अ‍ॅप्स नाहीत"</string>
+    <string name="app_picker_load_error">तुमचे ॲप्स लोड करता आले नाहीत</string>
+    <string name="action_retry">"पुन्हा प्रयत्न करा"</string>
+    <string name="action_back">"मागे जा"</string>
+    <string name="search_clear">"शोध साफ करा"</string>
+    <string name="crosshair_preview">क्रॉसहेअर पूर्वावलोकन</string>
+    <string name="crosshair_appearance">"स्वरूप"</string>
+    <string name="crosshair_position">स्थिती</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

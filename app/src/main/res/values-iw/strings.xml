@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">השבת הקשה כפולה לשינה</string>
+    <string name="double_tap_to_sleep_summary">השבת הקשה כפולה על שורת הסטטוס לשינה בזמן משחק</string>
+    <string name="incoming_call">שיחה נכנסת…</string>
+    <string name="crosshair_settings_title">כוונת מותאמת אישית</string>
+    <string name="crosshair_settings_summary">הצג על המסך כיסויי כוונת ממורכזים מותאמים אישית</string>
+    <string name="tile_crosshair">כוונת</string>
+    <string name="crosshair_style_title">סגנון כוונת</string>
+    <string name="crosshair_style_entry">סגנון %1$d</string>
+    <string name="crosshair_color_title">צבע כוונת</string>
+    <string name="crosshair_color_green">"ירוק"</string>
+    <string name="crosshair_color_red">"אדום"</string>
+    <string name="crosshair_color_cyan">"ציאן"</string>
+    <string name="crosshair_color_yellow">"צהוב"</string>
+    <string name="crosshair_color_white">"לבן"</string>
+    <string name="crosshair_color_blue">"כחול"</string>
+    <string name="crosshair_size_title">"גודל"</string>
+    <string name="crosshair_opacity_title">אטימות</string>
+    <string name="crosshair_offset_x_title">היסט X</string>
+    <string name="crosshair_offset_y_title">היסט Y</string>
+    <string name="crosshair_reset_position_title">אפס מיקום</string>
+    <string name="music_player_enabled_title">בקר מוזיקה במשחק</string>
+    <string name="music_player_enabled_summary">הצג בקרי הפעלת מדיה גלובליים בתוך הסרגל הצדדי הצף</string>
+    <string name="no_music_playing">אין מוזיקה מנוגנת</string>
+    <string name="tap_to_play">הקש כדי להתחיל לנגן</string>
+</resources>

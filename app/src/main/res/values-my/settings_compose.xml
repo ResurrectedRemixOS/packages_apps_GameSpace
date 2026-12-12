@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"ဂိမ်းများ"</string>
+    <string name="settings_tab_settings">"ဆက်တင်များ"</string>
+    <string name="settings_options_subtitle">ကစားသည့်ကာလတိုင်း မှန်ကန်စွာ ခံစားရစေရန်။</string>
+    <string name="settings_crosshair_subtitle">သင့်အမှတ်ညွှန်းကို ရွေးပါ။ ချိန်ရွယ်ခြင်းကို ညှိပါ။</string>
+    <string name="settings_notifications">ခေါ်ဆိုမှုများနှင့် အကြောင်းကြားချက်များ</string>
+    <string name="settings_display">ပြသမှုနှင့် လက်ဟန်များ</string>
+    <string name="settings_sidebar">ဘေးဘောင်</string>
+    <string name="library_empty_title">ကစားရန် နေရာပေးပါ</string>
+    <string name="library_empty_summary">ဂိမ်းတစ်ခုထည့်၍ ၎င်း၏စွမ်းဆောင်ရည်နှင့် ဂိမ်းအတွင်းထိန်းချုပ်မှုများကို စီမံပါ။</string>
+    <string name="library_hero_title">သင် အဆင်သင့်ဖြစ်သောအခါ</string>
+    <string name="library_hero_summary">သင့်ဂိမ်းများနှင့် ၎င်းတို့၏ဆက်တင်များကို နေရာတစ်ခုတည်းတွင်။</string>
+    <string name="game_options_title">ဂိမ်းရွေးစရာများ</string>
+    <string name="game_remove_title">ဂိမ်းကို ဖယ်ရှားရန်</string>
+    <string name="game_remove_message">%1$s ကို သင့်စာကြည့်တိုက်မှ ဖယ်ရှားမလား။</string>
+    <string name="game_remove_action">ဖယ်ရှားရန်</string>
+    <string name="game_launch_unavailable">ဤဂိမ်းကို ယခုအချိန်တွင် ဖွင့်၍မရပါ။</string>
+    <string name="game_driver_default">"မူရင်း"</string>
+    <string name="game_driver_native">Native</string>
+    <string name="app_picker_search">"ရှာဖွေမှု အက်ပ်များ"</string>
+    <string name="app_picker_empty">ပြရန် အက်ပ်မရှိပါ</string>
+    <string name="app_picker_no_results">"ကိုက်ညီသော အက်ပ်မရှိပါ"</string>
+    <string name="app_picker_load_error">သင့်အက်ပ်များကို တင်၍မရပါ</string>
+    <string name="action_retry">"ထပ်စမ်းကြည့်ရန်"</string>
+    <string name="action_back">"နောက်သို့"</string>
+    <string name="search_clear">"ရှာဖွေမှုကို ရှင်းပါ"</string>
+    <string name="crosshair_preview">ချိန်ရွယ်ချက် အကြိုကြည့်ရှုမှု</string>
+    <string name="crosshair_appearance">"အပြင်အဆင်"</string>
+    <string name="crosshair_position">နေရာ</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

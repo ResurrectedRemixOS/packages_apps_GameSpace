@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_search_title">Sichen</string>
+    <string name="stay_awake_title">Waakreg bleiwen</string>
+    <string name="ringer_mode_silent">Roueg</string>
+    <string name="ringer_mode_vibrate">Vibréieren</string>
+    <string name="game_mode_battery">Akku</string>
+    <string name="save">Späicheren</string>
+    <string name="tile_stay_awake">Waakreg bleiwen</string>
+    <string name="tile_wifi">WLAN</string>
+    <string name="tile_settings">Astellungen</string>
+    <string name="tile_flashlight">Täscheluucht</string>
+    <string name="tile_location">Standuert</string>
+    <string name="tile_hotspot">Zougankspunkt</string>
+    <string name="tile_camera_privacy">Fotoapparat</string>
+    <string name="tile_mic_privacy">Mikro</string>
+    <string name="tile_caffeine">Koffein</string>
+    <string name="tile_cast">Iwwerdroen</string>
+    <string name="tile_profiles">Profiller</string>
+    <string name="tile_screenshot">Schiermfoto</string>
+    <string name="cd_accept">Acceptéieren</string>
+    <string name="cd_dismiss">Verwerfen</string>
+    <string name="crosshair_color_green">Gréng</string>
+    <string name="crosshair_color_red">Rout</string>
+    <string name="crosshair_color_yellow">Giel</string>
+    <string name="crosshair_color_white">Wäiss</string>
+    <string name="crosshair_color_blue">Blo</string>
+    <string name="crosshair_size_title">Gréisst</string>
+</resources>

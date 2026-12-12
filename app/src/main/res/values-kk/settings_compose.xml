@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Ойындар"</string>
+    <string name="settings_tab_settings">"Параметрлер"</string>
+    <string name="settings_options_subtitle">Әр сессияны ыңғайлы етіңіз.</string>
+    <string name="settings_crosshair_subtitle">Перекрестиңізді таңдаңыз. Нысанаға дәлдікпен түзеңіз.</string>
+    <string name="settings_notifications">Қоңыраулар мен хабарландырулар</string>
+    <string name="settings_display">Дисплей және қимылдар</string>
+    <string name="settings_sidebar">Бүйір панелі</string>
+    <string name="library_empty_title">Ойынға орын бөліңіз</string>
+    <string name="library_empty_summary">Өнімділік пен ойын ішіндегі басқару элементтерін басқару үшін ойынды қосыңыз.</string>
+    <string name="library_hero_title">Дайынсыз ба?</string>
+    <string name="library_hero_summary">Ойындарыңыз бен олардың параметрлері — бәрі бір жерде.</string>
+    <string name="game_options_title">Ойын опциялары</string>
+    <string name="game_remove_title">Ойынды жою</string>
+    <string name="game_remove_message">%1$s кітапханаңыздан жойылсын ба?</string>
+    <string name="game_remove_action">Алып тастау</string>
+    <string name="game_launch_unavailable">Бұл ойынды қазір іске қосу мүмкін емес.</string>
+    <string name="game_driver_default">"Әдепкі"</string>
+    <string name="game_driver_native">"Жергілікті"</string>
+    <string name="app_picker_search">"Қолданбаларды іздеу"</string>
+    <string name="app_picker_empty">Көрсетуге қолданбалар жоқ</string>
+    <string name="app_picker_no_results">"Сәйкес қолданбалар жоқ"</string>
+    <string name="app_picker_load_error">Қолданбаларыңызды жүктеу мүмкін болмады</string>
+    <string name="action_retry">"Қайталау"</string>
+    <string name="action_back">"Артқа"</string>
+    <string name="search_clear">"Іздеуді өшіру"</string>
+    <string name="crosshair_preview">Перекрестті алдын ала қарау</string>
+    <string name="crosshair_appearance">"Көрініс"</string>
+    <string name="crosshair_position">Орны</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

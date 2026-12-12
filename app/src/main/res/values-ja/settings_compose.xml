@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"ゲーム"</string>
+    <string name="settings_tab_settings">"設定"</string>
+    <string name="settings_options_subtitle">すべてのセッションを快適に。</string>
+    <string name="settings_crosshair_subtitle">照準を選び、狙いを微調整しましょう。</string>
+    <string name="settings_notifications">通話と通知</string>
+    <string name="settings_display">ディスプレイとジェスチャー</string>
+    <string name="settings_sidebar">サイドバー</string>
+    <string name="library_empty_title">遊ぶための場所を確保</string>
+    <string name="library_empty_summary">ゲームを追加すると、パフォーマンスとゲーム内操作を管理できます。</string>
+    <string name="library_hero_title">準備はできました</string>
+    <string name="library_hero_summary">ゲームとその設定を一か所にまとめて管理できます。</string>
+    <string name="game_options_title">ゲームのオプション</string>
+    <string name="game_remove_title">ゲームを削除</string>
+    <string name="game_remove_message">%1$s をライブラリから削除しますか?</string>
+    <string name="game_remove_action">削除</string>
+    <string name="game_launch_unavailable">このゲームは現在起動できません。</string>
+    <string name="game_driver_default">"デフォルト"</string>
+    <string name="game_driver_native">"ネイティブ"</string>
+    <string name="app_picker_search">"アプリを検索"</string>
+    <string name="app_picker_empty">表示するアプリがありません</string>
+    <string name="app_picker_no_results">"一致するアプリがありません"</string>
+    <string name="app_picker_load_error">アプリを読み込めませんでした</string>
+    <string name="action_retry">"再試行"</string>
+    <string name="action_back">"戻る"</string>
+    <string name="search_clear">"検索をクリア"</string>
+    <string name="crosshair_preview">照準のプレビュー</string>
+    <string name="crosshair_appearance">"デザイン"</string>
+    <string name="crosshair_position">位置</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

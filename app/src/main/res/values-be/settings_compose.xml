@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Гульні"</string>
+    <string name="settings_tab_settings">"Налады"</string>
+    <string name="settings_options_subtitle">Зрабіце кожны сеанс зручным.</string>
+    <string name="settings_crosshair_subtitle">Выберыце прыцэл. Тонка наладзьце прыцэліванне.</string>
+    <string name="settings_notifications">Выклікі і апавяшчэнні</string>
+    <string name="settings_display">Экран і жэсты</string>
+    <string name="settings_sidebar">Бакавая панэль</string>
+    <string name="library_empty_title">Месца для гульні</string>
+    <string name="library_empty_summary">Дадайце гульню, каб кіраваць яе прадукцыйнасцю і кнопкамі ў гульні.</string>
+    <string name="library_hero_title">Усё гатова</string>
+    <string name="library_hero_summary">Вашы гульні і іх налады ў адным месцы.</string>
+    <string name="game_options_title">Параметры гульні</string>
+    <string name="game_remove_title">Выдаліць гульню</string>
+    <string name="game_remove_message">Выдаліць %1$s з вашай бібліятэкі?</string>
+    <string name="game_remove_action">Выдаліць</string>
+    <string name="game_launch_unavailable">Гэту гульню зараз немагчыма запусціць.</string>
+    <string name="game_driver_default">"Стандартна"</string>
+    <string name="game_driver_native">"Уласная"</string>
+    <string name="app_picker_search">"Пошук праграм"</string>
+    <string name="app_picker_empty">Няма праграм для паказу</string>
+    <string name="app_picker_no_results">"Няма адпаведных праграм"</string>
+    <string name="app_picker_load_error">Не ўдалося загрузіць вашыя праграмы</string>
+    <string name="action_retry">"Паўтарыць спробу"</string>
+    <string name="action_back">"Назад"</string>
+    <string name="search_clear">"Ачысціць поле пошуку"</string>
+    <string name="crosshair_preview">Перадпрагляд прыцэла</string>
+    <string name="crosshair_appearance">"Выгляд"</string>
+    <string name="crosshair_position">Пазіцыя</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

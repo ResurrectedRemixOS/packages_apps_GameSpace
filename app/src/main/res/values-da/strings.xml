@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Deaktiver dobbelttryk for at sove</string>
+    <string name="double_tap_to_sleep_summary">Deaktiver dobbelttryk på statusbjælken for at sove, mens du spiller</string>
+    <string name="incoming_call">Indgående opkald…</string>
+    <string name="crosshair_settings_title">Brugerdefineret sigte</string>
+    <string name="crosshair_settings_summary">Vis centrerede brugerdefinerede sigtemærker på skærmen</string>
+    <string name="tile_crosshair">Sigte</string>
+    <string name="crosshair_style_title">Sigtekornstil</string>
+    <string name="crosshair_style_entry">Stil %1$d</string>
+    <string name="crosshair_color_title">Sigtekornfarve</string>
+    <string name="crosshair_color_green">"Grøn"</string>
+    <string name="crosshair_color_red">"Rød"</string>
+    <string name="crosshair_color_cyan">Cyan</string>
+    <string name="crosshair_color_yellow">"Gul"</string>
+    <string name="crosshair_color_white">"Hvid"</string>
+    <string name="crosshair_color_blue">"Blå"</string>
+    <string name="crosshair_size_title">"Størrelse"</string>
+    <string name="crosshair_opacity_title">Gennemsigtighed</string>
+    <string name="crosshair_offset_x_title">X-forskydning</string>
+    <string name="crosshair_offset_y_title">Y-forskydning</string>
+    <string name="crosshair_reset_position_title">Nulstil position</string>
+    <string name="music_player_enabled_title">Musikstyring i spil</string>
+    <string name="music_player_enabled_summary">Vis globale medieafspilningsknapper i det svævende sidepanel</string>
+    <string name="no_music_playing">Ingen musik spiller</string>
+    <string name="tap_to_play">Tryk for at starte afspilning</string>
+</resources>

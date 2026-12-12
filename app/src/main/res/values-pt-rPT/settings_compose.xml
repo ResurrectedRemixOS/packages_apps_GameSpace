@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Jogos"</string>
+    <string name="settings_tab_settings">"Definições"</string>
+    <string name="settings_options_subtitle">Deixe cada sessão com a sensação certa.</string>
+    <string name="settings_crosshair_subtitle">Escolha sua mira. Ajuste sua pontaria.</string>
+    <string name="settings_notifications">Chamadas e notificações</string>
+    <string name="settings_display">Ecrã e gestos</string>
+    <string name="settings_sidebar">Barra lateral</string>
+    <string name="library_empty_title">Abra espaço para jogar</string>
+    <string name="library_empty_summary">Adicione um jogo para gerenciar seu desempenho e os controles no jogo.</string>
+    <string name="library_hero_title">Pronto quando você estiver</string>
+    <string name="library_hero_summary">Seus jogos e suas definições, tudo em um só lugar.</string>
+    <string name="game_options_title">Opções do jogo</string>
+    <string name="game_remove_title">Remover jogo</string>
+    <string name="game_remove_message">Remover %1$s da sua biblioteca?</string>
+    <string name="game_remove_action">Remover</string>
+    <string name="game_launch_unavailable">Este jogo não pode ser iniciado agora.</string>
+    <string name="game_driver_default">"Predefinição"</string>
+    <string name="game_driver_native">"Nativos"</string>
+    <string name="app_picker_search">"Pesquisar apps"</string>
+    <string name="app_picker_empty">Nenhum app para mostrar</string>
+    <string name="app_picker_no_results">"Sem apps correspondentes"</string>
+    <string name="app_picker_load_error">Não foi possível carregar seus apps</string>
+    <string name="action_retry">"Tentar novamente"</string>
+    <string name="action_back">"Anterior"</string>
+    <string name="search_clear">Limpar pesquisa</string>
+    <string name="crosshair_preview">Prévia da mira</string>
+    <string name="crosshair_appearance">"Aspeto"</string>
+    <string name="crosshair_position">Posição</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

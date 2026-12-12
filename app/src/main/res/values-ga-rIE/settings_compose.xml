@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">Cluichí</string>
+    <string name="settings_tab_settings">Socruithe</string>
+    <string name="game_driver_default">Réamhshocrú</string>
+    <string name="app_picker_search">Cuardaigh aipeanna</string>
+    <string name="app_picker_no_results">Gan aon aipeanna comhoiriúnacha</string>
+    <string name="action_retry">Bain triail eile as</string>
+    <string name="action_back">Ar ais</string>
+    <string name="search_clear">Glan cuardach</string>
+    <string name="crosshair_appearance">Dealramh</string>
+    <string name="crosshair_position">Seasamh</string>
+</resources>

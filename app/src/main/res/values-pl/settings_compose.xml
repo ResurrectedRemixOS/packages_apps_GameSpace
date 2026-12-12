@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Gry"</string>
+    <string name="settings_tab_settings">"Ustawienia"</string>
+    <string name="settings_options_subtitle">Niech każda sesja będzie dobra.</string>
+    <string name="settings_crosshair_subtitle">Wybierz celownik. Dopasuj precyzyjnie celowanie.</string>
+    <string name="settings_notifications">Połączenia i powiadomienia</string>
+    <string name="settings_display">Ekran i gesty</string>
+    <string name="settings_sidebar">Panel boczny</string>
+    <string name="library_empty_title">Zrób miejsce na grę</string>
+    <string name="library_empty_summary">Dodaj grę, aby zarządzać jej wydajnością i sterowaniem w grze.</string>
+    <string name="library_hero_title">Gotowe, gdy chcesz</string>
+    <string name="library_hero_summary">Twoje gry i ich ustawienia, wszystko w jednym miejscu.</string>
+    <string name="game_options_title">Opcje gry</string>
+    <string name="game_remove_title">Usuń grę</string>
+    <string name="game_remove_message">Usunąć %1$s z biblioteki?</string>
+    <string name="game_remove_action">Usuń</string>
+    <string name="game_launch_unavailable">Tej gry nie można teraz uruchomić.</string>
+    <string name="game_driver_default">"Domyślny"</string>
+    <string name="game_driver_native">"Proces natywny"</string>
+    <string name="app_picker_search">"Wyszukaj aplikacje"</string>
+    <string name="app_picker_empty">Brak aplikacji do wyświetlenia</string>
+    <string name="app_picker_no_results">"Brak pasujących aplikacji"</string>
+    <string name="app_picker_load_error">Nie udało się wczytać aplikacji</string>
+    <string name="action_retry">"Spróbuj ponownie"</string>
+    <string name="action_back">"Wstecz"</string>
+    <string name="search_clear">"Wyczyść wyszukiwanie"</string>
+    <string name="crosshair_preview">Podgląd celownika</string>
+    <string name="crosshair_appearance">"Wygląd"</string>
+    <string name="crosshair_position">Położenie</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

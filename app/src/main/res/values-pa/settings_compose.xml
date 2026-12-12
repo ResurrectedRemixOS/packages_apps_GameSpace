@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"ਗੇਮਾਂ"</string>
+    <string name="settings_tab_settings">"ਸੈਟਿੰਗਾਂ"</string>
+    <string name="settings_options_subtitle">ਹਰ ਸੈਸ਼ਨ ਨੂੰ ਠੀਕ ਮਹਿਸੂਸ ਹੋਣ ਦਿਓ।</string>
+    <string name="settings_crosshair_subtitle">ਆਪਣਾ ਰੈਟੀਕਲ ਚੁਣੋ। ਆਪਣਾ ਨਿਸ਼ਾਨਾ ਬਾਰੀਕ ਕਰੋ।</string>
+    <string name="settings_notifications">ਕਾਲਾਂ ਅਤੇ ਸੂਚਨਾਵਾਂ</string>
+    <string name="settings_display">ਡਿਸਪਲੇ ਅਤੇ ਇਸ਼ਾਰੇ</string>
+    <string name="settings_sidebar">ਸਾਈਡਬਾਰ</string>
+    <string name="library_empty_title">ਖੇਡ ਲਈ ਥਾਂ ਬਣਾਓ</string>
+    <string name="library_empty_summary">ਇਸਦੀ ਕਾਰਗੁਜ਼ਾਰੀ ਅਤੇ ਗੇਮ ਅੰਦਰਲੇ ਕੰਟਰੋਲ ਪ੍ਰਬੰਧਿਤ ਕਰਨ ਲਈ ਇੱਕ ਗੇਮ ਜੋੜੋ।</string>
+    <string name="library_hero_title">ਤੁਹਾਡੇ ਤਿਆਰ ਹੋਣ ਤੇ ਤਿਆਰ</string>
+    <string name="library_hero_summary">ਤੁਹਾਡੀਆਂ ਗੇਮਾਂ ਅਤੇ ਉਨ੍ਹਾਂ ਦੀਆਂ ਸੈਟਿੰਗਾਂ, ਸਭ ਇੱਕ ਥਾਂ ਤੇ।</string>
+    <string name="game_options_title">ਗੇਮ ਵਿਕਲਪ</string>
+    <string name="game_remove_title">ਗੇਮ ਹਟਾਓ</string>
+    <string name="game_remove_message">ਕੀ ਤੁਹਾਡੀ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚੋਂ %1$s ਹਟਾਉਣਾ ਹੈ?</string>
+    <string name="game_remove_action">ਹਟਾਓ</string>
+    <string name="game_launch_unavailable">ਇਹ ਗੇਮ ਹੁਣ ਚਲਾਈ ਨਹੀਂ ਜਾ ਸਕਦੀ।</string>
+    <string name="game_driver_default">"ਪੂਰਵ-ਨਿਰਧਾਰਿਤ"</string>
+    <string name="game_driver_native">"ਮੂਲ"</string>
+    <string name="app_picker_search">"ਐਪਾਂ ਖੋਜੋ"</string>
+    <string name="app_picker_empty">ਦਿਖਾਉਣ ਲਈ ਕੋਈ ਐਪ ਨਹੀਂ</string>
+    <string name="app_picker_no_results">"ਕੋਈ ਮੇਲ ਖਾਂਦੀ ਐਪ ਨਹੀਂ ਹੈ"</string>
+    <string name="app_picker_load_error">ਤੁਹਾਡੀਆਂ ਐਪਾਂ ਲੋਡ ਨਹੀਂ ਹੋ ਸਕੀਆਂ</string>
+    <string name="action_retry">"ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ"</string>
+    <string name="action_back">"ਪਿੱਛੇ"</string>
+    <string name="search_clear">"ਖੋਜ ਕਲੀਅਰ ਕਰੋ"</string>
+    <string name="crosshair_preview">ਕਰਾਸਹੇਅਰ ਝਲਕ</string>
+    <string name="crosshair_appearance">"ਦਿੱਖ"</string>
+    <string name="crosshair_position">ਸਥਿਤੀ</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

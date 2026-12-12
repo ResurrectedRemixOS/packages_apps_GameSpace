@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="game_list_title">ئامبار</string>
+    <string name="app_search_title">ئىزدە</string>
+    <string name="in_game_calls_no_action">مەشغۇلات يوق</string>
+    <string name="ringer_mode_silent">ئۈنسىز</string>
+    <string name="ringer_mode_vibrate">تىترەت</string>
+    <string name="game_mode_unsupported">قوللىمايدۇ</string>
+    <string name="game_mode_battery">توكدان</string>
+    <string name="save">ساقلا</string>
+    <string name="tile_wifi">Wi-Fi</string>
+    <string name="tile_settings">تەڭشەكلەر</string>
+    <string name="tile_flashlight">قول چىراغ</string>
+    <string name="tile_location">ئورنى</string>
+    <string name="tile_camera_privacy">كامېرا</string>
+    <string name="tile_mic_privacy">مىكروفون</string>
+    <string name="tile_caffeine">قەھۋەخانە ھالىتى</string>
+    <string name="tile_profiles">تەرجىمىھال</string>
+    <string name="tile_screenshot">ئېكراندىن تۇتۇلغان سۈرەت</string>
+    <string name="cd_accept">قوشۇل</string>
+    <string name="cd_dismiss">پەرۋا قىلما</string>
+    <string name="crosshair_color_green">يېشىل</string>
+    <string name="crosshair_color_red">قىزىل</string>
+    <string name="crosshair_color_cyan">توق يېشىل</string>
+    <string name="crosshair_color_yellow">سېرىق</string>
+    <string name="crosshair_color_white">ئاق</string>
+    <string name="crosshair_color_blue">كۆك</string>
+    <string name="crosshair_size_title">چوڭلۇقى</string>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="panel_gauge_fps_unit">fps</string>
+    <string name="panel_gauge_battery">"Batéria"</string>
+    <string name="panel_gauge_temp">Teplota</string>
+    <string name="panel_auto_brightness">Automatický jas</string>
+    <string name="game_driver_summary">Ovládač %1$s</string>
+    <string name="icon_idle_opacity_summary">Ako viditeľná zostane okrajová karta počas hrania</string>
+</resources>

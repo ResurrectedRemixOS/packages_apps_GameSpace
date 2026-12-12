@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Spill"</string>
+    <string name="settings_tab_settings">"Innstillinger"</string>
+    <string name="settings_options_subtitle">Få hver økt til å føles riktig.</string>
+    <string name="settings_crosshair_subtitle">Velg siktet ditt. Finjuster sikteet.</string>
+    <string name="settings_notifications">Anrop og varsler</string>
+    <string name="settings_display">Skjerm og bevegelser</string>
+    <string name="settings_sidebar">Sidepanel</string>
+    <string name="library_empty_title">Gi plass til spill</string>
+    <string name="library_empty_summary">Legg til et spill for å styre ytelsen og kontrollene i spillet.</string>
+    <string name="library_hero_title">Klar når du er det</string>
+    <string name="library_hero_summary">Spillene dine og innstillingene deres, samlet på ett sted.</string>
+    <string name="game_options_title">Spillalternativer</string>
+    <string name="game_remove_title">Fjern spill</string>
+    <string name="game_remove_message">Fjerne %1$s fra biblioteket ditt?</string>
+    <string name="game_remove_action">Fjern</string>
+    <string name="game_launch_unavailable">Dette spillet kan ikke startes akkurat nå.</string>
+    <string name="game_driver_default">"Standard"</string>
+    <string name="game_driver_native">"Innebygd"</string>
+    <string name="app_picker_search">"Søk etter apper"</string>
+    <string name="app_picker_empty">Ingen apper å vise</string>
+    <string name="app_picker_no_results">"Ingen samsvarende apper"</string>
+    <string name="app_picker_load_error">Kunne ikke laste appene dine</string>
+    <string name="action_retry">"Prøv på nytt"</string>
+    <string name="action_back">"Tilbake"</string>
+    <string name="search_clear">"Slett søk"</string>
+    <string name="crosshair_preview">Forhåndsvisning av sikte</string>
+    <string name="crosshair_appearance">"Utseende"</string>
+    <string name="crosshair_position">Posisjon</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

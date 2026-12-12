@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Απενεργοποίηση διπλού πατήματος για αναστολή</string>
+    <string name="double_tap_to_sleep_summary">Απενεργοποίηση διπλού πατήματος στη γραμμή κατάστασης για αναστολή ενώ παίζεις</string>
+    <string name="incoming_call">Εισερχόμενη κλήση…</string>
+    <string name="crosshair_settings_title">Προσαρμοσμένος σταυρός</string>
+    <string name="crosshair_settings_summary">Εμφάνιση προσαρμοσμένων σταυρών σκοπευτή στο κέντρο της οθόνης</string>
+    <string name="tile_crosshair">Σταυρός</string>
+    <string name="crosshair_style_title">Στυλ σταυρού</string>
+    <string name="crosshair_style_entry">Στυλ %1$d</string>
+    <string name="crosshair_color_title">Χρώμα σταυρού</string>
+    <string name="crosshair_color_green">"Πράσινο"</string>
+    <string name="crosshair_color_red">"Κόκκινο"</string>
+    <string name="crosshair_color_cyan">"Κυανό"</string>
+    <string name="crosshair_color_yellow">"Κίτρινο"</string>
+    <string name="crosshair_color_white">"Λευκό"</string>
+    <string name="crosshair_color_blue">"Μπλε"</string>
+    <string name="crosshair_size_title">"Μέγεθος"</string>
+    <string name="crosshair_opacity_title">Αδιαφάνεια</string>
+    <string name="crosshair_offset_x_title">Απόκλιση X</string>
+    <string name="crosshair_offset_y_title">Απόκλιση Y</string>
+    <string name="crosshair_reset_position_title">Επαναφορά θέσης</string>
+    <string name="music_player_enabled_title">Χειριστήριο μουσικής εντός παιχνιδιού</string>
+    <string name="music_player_enabled_summary">Εμφάνιση καθολικών στοιχείων ελέγχου αναπαραγωγής μέσα στην πλωτή πλευρική γραμμή</string>
+    <string name="no_music_playing">Δεν παίζει μουσική</string>
+    <string name="tap_to_play">Πάτησε για έναρξη αναπαραγωγής</string>
+</resources>

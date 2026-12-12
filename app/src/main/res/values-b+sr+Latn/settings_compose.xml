@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Igre"</string>
+    <string name="settings_tab_settings">"Podešavanja"</string>
+    <string name="settings_options_subtitle">Neka svaka sesija bude pravilna.</string>
+    <string name="settings_crosshair_subtitle">Izaberite nišan. Podesite ciljanje.</string>
+    <string name="settings_notifications">Pozivi i obaveštenja</string>
+    <string name="settings_display">Prikaz i pokreti</string>
+    <string name="settings_sidebar">Bočna traka</string>
+    <string name="library_empty_title">Napravite prostor za igru</string>
+    <string name="library_empty_summary">Dodajte igru da biste upravljali njenim performansama i kontrolama u igri.</string>
+    <string name="library_hero_title">Spremno kad ste vi</string>
+    <string name="library_hero_summary">Vaše igre i njihova podešavanja, na jednom mestu.</string>
+    <string name="game_options_title">Opcije igre</string>
+    <string name="game_remove_title">Ukloni igru</string>
+    <string name="game_remove_action">Ukloni</string>
+    <string name="game_launch_unavailable">Ova igra se trenutno ne može pokrenuti.</string>
+    <string name="game_driver_default">"Podrazumevano"</string>
+    <string name="game_driver_native">"Izvorni"</string>
+    <string name="app_picker_search">"Pretražite aplikacije"</string>
+    <string name="app_picker_empty">Nema aplikacija za prikaz</string>
+    <string name="app_picker_no_results">"Nema aplikacija koje se podudaraju"</string>
+    <string name="app_picker_load_error">Ne mogu da učitam vaše aplikacije</string>
+    <string name="action_retry">"Probaj ponovo"</string>
+    <string name="action_back">"Nazad"</string>
+    <string name="search_clear">"Brisanje pretrage"</string>
+    <string name="crosshair_preview">Pregled nišana</string>
+    <string name="crosshair_appearance">"Izgled"</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

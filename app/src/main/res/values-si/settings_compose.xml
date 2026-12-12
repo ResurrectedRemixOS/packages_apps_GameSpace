@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"ක්‍රීඩා"</string>
+    <string name="settings_tab_settings">"සැකසීම්"</string>
+    <string name="settings_options_subtitle">සෑම සැසියක්ම නිවැරදි ලෙස දැනෙන්න සලසන්න.</string>
+    <string name="settings_crosshair_subtitle">ඔබේ ඉලක්ක රේඛාව තෝරන්න. ඔබේ ඉලක්කය සියුම්ව සකසන්න.</string>
+    <string name="settings_notifications">ඇමතුම් සහ දැනුම්දීම්</string>
+    <string name="settings_display">සංදර්ශකය සහ ඉංගිත</string>
+    <string name="settings_sidebar">පාර්ශ්ව තීරුව</string>
+    <string name="library_empty_title">ක්‍රීඩාවට ඉඩ සාදන්න</string>
+    <string name="library_empty_summary">එහි කාර්ය සාධනය සහ ක්‍රීඩා තුළ පාලන කළමනාකරණය කිරීමට ක්‍රීඩාවක් එක් කරන්න.</string>
+    <string name="library_hero_title">ඔබ සූදානමින් සිටින විට</string>
+    <string name="library_hero_summary">ඔබේ ක්‍රීඩා සහ ඒවායේ සැකසීම්, සියල්ල එක් තැනක.</string>
+    <string name="game_options_title">ක්‍රීඩා විකල්ප</string>
+    <string name="game_remove_title">ක්‍රීඩාව ඉවත් කරන්න</string>
+    <string name="game_remove_message">ඔබේ පුස්තකාලයෙන් %1$s ඉවත් කරන්නද?</string>
+    <string name="game_remove_action">ඉවත් කරන්න</string>
+    <string name="game_launch_unavailable">මෙම ක්‍රීඩාව දැන් දියත් කළ නොහැක.</string>
+    <string name="game_driver_default">"පෙරනිමි"</string>
+    <string name="game_driver_native">"ජන්ම"</string>
+    <string name="app_picker_search">"යෙදුම් සොයන්න"</string>
+    <string name="app_picker_empty">කිසිදු යෙදුමක් පෙන්වීමට නැත</string>
+    <string name="app_picker_no_results">"ගැළපෙන යෙදුම් කිසිවක් නැත"</string>
+    <string name="app_picker_load_error">ඔබේ යෙදුම් පූරණය කළ නොහැක</string>
+    <string name="action_retry">"නැවත උත්සාහ කරන්න"</string>
+    <string name="action_back">"ආපසු"</string>
+    <string name="search_clear">"සෙවීම හිස් කරන්න"</string>
+    <string name="crosshair_preview">බාගර පෙරදසුන</string>
+    <string name="crosshair_appearance">"පෙනුම"</string>
+    <string name="crosshair_position">පිහිටීම</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

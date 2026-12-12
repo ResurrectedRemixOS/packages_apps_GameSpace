@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"游戏"</string>
+    <string name="settings_tab_settings">"设置"</string>
+    <string name="settings_options_subtitle">让每次游戏都顺手。</string>
+    <string name="settings_crosshair_subtitle">选择准星，精调瞄准。</string>
+    <string name="settings_notifications">通话与通知</string>
+    <string name="settings_display">显示与手势</string>
+    <string name="settings_sidebar">侧边栏</string>
+    <string name="library_empty_title">为游戏留出空间</string>
+    <string name="library_empty_summary">添加游戏后即可管理其性能和游戏内控制。</string>
+    <string name="library_hero_title">随时准备就绪</string>
+    <string name="library_hero_summary">你的游戏及其设置，都集中在这里。</string>
+    <string name="game_options_title">游戏选项</string>
+    <string name="game_remove_title">移除游戏</string>
+    <string name="game_remove_message">从你的游戏库中移除 %1$s？</string>
+    <string name="game_remove_action">移除</string>
+    <string name="game_launch_unavailable">此游戏目前无法启动。</string>
+    <string name="game_driver_default">"默认"</string>
+    <string name="game_driver_native">"本地"</string>
+    <string name="app_picker_search">"搜索应用"</string>
+    <string name="app_picker_empty">没有可显示的应用</string>
+    <string name="app_picker_no_results">"没有相符的应用"</string>
+    <string name="app_picker_load_error">无法加载你的应用</string>
+    <string name="action_retry">"重试"</string>
+    <string name="action_back">"返回"</string>
+    <string name="search_clear">"清除搜索内容"</string>
+    <string name="crosshair_preview">准星预览</string>
+    <string name="crosshair_appearance">外观</string>
+    <string name="crosshair_position">位置</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

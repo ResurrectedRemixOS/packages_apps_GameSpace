@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"ហ្គេម"</string>
+    <string name="settings_tab_settings">"ការកំណត់"</string>
+    <string name="settings_options_subtitle">ធ្វើឱ្យគ្រប់វគ្គមានអារម្មណ៍ត្រឹមត្រូវ។</string>
+    <string name="settings_crosshair_subtitle">ជ្រើសរើសគោលដៅរបស់អ្នក។ កែសម្រួលការសម្លឹងរបស់អ្នកឱ្យបានល្អ។</string>
+    <string name="settings_notifications">ការហៅ និងការជូនដំណឹង</string>
+    <string name="settings_display">ការបង្ហាញ និងចលនា</string>
+    <string name="settings_sidebar">របារចំហៀង</string>
+    <string name="library_empty_title">បង្កើតកន្លែងសម្រាប់ការលេង</string>
+    <string name="library_empty_summary">បន្ថែមហ្គេមមួយដើម្បីគ្រប់គ្រងដំណើរការ និងការគ្រប់គ្រងក្នុងហ្គេម។</string>
+    <string name="library_hero_title">រួចរាល់នៅពេលអ្នករួចរាល់</string>
+    <string name="library_hero_summary">ហ្គេម និងការកំណត់របស់អ្នក នៅកន្លែងតែមួយ។</string>
+    <string name="game_options_title">ជម្រើសហ្គេម</string>
+    <string name="game_remove_title">ដកហ្គេមចេញ</string>
+    <string name="game_remove_message">ដក %1$s ចេញពីបណ្ណាល័យរបស់អ្នកឬ?</string>
+    <string name="game_remove_action">ដកចេញ</string>
+    <string name="game_launch_unavailable">មិនអាចចាប់ផ្តើមហ្គេមនេះបានទេនៅពេលនេះ។</string>
+    <string name="game_driver_default">"លំនាំដើម"</string>
+    <string name="game_driver_native">"ដើម"</string>
+    <string name="app_picker_search">"ស្វែងរក​កម្មវិធី"</string>
+    <string name="app_picker_empty">គ្មានកម្មវិធីត្រូវបង្ហាញ</string>
+    <string name="app_picker_no_results">"គ្មានកម្មវិធីដែលត្រូវគ្នាទេ"</string>
+    <string name="app_picker_load_error">មិនអាចផ្ទុកកម្មវិធីរបស់អ្នកបានទេ</string>
+    <string name="action_retry">"ព្យាយាមម្ដងទៀត"</string>
+    <string name="action_back">"ថយក្រោយ"</string>
+    <string name="search_clear">"សម្អាត​ការ​ស្វែងរក"</string>
+    <string name="crosshair_preview">ការមើលជាមុនសញ្ញាគោលដៅ</string>
+    <string name="crosshair_appearance">"រូបរាង"</string>
+    <string name="crosshair_position">ទីតាំង</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

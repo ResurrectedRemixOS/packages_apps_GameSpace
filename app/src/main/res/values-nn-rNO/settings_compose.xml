@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">Spel</string>
+    <string name="settings_tab_settings">Innstillingar</string>
+    <string name="game_driver_default">Standard</string>
+    <string name="game_driver_native">Innebygd</string>
+    <string name="app_picker_search">Søk etter appar</string>
+    <string name="app_picker_no_results">Ingen samsvarande appar</string>
+    <string name="action_retry">Prøv på nytt</string>
+    <string name="action_back">Tilbake</string>
+    <string name="search_clear">Tøm søk</string>
+    <string name="crosshair_appearance">Utsjånad</string>
+    <string name="crosshair_position">Plassering</string>
+</resources>

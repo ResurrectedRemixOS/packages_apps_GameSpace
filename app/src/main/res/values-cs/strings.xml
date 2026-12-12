@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Vypnout dvojklepnutí pro uspání</string>
+    <string name="double_tap_to_sleep_summary">Vypnout dvojklepnutí na stavovém řádku pro uspání během hry</string>
+    <string name="incoming_call">Příchozí hovor…</string>
+    <string name="crosshair_settings_title">Vlastní zaměřovač</string>
+    <string name="crosshair_settings_summary">Zobrazit na obrazovce vycentrovaná vlastní mířidla</string>
+    <string name="tile_crosshair">Zaměřovač</string>
+    <string name="crosshair_style_title">Styl zaměřovače</string>
+    <string name="crosshair_style_entry">Styl %1$d</string>
+    <string name="crosshair_color_title">Barva zaměřovače</string>
+    <string name="crosshair_color_green">"Zelená"</string>
+    <string name="crosshair_color_red">"Červená"</string>
+    <string name="crosshair_color_cyan">"Azurová"</string>
+    <string name="crosshair_color_yellow">"Žlutá"</string>
+    <string name="crosshair_color_white">"Bílá"</string>
+    <string name="crosshair_color_blue">"Modrá"</string>
+    <string name="crosshair_size_title">"Velikost"</string>
+    <string name="crosshair_opacity_title">Krytí</string>
+    <string name="crosshair_offset_x_title">Posun X</string>
+    <string name="crosshair_offset_y_title">Posun Y</string>
+    <string name="crosshair_reset_position_title">Obnovit pozici</string>
+    <string name="music_player_enabled_title">Ovladač hudby ve hře</string>
+    <string name="music_player_enabled_summary">Zobrazit ovládání přehrávání médií v plovoucím postranním panelu</string>
+    <string name="no_music_playing">Nic se nepřehrává</string>
+    <string name="tap_to_play">Klepnutím spustíte přehrávání</string>
+</resources>

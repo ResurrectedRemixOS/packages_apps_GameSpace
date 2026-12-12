@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Poista kaksoisnapautus unitilaan</string>
+    <string name="double_tap_to_sleep_summary">Poista tilapalkin kaksoisnapautus unitilaan pelin aikana</string>
+    <string name="incoming_call">Saapuva puhelu…</string>
+    <string name="crosshair_settings_title">Mukautettu tähtäin</string>
+    <string name="crosshair_settings_summary">Näytä keskitetyt mukautetut tähtäinpeitteet näytöllä</string>
+    <string name="tile_crosshair">Tähtäin</string>
+    <string name="crosshair_style_title">Tähtäimen tyyli</string>
+    <string name="crosshair_style_entry">Tyyli %1$d</string>
+    <string name="crosshair_color_title">Tähtäimen väri</string>
+    <string name="crosshair_color_green">"Vihreä"</string>
+    <string name="crosshair_color_red">"Punainen"</string>
+    <string name="crosshair_color_cyan">"Syaani"</string>
+    <string name="crosshair_color_yellow">"Keltainen"</string>
+    <string name="crosshair_color_white">"Valkoinen"</string>
+    <string name="crosshair_color_blue">"Sininen"</string>
+    <string name="crosshair_size_title">"Koko"</string>
+    <string name="crosshair_opacity_title">Läpinäkyvyys</string>
+    <string name="crosshair_offset_x_title">X-siirtymä</string>
+    <string name="crosshair_offset_y_title">Y-siirtymä</string>
+    <string name="crosshair_reset_position_title">Palauta sijainti</string>
+    <string name="music_player_enabled_title">Pelin musiikkiohjain</string>
+    <string name="music_player_enabled_summary">Näytä yleiset median toistimen ohjaimet kelluvan sivupalkin sisällä</string>
+    <string name="no_music_playing">Ei musiikkia soimassa</string>
+    <string name="tap_to_play">Aloita toisto napauttamalla</string>
+</resources>

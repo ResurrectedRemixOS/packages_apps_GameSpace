@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Jeux"</string>
+    <string name="settings_tab_settings">"Paramètres"</string>
+    <string name="settings_options_subtitle">Rendez chaque session agréable.</string>
+    <string name="settings_crosshair_subtitle">Choisissez votre viseur. Affinez votre visée.</string>
+    <string name="settings_notifications">Appels &amp; notifications</string>
+    <string name="settings_display">Affichage &amp; gestes</string>
+    <string name="settings_sidebar">Barre latérale</string>
+    <string name="library_empty_title">Faites de la place pour jouer</string>
+    <string name="library_empty_summary">Ajoutez un jeu pour gérer ses performances et ses commandes en jeu.</string>
+    <string name="library_hero_title">Prêt quand vous l\'êtes</string>
+    <string name="library_hero_summary">Vos jeux et leurs paramètres, réunis au même endroit.</string>
+    <string name="game_options_title">Options de jeu</string>
+    <string name="game_remove_title">Supprimer le jeu</string>
+    <string name="game_remove_message">Supprimer %1$s de votre bibliothèque ?</string>
+    <string name="game_remove_action">Retirer</string>
+    <string name="game_launch_unavailable">Ce jeu ne peut pas être lancé pour le moment.</string>
+    <string name="game_driver_default">"Par défaut"</string>
+    <string name="game_driver_native">"Natif"</string>
+    <string name="app_picker_search">"Rechercher dans les applications"</string>
+    <string name="app_picker_empty">Aucune application à afficher</string>
+    <string name="app_picker_no_results">"Aucune application correspondante"</string>
+    <string name="app_picker_load_error">Impossible de charger vos applications</string>
+    <string name="action_retry">"Réessayer"</string>
+    <string name="action_back">"Retour"</string>
+    <string name="search_clear">"Effacer la recherche"</string>
+    <string name="crosshair_preview">Aperçu du viseur</string>
+    <string name="crosshair_appearance">"Apparence"</string>
+    <string name="crosshair_position">Position</string>
+    <string name="settings_value_dp">%1$d dp</string>
+    <plurals name="library_game_count">
+        <item quantity="one">%d jeu</item>
+        <item quantity="many">%d jeux</item>
+        <item quantity="other">%d jeux</item>
+    </plurals>
+    <plurals name="quick_start_app_count">
+        <item quantity="one">%d application sélectionnée</item>
+        <item quantity="many">%d applications sélectionnées</item>
+        <item quantity="other">%d applications sélectionnées</item>
+    </plurals>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"ಗೇಮ್‌ಗಳು"</string>
+    <string name="settings_tab_settings">"ಸೆಟ್ಟಿಂಗ್‌ಗಳು"</string>
+    <string name="settings_options_subtitle">ಪ್ರತಿಯೊಂದು ಸೆಷನ್ ಸರಿಯೆನಿಸುವಂತೆ ಮಾಡಿ.</string>
+    <string name="settings_crosshair_subtitle">ನಿಮ್ಮ ರೆಟಿಕಲ್ ಆಯ್ಕೆಮಾಡಿ. ನಿಮ್ಮ ಗುರಿಯನ್ನು ಸೂಕ್ಷ್ಮವಾಗಿ ಹೊಂದಿಸಿ.</string>
+    <string name="settings_notifications">ಕರೆಗಳು ಮತ್ತು ನೋಟಿಫಿಕೇಶನ್‌ಗಳು</string>
+    <string name="settings_display">ಡಿಸ್‌ಪ್ಲೇ ಮತ್ತು ಸನ್ನೆಗಳು</string>
+    <string name="settings_sidebar">ಸೈಡ್‌ಬಾರ್</string>
+    <string name="library_empty_title">ಆಟಕ್ಕೆ ಜಾಗ ಮಾಡಿ</string>
+    <string name="library_empty_summary">ಅದರ ಕಾರ್ಯಕ್ಷಮತೆ ಮತ್ತು ಆಟದೊಳಗಿನ ನಿಯಂತ್ರಣಗಳನ್ನು ನಿರ್ವಹಿಸಲು ಆಟವೊಂದನ್ನು ಸೇರಿಸಿ.</string>
+    <string name="library_hero_title">ನೀವು ಸಿದ್ಧರಾದಾಗ ಆರಂಭಿಸೋಣ</string>
+    <string name="library_hero_summary">ನಿಮ್ಮ ಆಟಗಳು ಮತ್ತು ಅವುಗಳ ಸೆಟ್ಟಿಂಗ್‌ಗಳು, ಎಲ್ಲವೂ ಒಂದೇ ಸ್ಥಳದಲ್ಲಿ.</string>
+    <string name="game_options_title">ಆಟದ ಆಯ್ಕೆಗಳು</string>
+    <string name="game_remove_title">ಆಟವನ್ನು ತೆಗೆದುಹಾಕಿ</string>
+    <string name="game_remove_message">ನಿಮ್ಮ ಲೈಬ್ರರಿಯಿಂದ %1$s ಅನ್ನು ತೆಗೆದುಹಾಕಬೇಕೇ?</string>
+    <string name="game_remove_action">ತೆಗೆದುಹಾಕಿ</string>
+    <string name="game_launch_unavailable">ಈ ಆಟವನ್ನು ಈಗ ಪ್ರಾರಂಭಿಸಲಾಗುವುದಿಲ್ಲ.</string>
+    <string name="game_driver_default">"ಡೀಫಾಲ್ಟ್"</string>
+    <string name="game_driver_native">"ಸ್ಥಳೀಯ"</string>
+    <string name="app_picker_search">"ಆ್ಯಪ್‍ಗಳನ್ನು ಹುಡುಕಿ"</string>
+    <string name="app_picker_empty">ತೋರಿಸಲು ಆ್ಯಪ್‌ಗಳಿಲ್ಲ</string>
+    <string name="app_picker_no_results">"ಹೊಂದಿಕೆಯಾಗುವ ಆ್ಯಪ್‌ಗಳಿಲ್ಲ"</string>
+    <string name="app_picker_load_error">ನಿಮ್ಮ ಆ್ಯಪ್‌ಗಳನ್ನು ಲೋಡ್ ಮಾಡಲಾಗಲಿಲ್ಲ</string>
+    <string name="action_retry">"ಪುನಃ ಪ್ರಯತ್ನಿಸಿ"</string>
+    <string name="action_back">"ಹಿಂದಕ್ಕೆ"</string>
+    <string name="search_clear">"ಹುಡುಕಾಟವನ್ನು ತೆರವುಗೊಳಿಸಿ"</string>
+    <string name="crosshair_preview">ಕ್ರಾಸ್‌ಹೇರ್ ಪೂರ್ವವೀಕ್ಷಣೆ</string>
+    <string name="crosshair_appearance">"ನೋಟ"</string>
+    <string name="crosshair_position">ಸ್ಥಾನ</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

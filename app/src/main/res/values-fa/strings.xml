@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">غیرفعال کردن دوضربه برای خواب</string>
+    <string name="double_tap_to_sleep_summary">وقتی در بازی هستید، دوضربه روی نوار وضعیت برای خواب غیرفعال شود</string>
+    <string name="incoming_call">تماس ورودی…</string>
+    <string name="crosshair_settings_title">نشانگر سفارشی</string>
+    <string name="crosshair_settings_summary">نشانگرهای هدف‌گیری سفارشی وسط صفحه را نمایش دهد</string>
+    <string name="tile_crosshair">نشانگر</string>
+    <string name="crosshair_style_title">سبک نشانگر</string>
+    <string name="crosshair_style_entry">سبک %1$d</string>
+    <string name="crosshair_color_title">رنگ نشانگر</string>
+    <string name="crosshair_color_green">"سبز"</string>
+    <string name="crosshair_color_red">"قرمز"</string>
+    <string name="crosshair_color_cyan">"فیروزه‌ای"</string>
+    <string name="crosshair_color_yellow">"زرد"</string>
+    <string name="crosshair_color_white">"سفید"</string>
+    <string name="crosshair_color_blue">"آبی"</string>
+    <string name="crosshair_size_title">"اندازه"</string>
+    <string name="crosshair_opacity_title">کدورت</string>
+    <string name="crosshair_offset_x_title">جابه‌جایی X</string>
+    <string name="crosshair_offset_y_title">جابه‌جایی Y</string>
+    <string name="crosshair_reset_position_title">بازنشانی موقعیت</string>
+    <string name="music_player_enabled_title">کنترل موسیقی درون‌بازی</string>
+    <string name="music_player_enabled_summary">کنترل‌های پخش رسانه سراسری را در نوار کناری شناور نشان می‌دهد</string>
+    <string name="no_music_playing">موسیقی در حال پخش نیست</string>
+    <string name="tap_to_play">برای شروع پخش ضربه بزنید</string>
+</resources>

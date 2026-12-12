@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="panel_gauge_fps_unit">fps</string>
+    <string name="panel_gauge_battery">"Батарея"</string>
+    <string name="panel_gauge_temp">Температура</string>
+    <string name="panel_auto_brightness">Автоматтык жарыктык</string>
+    <string name="game_driver_summary">%1$s драйвери</string>
+    <string name="icon_idle_opacity_summary">Оюн учурунда четки өтмө канчалык көрүнүп турат</string>
+</resources>

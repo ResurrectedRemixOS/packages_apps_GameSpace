@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="panel_gauge_fps_unit">fps</string>
+    <string name="panel_gauge_battery">"Pil"</string>
+    <string name="panel_gauge_temp">Sıc.</string>
+    <string name="panel_auto_brightness">Otomatik parlaklık</string>
+    <string name="game_driver_summary">%1$s sürücüsü</string>
+    <string name="icon_idle_opacity_summary">Oyun oynarken kenar sekmesinin ne kadar görünür kalacağı</string>
+</resources>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Mga Laro"</string>
+    <string name="settings_tab_settings">"Mga Setting"</string>
+    <string name="settings_options_subtitle">Gawing maayos ang bawat sesyon.</string>
+    <string name="settings_crosshair_subtitle">Pumili ng iyong reticle. I-fine-tune ang iyong target.</string>
+    <string name="settings_notifications">Mga tawag &amp; notification</string>
+    <string name="settings_display">Display &amp; mga galaw</string>
+    <string name="settings_sidebar">Sidebar</string>
+    <string name="library_empty_title">Maglaan ng puwang para sa laro</string>
+    <string name="library_empty_summary">Magdagdag ng laro para pamahalaan ang performance at mga kontrol nito sa laro.</string>
+    <string name="library_hero_title">Handa kapag handa ka na</string>
+    <string name="library_hero_summary">Ang iyong mga laro at ang kanilang mga setting, lahat sa iisang lugar.</string>
+    <string name="game_options_title">Mga opsyon sa laro</string>
+    <string name="game_remove_title">Alisin ang laro</string>
+    <string name="game_remove_message">Alisin ang %1$s sa iyong library?</string>
+    <string name="game_remove_action">Alisin</string>
+    <string name="game_launch_unavailable">Hindi mabuksan ang larong ito sa ngayon.</string>
+    <string name="game_driver_default">Default</string>
+    <string name="game_driver_native">Native</string>
+    <string name="app_picker_search">"Maghanap ng mga app"</string>
+    <string name="app_picker_empty">Walang app na ipapakita</string>
+    <string name="app_picker_no_results">"Walang katugmang app"</string>
+    <string name="app_picker_load_error">Hindi na-load ang iyong mga app</string>
+    <string name="action_retry">"Subukan ulit"</string>
+    <string name="action_back">"Bumalik"</string>
+    <string name="search_clear">"I-clear ang paghahanap"</string>
+    <string name="crosshair_preview">Preview ng crosshair</string>
+    <string name="crosshair_appearance">"Hitsura"</string>
+    <string name="crosshair_position">Posisyon</string>
+    <string name="settings_value_dp">%1$d dp</string>
+    <plurals name="library_game_count">
+        <item quantity="one">%d laro</item>
+        <item quantity="other">%d na laro</item>
+    </plurals>
+    <plurals name="quick_start_app_count">
+        <item quantity="one">%d app ang napili</item>
+        <item quantity="other">%d na app ang napili</item>
+    </plurals>
+</resources>

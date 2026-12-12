@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="app_search_title">Nadi</string>
+    <string name="in_game_calls_no_action">Ulac tigawt</string>
+    <string name="ringer_mode_silent">Ulac sut</string>
+    <string name="ringer_mode_vibrate">Senhez</string>
+    <string name="game_mode_unsupported">Ur ittwasefrak ara</string>
+    <string name="game_mode_performance">Amlazmar</string>
+    <string name="game_mode_battery">Aẓru</string>
+    <string name="save">Sekles</string>
+    <string name="tile_wifi">Wi-Fi</string>
+    <string name="tile_settings">Iɣewwaṛen</string>
+    <string name="tile_flashlight">Taftilt n lǧib</string>
+    <string name="tile_location">Adig</string>
+    <string name="tile_battery_saver">Aḥraz n uẓru</string>
+    <string name="tile_data_saver">Aḥraz n isefka</string>
+    <string name="tile_camera_privacy">Takamiṛat</string>
+    <string name="tile_mic_privacy">Asawaḍ</string>
+    <string name="tile_caffeine">Kafiyin</string>
+    <string name="tile_cast">Snewzi</string>
+    <string name="tile_profiles">Imuɣna</string>
+    <string name="tile_screenshot">Tuṭṭfa n wegdil</string>
+    <string name="cd_reject">Agi</string>
+    <string name="cd_accept">Qbel</string>
+    <string name="cd_dismiss">Suref</string>
+    <string name="crosshair_color_green">Adal</string>
+    <string name="crosshair_color_red">Azeggaɣ</string>
+    <string name="crosshair_color_yellow">Awraɣ</string>
+    <string name="crosshair_color_white">Amellal</string>
+    <string name="crosshair_color_blue">Azegzaw</string>
+    <string name="crosshair_size_title">Tiddi</string>
+</resources>

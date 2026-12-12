@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_settings">Cunfiguratziones</string>
+    <string name="game_driver_default">Predefinidu</string>
+    <string name="app_picker_search">Chirca aplicatziones</string>
+    <string name="action_retry">Torra·bi a proare</string>
+    <string name="action_back">In segus</string>
+    <string name="search_clear">Cantzella sa chirca</string>
+    <string name="crosshair_position">Positzione</string>
+</resources>

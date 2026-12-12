@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Jocs"</string>
+    <string name="settings_tab_settings">"Configuració"</string>
+    <string name="settings_options_subtitle">Fes que cada sessió se senti bé.</string>
+    <string name="settings_crosshair_subtitle">Tria la teva mira. Ajusta la punteria.</string>
+    <string name="settings_notifications">Trucades i notificacions</string>
+    <string name="settings_display">Pantalla i gestos</string>
+    <string name="settings_sidebar">Barra lateral</string>
+    <string name="library_empty_title">Fes lloc per jugar</string>
+    <string name="library_empty_summary">Afegeix un joc per gestionar-ne el rendiment i els controls integrats.</string>
+    <string name="library_hero_title">Preparat quan vulguis</string>
+    <string name="library_hero_summary">Els teus jocs i la seva configuració, tot en un lloc.</string>
+    <string name="game_options_title">Opcions del joc</string>
+    <string name="game_remove_title">Suprimeix el joc</string>
+    <string name="game_remove_message">Vols suprimir %1$s de la biblioteca?</string>
+    <string name="game_remove_action">Elimina</string>
+    <string name="game_launch_unavailable">Aquest joc no es pot iniciar ara mateix.</string>
+    <string name="game_driver_default">"Predeterminat"</string>
+    <string name="game_driver_native">"Nadiu"</string>
+    <string name="app_picker_search">"Cerca aplicacions"</string>
+    <string name="app_picker_empty">No hi ha aplicacions per mostrar</string>
+    <string name="app_picker_no_results">"No hi ha cap aplicació coincident"</string>
+    <string name="app_picker_load_error">No s\'han pogut carregar les aplicacions</string>
+    <string name="action_retry">"Torna-ho a provar"</string>
+    <string name="action_back">"Enrere"</string>
+    <string name="search_clear">"Esborra la cerca"</string>
+    <string name="crosshair_preview">Vista prèvia de la mira</string>
+    <string name="crosshair_appearance">"Aparença"</string>
+    <string name="crosshair_position">Posició</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

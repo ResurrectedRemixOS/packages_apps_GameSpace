@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Jokoak"</string>
+    <string name="settings_tab_settings">"Ezarpenak"</string>
+    <string name="settings_options_subtitle">Egin saio bakoitza egoki sentitzea.</string>
+    <string name="settings_crosshair_subtitle">Aukeratu zeure gurutzea. Doitu zeure apuntatzea.</string>
+    <string name="settings_notifications">Deiak eta jakinarazpenak</string>
+    <string name="settings_display">Pantaila eta keinuak</string>
+    <string name="settings_sidebar">Alboko barra</string>
+    <string name="library_empty_title">Egin tokia jolasteko</string>
+    <string name="library_empty_summary">Gehitu joko bat haren errendimendua eta jokoko kontrolak kudeatzeko.</string>
+    <string name="library_hero_title">Prest zaudenean</string>
+    <string name="library_hero_summary">Zure jokoak eta haien ezarpenak, leku bakar batean.</string>
+    <string name="game_options_title">Joko-aukerak</string>
+    <string name="game_remove_title">Kendu jokoa</string>
+    <string name="game_remove_message">%1$s zure liburutegitik kendu nahi duzu?</string>
+    <string name="game_remove_action">Kendu</string>
+    <string name="game_launch_unavailable">Joko hau ezin da orain abiarazi.</string>
+    <string name="game_driver_default">"Lehenetsia"</string>
+    <string name="game_driver_native">"Natiboa"</string>
+    <string name="app_picker_search">"Bilatu aplikazioetan"</string>
+    <string name="app_picker_empty">Ez dago erakusteko aplikaziorik</string>
+    <string name="app_picker_no_results">"Ez dago bat datorren aplikaziorik"</string>
+    <string name="app_picker_load_error">Ezin izan dira aplikazioak kargatu</string>
+    <string name="action_retry">"Saiatu berriro"</string>
+    <string name="action_back">"Atzera"</string>
+    <string name="search_clear">"Garbitu bilaketa"</string>
+    <string name="crosshair_preview">Gurutzearen aurrebista</string>
+    <string name="crosshair_appearance">"Itxura"</string>
+    <string name="crosshair_position">Posizioa</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

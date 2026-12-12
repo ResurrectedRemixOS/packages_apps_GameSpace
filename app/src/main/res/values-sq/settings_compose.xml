@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Lojëra"</string>
+    <string name="settings_tab_settings">"Cilësimet"</string>
+    <string name="settings_options_subtitle">Bëje çdo seancë të ndihet e saktë.</string>
+    <string name="settings_crosshair_subtitle">Zgjidh shenjuesin tënd. Rregullo me hollësi synimin.</string>
+    <string name="settings_notifications">Thirrjet &amp; njoftimet</string>
+    <string name="settings_display">Ekrani &amp; gjestet</string>
+    <string name="settings_sidebar">Shiriti anësor</string>
+    <string name="library_empty_title">Krijo hapësirë për lojë</string>
+    <string name="library_empty_summary">Shto një lojë për të menaxhuar performancën dhe kontrollet brenda lojës.</string>
+    <string name="library_hero_title">Gati kur të jesh ti</string>
+    <string name="library_hero_summary">Lojërat e tua dhe cilësimet e tyre, të gjitha në një vend.</string>
+    <string name="game_options_title">Opsionet e lojës</string>
+    <string name="game_remove_title">Hiq lojën</string>
+    <string name="game_remove_message">Të hiqet %1$s nga biblioteka jote?</string>
+    <string name="game_remove_action">Hiq</string>
+    <string name="game_launch_unavailable">Kjo lojë nuk mund të nisë tani.</string>
+    <string name="game_driver_default">"E parazgjedhur"</string>
+    <string name="game_driver_native">"Vendas"</string>
+    <string name="app_picker_search">"Kërko për aplikacione"</string>
+    <string name="app_picker_empty">Nuk ka aplikacione për të shfaqur</string>
+    <string name="app_picker_no_results">"Nuk ka asnjë aplikacion që përputhet"</string>
+    <string name="app_picker_load_error">Aplikacionet e tua nuk u ngarkuan</string>
+    <string name="action_retry">"Provo përsëri"</string>
+    <string name="action_back">"Prapa"</string>
+    <string name="search_clear">"Pastro kërkimin"</string>
+    <string name="crosshair_preview">Pamja e shenjuesit</string>
+    <string name="crosshair_appearance">"Paraqitja"</string>
+    <string name="crosshair_position">Pozicioni</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

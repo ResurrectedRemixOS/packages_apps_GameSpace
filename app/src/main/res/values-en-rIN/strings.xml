@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="tile_wifi">"Wi-Fi"</string>
+    <string name="tile_flashlight">"Torch"</string>
+    <string name="tile_dark_mode">"Dark mode"</string>
+    <string name="tile_hotspot">"Hotspot"</string>
+    <string name="tile_screenshot">"Screenshot"</string>
+</resources>

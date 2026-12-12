@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="game_list_title">Leabharlann</string>
+    <string name="app_search_title">Cuardaigh</string>
+    <string name="stay_awake_title">Fan i do dhúiseacht</string>
+    <string name="in_game_calls_no_action">Gan gníomh</string>
+    <string name="ringer_mode_silent">Ciúin</string>
+    <string name="ringer_mode_vibrate">Creathadh</string>
+    <string name="game_mode_unsupported">Gan tacaíocht</string>
+    <string name="game_mode_performance">Feidhmíocht</string>
+    <string name="game_mode_battery">Ceallraí</string>
+    <string name="save">Sábháil</string>
+    <string name="tile_stay_awake">Fan i do dhúiseacht</string>
+    <string name="tile_wifi">Wi-Fi</string>
+    <string name="tile_settings">Socruithe</string>
+    <string name="tile_mobile_data">Sonraí Soghluaiste</string>
+    <string name="tile_flashlight">Tóirse</string>
+    <string name="tile_location">Suíomh</string>
+    <string name="tile_battery_saver">Sábhálaí Ceallraí</string>
+    <string name="tile_data_saver">Sábhálaí Sonraí</string>
+    <string name="tile_camera_privacy">Ceamara</string>
+    <string name="tile_mic_privacy">Micreafón</string>
+    <string name="tile_caffeine">Caiféin</string>
+    <string name="tile_profiles">Próifílí</string>
+    <string name="tile_screenshot">Seat scáileáin</string>
+    <string name="cd_reject">Diúltaigh</string>
+    <string name="cd_accept">Glac leis</string>
+    <string name="cd_dismiss">Díbhe</string>
+    <string name="crosshair_color_green">Glas</string>
+    <string name="crosshair_color_red">Dearg</string>
+    <string name="crosshair_color_cyan">Cian</string>
+    <string name="crosshair_color_yellow">Buí</string>
+    <string name="crosshair_color_white">Bán</string>
+    <string name="crosshair_color_blue">Gorm</string>
+    <string name="crosshair_size_title">Méid</string>
+</resources>

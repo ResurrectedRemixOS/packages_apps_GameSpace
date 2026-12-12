@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="panel_gauge_fps_unit">fps</string>
+    <string name="panel_gauge_battery">"ਬੈਟਰੀ"</string>
+    <string name="panel_gauge_temp">ਤਾਪਮਾਨ</string>
+    <string name="panel_auto_brightness">ਆਟੋ ਚਮਕ</string>
+    <string name="game_driver_summary">%1$s ਡਰਾਈਵਰ</string>
+    <string name="icon_idle_opacity_summary">ਖੇਡਦੇ ਸਮੇਂ ਕਿਨਾਰੇ ਦਾ ਟੈਬ ਕਿੰਨਾ ਦਿਖਦਾ ਰਹੇ</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"ગેમ"</string>
+    <string name="settings_tab_settings">"સેટિંગ"</string>
+    <string name="settings_options_subtitle">દરેક સત્ર યોગ્ય લાગે તેવું બનાવો.</string>
+    <string name="settings_crosshair_subtitle">તમારું રેટિકલ પસંદ કરો. તમારું નિશાન બારીક સેટ કરો.</string>
+    <string name="settings_notifications">કૉલ અને નોટિફિકેશન</string>
+    <string name="settings_display">ડિસ્પ્લે અને જેસ્ચર</string>
+    <string name="settings_sidebar">સાઇડબાર</string>
+    <string name="library_empty_title">રમત માટે જગ્યા બનાવો</string>
+    <string name="library_empty_summary">તેનું પર્ફોર્મન્સ અને ગેમ-અંદરના નિયંત્રણો મેનેજ કરવા ગેમ ઉમેરો.</string>
+    <string name="library_hero_title">તમે તૈયાર હો ત્યારે</string>
+    <string name="library_hero_summary">તમારી ગેમ અને તેમની સેટિંગ્સ, બધું એક જગ્યાએ.</string>
+    <string name="game_options_title">ગેમ વિકલ્પો</string>
+    <string name="game_remove_title">ગેમ કાઢી નાખો</string>
+    <string name="game_remove_message">તમારી લાઇબ્રેરીમાંથી %1$s કાઢી નાખવી છે?</string>
+    <string name="game_remove_action">કાઢી નાખો</string>
+    <string name="game_launch_unavailable">આ ગેમ હાલ શરૂ કરી શકાતી નથી.</string>
+    <string name="game_driver_default">"ડિફૉલ્ટ"</string>
+    <string name="game_driver_native">"મૂળ"</string>
+    <string name="app_picker_search">"ઍપ શોધો"</string>
+    <string name="app_picker_empty">કોઈ ઍપ બતાવવા માટે નથી</string>
+    <string name="app_picker_no_results">"મેળ ખાતી કોઈ ઍપ નથી"</string>
+    <string name="app_picker_load_error">તમારી ઍપ લોડ કરી શકાઈ નથી</string>
+    <string name="action_retry">"ફરી પ્રયાસ કરો"</string>
+    <string name="action_back">"પાછળ"</string>
+    <string name="search_clear">"શોધ સાફ કરો"</string>
+    <string name="crosshair_preview">ક્રોસહેર પ્રિવ્યૂ</string>
+    <string name="crosshair_appearance">"દેખાવ"</string>
+    <string name="crosshair_position">સ્થાન</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

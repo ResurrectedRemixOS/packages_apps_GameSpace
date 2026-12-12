@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">Uraren</string>
+    <string name="settings_tab_settings">Iɣewwaṛen</string>
+    <string name="game_driver_default">Akk-a kan</string>
+    <string name="app_picker_search">Nadi</string>
+    <string name="action_retry">Ɛreḍ tikkelt nniḍen</string>
+    <string name="action_back">Tuɣalin</string>
+    <string name="search_clear">Sfeḍ a nadi</string>
+</resources>

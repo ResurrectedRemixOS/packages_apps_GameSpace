@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Dezactivează atingerea dublă pentru a dormi</string>
+    <string name="double_tap_to_sleep_summary">Dezactivează atingerea dublă a barei de stare pentru a dormi în timpul jocului</string>
+    <string name="incoming_call">Apel sosit…</string>
+    <string name="crosshair_settings_title">Reticul personalizat</string>
+    <string name="crosshair_settings_summary">Afișează pe ecran reticule de țintire personalizate, centrate</string>
+    <string name="tile_crosshair">Reticul</string>
+    <string name="crosshair_style_title">Stil reticul</string>
+    <string name="crosshair_style_entry">Stilul %1$d</string>
+    <string name="crosshair_color_title">Culoarea reticulului</string>
+    <string name="crosshair_color_green">"Verde"</string>
+    <string name="crosshair_color_red">"Roșu"</string>
+    <string name="crosshair_color_cyan">Cyan</string>
+    <string name="crosshair_color_yellow">"Galben"</string>
+    <string name="crosshair_color_white">"Alb"</string>
+    <string name="crosshair_color_blue">"Albastru"</string>
+    <string name="crosshair_size_title">"Dimensiune"</string>
+    <string name="crosshair_opacity_title">Opacitate</string>
+    <string name="crosshair_offset_x_title">Decalaj X</string>
+    <string name="crosshair_offset_y_title">Decalaj Y</string>
+    <string name="crosshair_reset_position_title">Resetează poziția</string>
+    <string name="music_player_enabled_title">Controler muzică în joc</string>
+    <string name="music_player_enabled_summary">Afișează comenzile globale de redare în bara laterală plutitoare</string>
+    <string name="no_music_playing">Nu se redă muzică</string>
+    <string name="tap_to_play">Atinge pentru a începe redarea</string>
+</resources>

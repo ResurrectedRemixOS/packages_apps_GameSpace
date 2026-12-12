@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Spil"</string>
+    <string name="settings_tab_settings">"Indstillinger"</string>
+    <string name="settings_options_subtitle">Gør hver session rigtig.</string>
+    <string name="settings_crosshair_subtitle">Vælg dit sigte. Finjuster din sigtning.</string>
+    <string name="settings_notifications">Opkald og notifikationer</string>
+    <string name="settings_display">Skærm og bevægelser</string>
+    <string name="settings_sidebar">Sidebar</string>
+    <string name="library_empty_title">Skab plads til spil</string>
+    <string name="library_empty_summary">Tilføj et spil for at styre dets ydeevne og kontrolelementer i spillet.</string>
+    <string name="library_hero_title">Klar, når du er</string>
+    <string name="library_hero_summary">Dine spil og deres indstillinger, samlet ét sted.</string>
+    <string name="game_options_title">Spilindstillinger</string>
+    <string name="game_remove_title">Fjern spil</string>
+    <string name="game_remove_message">Fjern %1$s fra dit bibliotek?</string>
+    <string name="game_remove_action">Fjern</string>
+    <string name="game_launch_unavailable">Dette spil kan ikke startes lige nu.</string>
+    <string name="game_driver_default">"Standard"</string>
+    <string name="game_driver_native">Native</string>
+    <string name="app_picker_search">"Søg efter apps"</string>
+    <string name="app_picker_empty">Ingen apps at vise</string>
+    <string name="app_picker_no_results">"Ingen matchende apps"</string>
+    <string name="app_picker_load_error">Kunne ikke indlæse dine apps</string>
+    <string name="action_retry">"Prøv igen"</string>
+    <string name="action_back">"Tilbage"</string>
+    <string name="search_clear">"Ryd søgning"</string>
+    <string name="crosshair_preview">Eksempel på sigtekorn</string>
+    <string name="crosshair_appearance">"Udseende"</string>
+    <string name="crosshair_position">Placering</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

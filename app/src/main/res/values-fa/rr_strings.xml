@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="panel_gauge_fps_unit">fps</string>
+    <string name="panel_gauge_battery">"باتری"</string>
+    <string name="panel_gauge_temp">دما</string>
+    <string name="panel_auto_brightness">روشنایی خودکار</string>
+    <string name="game_driver_summary">درایور %1$s</string>
+    <string name="icon_idle_opacity_summary">وقتی بازی می‌کنید، زبانه لبه تا چه حد نمایان بماند</string>
+</resources>

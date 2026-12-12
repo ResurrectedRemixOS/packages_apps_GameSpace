@@ -146,4 +146,28 @@
     <!-- Game auto-detect -->
     <string name="auto_game_detect_title">自动检测游戏</string>
     <string name="auto_game_detect_summary">自动添加被开发者标记为游戏的应用</string>
+    <string name="double_tap_to_sleep_title">禁用双击唤醒屏幕</string>
+    <string name="double_tap_to_sleep_summary">游戏中禁用状态栏双击休眠</string>
+    <string name="incoming_call">来电…</string>
+    <string name="crosshair_settings_title">自定义准星</string>
+    <string name="crosshair_settings_summary">在屏幕中央显示自定义瞄准准星叠加层</string>
+    <string name="tile_crosshair">准星</string>
+    <string name="crosshair_style_title">准星样式</string>
+    <string name="crosshair_style_entry">样式 %1$d</string>
+    <string name="crosshair_color_title">准星颜色</string>
+    <string name="crosshair_color_green">"绿色"</string>
+    <string name="crosshair_color_red">"红色"</string>
+    <string name="crosshair_color_cyan">"青色"</string>
+    <string name="crosshair_color_yellow">"黄色"</string>
+    <string name="crosshair_color_white">"白色"</string>
+    <string name="crosshair_color_blue">"蓝色"</string>
+    <string name="crosshair_size_title">"大小"</string>
+    <string name="crosshair_opacity_title">不透明度</string>
+    <string name="crosshair_offset_x_title">X 偏移</string>
+    <string name="crosshair_offset_y_title">Y 偏移</string>
+    <string name="crosshair_reset_position_title">重置位置</string>
+    <string name="music_player_enabled_title">游戏内音乐控制器</string>
+    <string name="music_player_enabled_summary">在悬浮侧边栏中显示全局媒体播放控件</string>
+    <string name="no_music_playing">没有正在播放的音乐</string>
+    <string name="tap_to_play">点按开始播放</string>
 </resources>

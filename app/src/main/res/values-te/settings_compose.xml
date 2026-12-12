@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"గేమ్‌లు"</string>
+    <string name="settings_tab_settings">"సెట్టింగ్‌లు"</string>
+    <string name="settings_options_subtitle">ప్రతి సెషన్‌ను సరిగ్గా అనిపించేలా చేయండి.</string>
+    <string name="settings_crosshair_subtitle">మీ రెటికల్‌ను ఎంచుకోండి. మీ లక్ష్యాన్ని సూక్ష్మంగా సర్దుబాటు చేయండి.</string>
+    <string name="settings_notifications">కాల్స్ &amp; నోటిఫికేషన్‌లు</string>
+    <string name="settings_display">డిస్‌ప్లే &amp; సైగలు</string>
+    <string name="settings_sidebar">సైడ్‌బార్</string>
+    <string name="library_empty_title">ఆటకు చోటు కల్పించండి</string>
+    <string name="library_empty_summary">పనితీరు మరియు ఇన్-గేమ్ నియంత్రణలను నిర్వహించడానికి ఒక ఆట జోడించండి.</string>
+    <string name="library_hero_title">మీరు సిద్ధంగా ఉన్నప్పుడు</string>
+    <string name="library_hero_summary">మీ ఆటలు మరియు వాటి సెట్టింగ్‌లు, అన్నీ ఒకే చోట.</string>
+    <string name="game_options_title">గేమ్ ఎంపికలు</string>
+    <string name="game_remove_title">గేమ్‌ను తీసివేయండి</string>
+    <string name="game_remove_message">మీ లైబ్రరీ నుంచి %1$sను తీసివేయాలా?</string>
+    <string name="game_remove_action">తీసివేయి</string>
+    <string name="game_launch_unavailable">ఈ గేమ్‌ను ఇప్పుడు ప్రారంభించలేం.</string>
+    <string name="game_driver_default">"ఆటోమేటిక్"</string>
+    <string name="game_driver_native">"స్థానికం"</string>
+    <string name="app_picker_search">"యాప్‌ల కోసం సెర్చ్ చేయండి"</string>
+    <string name="app_picker_empty">చూపించడానికి యాప్‌లు లేవు</string>
+    <string name="app_picker_no_results">"మ్యాచ్ అయ్యే యాప్‌లు లేవు"</string>
+    <string name="app_picker_load_error">మీ యాప్‌లను లోడ్ చేయలేకపోయాం</string>
+    <string name="action_retry">"మళ్లీ ట్రై చేయండి"</string>
+    <string name="action_back">"వెనుకకు"</string>
+    <string name="search_clear">"సెర్చ్‌ను క్లియర్ చేయండి"</string>
+    <string name="crosshair_preview">క్రాస్‌హెయిర్ ప్రివ్యూ</string>
+    <string name="crosshair_appearance">"కనిపించే తీరు"</string>
+    <string name="crosshair_position">స్థానం</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

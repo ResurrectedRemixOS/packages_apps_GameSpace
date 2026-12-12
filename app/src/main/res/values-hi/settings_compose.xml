@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"गेम"</string>
+    <string name="settings_tab_settings">"सेटिंग"</string>
+    <string name="settings_options_subtitle">हर सेशन को सही महसूस कराएं।</string>
+    <string name="settings_crosshair_subtitle">अपना रेटिकल चुनें। निशाने को बारीकी से सेट करें।</string>
+    <string name="settings_notifications">कॉल और सूचनाएं</string>
+    <string name="settings_display">डिस्प्ले और जेस्चर</string>
+    <string name="settings_sidebar">साइडबार</string>
+    <string name="library_empty_title">खेल के लिए जगह बनाएं</string>
+    <string name="library_empty_summary">परफ़ॉर्मेंस और इन-गेम कंट्रोल संभालने के लिए गेम जोड़ें।</string>
+    <string name="library_hero_title">आप तैयार हैं</string>
+    <string name="library_hero_summary">आपके गेम और उनकी सेटिंग, सब एक ही जगह पर।</string>
+    <string name="game_options_title">गेम विकल्प</string>
+    <string name="game_remove_title">गेम हटाएं</string>
+    <string name="game_remove_message">क्या %1$s को आपकी लाइब्रेरी से हटाना है?</string>
+    <string name="game_remove_action">हटाएं</string>
+    <string name="game_launch_unavailable">यह गेम अभी लॉन्च नहीं हो सकता।</string>
+    <string name="game_driver_default">"डिफ़ॉल्ट"</string>
+    <string name="game_driver_native">"स्थानीय"</string>
+    <string name="app_picker_search">"ऐप्लिकेशन खोजें"</string>
+    <string name="app_picker_empty">दिखाने के लिए कोई ऐप नहीं</string>
+    <string name="app_picker_no_results">"कोई ऐप्लिकेशन नहीं मिला"</string>
+    <string name="app_picker_load_error">आपके ऐप लोड नहीं हो सके</string>
+    <string name="action_retry">"फिर से कोशिश करें"</string>
+    <string name="action_back">"वापस जाएं"</string>
+    <string name="search_clear">"खोज साफ़ करें"</string>
+    <string name="crosshair_preview">क्रॉसहेयर पूर्वावलोकन</string>
+    <string name="crosshair_appearance">"कैसी दिखे"</string>
+    <string name="crosshair_position">स्थिति</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

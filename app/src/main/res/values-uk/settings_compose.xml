@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Ігри"</string>
+    <string name="settings_tab_settings">"Налаштування"</string>
+    <string name="settings_options_subtitle">Нехай кожна сесія відчувається правильно.</string>
+    <string name="settings_crosshair_subtitle">Оберіть приціл. Точно налаштуйте приціл.</string>
+    <string name="settings_notifications">Дзвінки й сповіщення</string>
+    <string name="settings_display">Дисплей і жести</string>
+    <string name="settings_sidebar">Бічна панель</string>
+    <string name="library_empty_title">Звільніть місце для гри</string>
+    <string name="library_empty_summary">Додайте гру, щоб керувати її продуктивністю та елементами керування в грі.</string>
+    <string name="library_hero_title">Готово, коли ви готові</string>
+    <string name="library_hero_summary">Ваші ігри та їхні налаштування — в одному місці.</string>
+    <string name="game_options_title">Параметри гри</string>
+    <string name="game_remove_title">Вилучити гру</string>
+    <string name="game_remove_message">Вилучити %1$s з бібліотеки?</string>
+    <string name="game_remove_action">Вилучити</string>
+    <string name="game_launch_unavailable">Цю гру зараз не можна запустити.</string>
+    <string name="game_driver_default">"За умовчанням"</string>
+    <string name="game_driver_native">"Внутрішні процеси"</string>
+    <string name="app_picker_search">"Пошук додатків"</string>
+    <string name="app_picker_empty">Немає застосунків для показу</string>
+    <string name="app_picker_no_results">"Відповідних додатків не знайдено"</string>
+    <string name="app_picker_load_error">Не вдалося завантажити ваші застосунки</string>
+    <string name="action_retry">"Повторити спробу"</string>
+    <string name="action_back">"Назад"</string>
+    <string name="search_clear">"Очистити поле пошуку"</string>
+    <string name="crosshair_preview">Попередній перегляд прицілу</string>
+    <string name="crosshair_appearance">"Вигляд"</string>
+    <string name="crosshair_position">Позиція</string>
+    <string name="settings_value_dp">%1$d dp</string>
+    <plurals name="quick_start_app_count">
+        <item quantity="one">вибрано %d застосунок</item>
+        <item quantity="few">вибрано %d застосунки</item>
+        <item quantity="many">вибрано %d застосунків</item>
+        <item quantity="other">вибрано %d застосунку</item>
+    </plurals>
+</resources>

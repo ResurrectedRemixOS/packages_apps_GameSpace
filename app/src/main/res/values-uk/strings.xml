@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Вимкнути подвійне натискання для сну</string>
+    <string name="double_tap_to_sleep_summary">Вимкнути подвійне натискання рядка стану для сну під час гри</string>
+    <string name="incoming_call">Вхідний дзвінок…</string>
+    <string name="crosshair_settings_title">Власний приціл</string>
+    <string name="crosshair_settings_summary">Показувати на екрані власні приціли по центру</string>
+    <string name="tile_crosshair">Приціл</string>
+    <string name="crosshair_style_title">Стиль прицілу</string>
+    <string name="crosshair_style_entry">Стиль %1$d</string>
+    <string name="crosshair_color_title">Колір прицілу</string>
+    <string name="crosshair_color_green">"Зелений"</string>
+    <string name="crosshair_color_red">"Червоний"</string>
+    <string name="crosshair_color_cyan">"Блакитний"</string>
+    <string name="crosshair_color_yellow">"Жовтий"</string>
+    <string name="crosshair_color_white">"Білий"</string>
+    <string name="crosshair_color_blue">"Синій"</string>
+    <string name="crosshair_size_title">"Розмір"</string>
+    <string name="crosshair_opacity_title">Непрозорість</string>
+    <string name="crosshair_offset_x_title">Зсув по X</string>
+    <string name="crosshair_offset_y_title">Зсув по Y</string>
+    <string name="crosshair_reset_position_title">Скинути положення</string>
+    <string name="music_player_enabled_title">Контролер музики в грі</string>
+    <string name="music_player_enabled_summary">Показувати глобальні елементи керування відтворенням у плаваючій бічній панелі</string>
+    <string name="no_music_playing">Музика не відтворюється</string>
+    <string name="tap_to_play">Торкніться, щоб почати відтворення</string>
+</resources>

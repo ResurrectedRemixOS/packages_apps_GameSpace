@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Desactiva el toc doble per adormir</string>
+    <string name="double_tap_to_sleep_summary">Desactiva el toc doble a la barra d\'estat per adormir mentre s\'hi juga</string>
+    <string name="incoming_call">Trucada entrant…</string>
+    <string name="crosshair_settings_title">Mira personalitzada</string>
+    <string name="crosshair_settings_summary">Mostra superposicions de mira personalitzada centrades a la pantalla</string>
+    <string name="tile_crosshair">Mira</string>
+    <string name="crosshair_style_title">Estil de la mira</string>
+    <string name="crosshair_style_entry">Estil %1$d</string>
+    <string name="crosshair_color_title">Color de la mira</string>
+    <string name="crosshair_color_green">"Verd"</string>
+    <string name="crosshair_color_red">"Vermell"</string>
+    <string name="crosshair_color_cyan">"Cian"</string>
+    <string name="crosshair_color_yellow">"Groc"</string>
+    <string name="crosshair_color_white">"Blanc"</string>
+    <string name="crosshair_color_blue">"Blau"</string>
+    <string name="crosshair_size_title">"Mida"</string>
+    <string name="crosshair_opacity_title">Opacitat</string>
+    <string name="crosshair_offset_x_title">Desplaçament X</string>
+    <string name="crosshair_offset_y_title">Desplaçament Y</string>
+    <string name="crosshair_reset_position_title">Restableix la posició</string>
+    <string name="music_player_enabled_title">Controlador de música en el joc</string>
+    <string name="music_player_enabled_summary">Mostra els controls globals de reproducció multimèdia dins de la barra lateral flotant</string>
+    <string name="no_music_playing">No hi ha música en reproducció</string>
+    <string name="tap_to_play">Toca per començar a jugar</string>
+</resources>

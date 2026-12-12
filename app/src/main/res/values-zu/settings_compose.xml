@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Amageyimu"</string>
+    <string name="settings_tab_settings">"Izilungiselelo"</string>
+    <string name="settings_options_subtitle">Yenza yonke imidlalo izizwe ilungile.</string>
+    <string name="settings_crosshair_subtitle">Khetha umbonisi wakho. Lungisa ukuhlosa kwakho kahle.</string>
+    <string name="settings_notifications">Amakholi nezaziso</string>
+    <string name="settings_display">Isibonisi nokuthinta</string>
+    <string name="settings_sidebar">Ibha yohlangothi</string>
+    <string name="library_empty_title">Yenza indawo yokudlala</string>
+    <string name="library_empty_summary">Engeza umdlalo ukuze uphathe ukusebenza kwawo nezilawuli zangaphakathi komdlalo.</string>
+    <string name="library_hero_title">Silungele lapho ulungele</string>
+    <string name="library_hero_summary">Imidlalo yakho nezilungiselelo zayo, zonke ndawonye.</string>
+    <string name="game_options_title">Izinketho zomdlalo</string>
+    <string name="game_remove_title">Susa umdlalo</string>
+    <string name="game_remove_message">Susa i-%1$s kulabhulali yakho?</string>
+    <string name="game_remove_action">Susa</string>
+    <string name="game_launch_unavailable">Lo mdlalo awukwazi ukuqalisa manje.</string>
+    <string name="game_driver_default">"Okuzenzakalelayo"</string>
+    <string name="game_driver_native">"Okwemvelo"</string>
+    <string name="app_picker_search">"Sesha izinhlelo zokusebenza"</string>
+    <string name="app_picker_empty">Azikho izinhlelo zokubonisa</string>
+    <string name="app_picker_no_results">"Awekho ama-app afanayo"</string>
+    <string name="app_picker_load_error">Akukwazanga ukulayisha izinhlelo zakho</string>
+    <string name="action_retry">"Zama futhi"</string>
+    <string name="action_back">"Emuva"</string>
+    <string name="search_clear">"Sula usesho"</string>
+    <string name="crosshair_preview">Ukubukwa kwesibonakaliso</string>
+    <string name="crosshair_appearance">"Ukubukeka"</string>
+    <string name="crosshair_position">Indawo</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

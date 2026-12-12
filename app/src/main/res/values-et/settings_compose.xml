@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Mängud"</string>
+    <string name="settings_tab_settings">"Seaded"</string>
+    <string name="settings_options_subtitle">Tee iga seanss õigeks tundmiseks.</string>
+    <string name="settings_crosshair_subtitle">Vali sihik. Täpsusta sihtimist.</string>
+    <string name="settings_notifications">Kõned ja märguanded</string>
+    <string name="settings_display">Ekraan ja žestid</string>
+    <string name="settings_sidebar">Külgriba</string>
+    <string name="library_empty_title">Loo ruumi mängimiseks</string>
+    <string name="library_empty_summary">Lisa mäng, et hallata selle jõudlust ja mängusisesi juhtnuppe.</string>
+    <string name="library_hero_title">Valmis, kui sina oled</string>
+    <string name="library_hero_summary">Sinu mängud ja nende seaded ühes kohas.</string>
+    <string name="game_options_title">Mänguvalikud</string>
+    <string name="game_remove_title">Eemalda mäng</string>
+    <string name="game_remove_message">Eemaldada %1$s sinu teegist?</string>
+    <string name="game_remove_action">Eemalda</string>
+    <string name="game_launch_unavailable">Seda mängu ei saa praegu käivitada.</string>
+    <string name="game_driver_default">"Vaikeseade"</string>
+    <string name="game_driver_native">"Omaprotsessid"</string>
+    <string name="app_picker_search">"Otsige rakendusi"</string>
+    <string name="app_picker_empty">Kuvada pole rakendusi</string>
+    <string name="app_picker_no_results">"Ühtivaid rakendusi ei ole."</string>
+    <string name="app_picker_load_error">Rakendusi ei õnnestunud laadida</string>
+    <string name="action_retry">"Proovi uuesti"</string>
+    <string name="action_back">"Tagasi"</string>
+    <string name="search_clear">"Otsingu kustutamine"</string>
+    <string name="crosshair_preview">Sihiku eelvaade</string>
+    <string name="crosshair_appearance">"Ilme"</string>
+    <string name="crosshair_position">Asukoht</string>
+    <string name="settings_value_dp">%1$d dp</string>
+    <plurals name="library_game_count">
+        <item quantity="one">%d mäng</item>
+        <item quantity="other">%d mängu</item>
+    </plurals>
+    <plurals name="quick_start_app_count">
+        <item quantity="one">%d rakendus valitud</item>
+        <item quantity="other">%d rakendust valitud</item>
+    </plurals>
+</resources>

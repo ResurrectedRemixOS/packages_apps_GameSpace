@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"Juegos"</string>
+    <string name="settings_tab_settings">"Ajustes"</string>
+    <string name="settings_options_subtitle">Haz que cada sesión se sienta bien.</string>
+    <string name="settings_crosshair_subtitle">Elige tu mira. Ajusta tu puntería.</string>
+    <string name="settings_notifications">Llamadas y notificaciones</string>
+    <string name="settings_display">Pantalla y gestos</string>
+    <string name="settings_sidebar">Barra lateral</string>
+    <string name="library_empty_title">Haz sitio para jugar</string>
+    <string name="library_empty_summary">Añade un juego para gestionar su rendimiento y los controles en el juego.</string>
+    <string name="library_hero_title">Listo cuando quieras</string>
+    <string name="library_hero_summary">Tus juegos y sus ajustes, todo en un mismo lugar.</string>
+    <string name="game_options_title">Opciones del juego</string>
+    <string name="game_remove_title">Quitar juego</string>
+    <string name="game_remove_message">¿Quitar %1$s de tu biblioteca?</string>
+    <string name="game_remove_action">Quitar</string>
+    <string name="game_launch_unavailable">Este juego no se puede iniciar en este momento.</string>
+    <string name="game_driver_default">"Predeterminado"</string>
+    <string name="game_driver_native">"Nativos"</string>
+    <string name="app_picker_search">"Buscar aplicaciones"</string>
+    <string name="app_picker_empty">No hay apps que mostrar</string>
+    <string name="app_picker_no_results">"No hay apps que coincidan"</string>
+    <string name="app_picker_load_error">No se pudieron cargar tus apps</string>
+    <string name="action_retry">"Reintentar"</string>
+    <string name="action_back">"Atrás"</string>
+    <string name="search_clear">Borrar búsqueda</string>
+    <string name="crosshair_preview">Vista previa de la mira</string>
+    <string name="crosshair_appearance">"Aspecto"</string>
+    <string name="crosshair_position">Posición</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

@@ -146,4 +146,28 @@
     <!-- Game auto-detect -->
     <string name="auto_game_detect_title">Detecção automática de jogo</string>
     <string name="auto_game_detect_summary">Adicionar automaticamente aplicativos marcados como jogos pelo desenvolvedor</string>
+    <string name="double_tap_to_sleep_title">Desativar toque duplo para dormir</string>
+    <string name="double_tap_to_sleep_summary">Desativa o toque duplo na barra de status para dormir durante o jogo</string>
+    <string name="incoming_call">Chamada recebida…</string>
+    <string name="crosshair_settings_title">Mira personalizada</string>
+    <string name="crosshair_settings_summary">Mostra miras personalizadas centralizadas sobre a tela</string>
+    <string name="tile_crosshair">Mira</string>
+    <string name="crosshair_style_title">Estilo da mira</string>
+    <string name="crosshair_style_entry">Estilo %1$d</string>
+    <string name="crosshair_color_title">Cor da mira</string>
+    <string name="crosshair_color_green">"Verde"</string>
+    <string name="crosshair_color_red">"Vermelho"</string>
+    <string name="crosshair_color_cyan">"Ciano"</string>
+    <string name="crosshair_color_yellow">"Amarelo"</string>
+    <string name="crosshair_color_white">"Branco"</string>
+    <string name="crosshair_color_blue">"Azul"</string>
+    <string name="crosshair_size_title">"Tamanho"</string>
+    <string name="crosshair_opacity_title">Opacidade</string>
+    <string name="crosshair_offset_x_title">Deslocamento X</string>
+    <string name="crosshair_offset_y_title">Deslocamento Y</string>
+    <string name="crosshair_reset_position_title">Redefinir posição</string>
+    <string name="music_player_enabled_title">Controlador de música no jogo</string>
+    <string name="music_player_enabled_summary">Mostra os controles globais de reprodução de mídia dentro da barra lateral flutuante</string>
+    <string name="no_music_playing">Nenhuma música tocando</string>
+    <string name="tap_to_play">Toque para começar a tocar</string>
 </resources>

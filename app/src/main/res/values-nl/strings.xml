@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Dubbel tikken om te slapen uitschakelen</string>
+    <string name="double_tap_to_sleep_summary">Dubbel tikken op statusbalk om te slapen uitschakelen tijdens het spelen</string>
+    <string name="incoming_call">Inkomend gesprek…</string>
+    <string name="crosshair_settings_title">Aangepaste vizier</string>
+    <string name="crosshair_settings_summary">Gecentreerde aangepaste richtingsoverlay op het scherm tonen</string>
+    <string name="tile_crosshair">Vizier</string>
+    <string name="crosshair_style_title">Vizierstijl</string>
+    <string name="crosshair_style_entry">Stijl %1$d</string>
+    <string name="crosshair_color_title">Vizierkleur</string>
+    <string name="crosshair_color_green">"Groen"</string>
+    <string name="crosshair_color_red">"Rood"</string>
+    <string name="crosshair_color_cyan">"Cyaan"</string>
+    <string name="crosshair_color_yellow">"Geel"</string>
+    <string name="crosshair_color_white">"Wit"</string>
+    <string name="crosshair_color_blue">"Blauw"</string>
+    <string name="crosshair_size_title">"Grootte"</string>
+    <string name="crosshair_opacity_title">Dekking</string>
+    <string name="crosshair_offset_x_title">X-verschuiving</string>
+    <string name="crosshair_offset_y_title">Y-verschuiving</string>
+    <string name="crosshair_reset_position_title">Positie resetten</string>
+    <string name="music_player_enabled_title">Muziekbediening in spel</string>
+    <string name="music_player_enabled_summary">Algemene mediabediening tonen in de zwevende zijbalk</string>
+    <string name="no_music_playing">Geen muziek aan het afspelen</string>
+    <string name="tap_to_play">Tik om af te spelen</string>
+</resources>

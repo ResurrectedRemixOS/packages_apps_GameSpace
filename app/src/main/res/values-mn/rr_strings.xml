@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="panel_gauge_fps_unit">fps</string>
+    <string name="panel_gauge_battery">"Батарей"</string>
+    <string name="panel_gauge_temp">Темп</string>
+    <string name="panel_auto_brightness">Автомат гэрэлтэлт</string>
+    <string name="game_driver_summary">%1$s драйвер</string>
+    <string name="icon_idle_opacity_summary">Тоглох үед ирмэгийн таб хэрхэн харагдах</string>
+</resources>

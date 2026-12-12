@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Çift dokunarak uyutmayı devre dışı bırak</string>
+    <string name="double_tap_to_sleep_summary">Oyun içindeyken durum çubuğunda çift dokunarak uyutmayı devre dışı bırak</string>
+    <string name="incoming_call">Gelen arama…</string>
+    <string name="crosshair_settings_title">Özel Nişangâh</string>
+    <string name="crosshair_settings_summary">Ekranda ortalanmış özel nişangâh katmanlarını göster</string>
+    <string name="tile_crosshair">Nişangâh</string>
+    <string name="crosshair_style_title">Nişangâh stili</string>
+    <string name="crosshair_style_entry">Stil %1$d</string>
+    <string name="crosshair_color_title">Nişangâh rengi</string>
+    <string name="crosshair_color_green">"Yeşil"</string>
+    <string name="crosshair_color_red">"Kırmızı"</string>
+    <string name="crosshair_color_cyan">"Camgöbeği"</string>
+    <string name="crosshair_color_yellow">"Sarı"</string>
+    <string name="crosshair_color_white">"Beyaz"</string>
+    <string name="crosshair_color_blue">"Mavi"</string>
+    <string name="crosshair_size_title">"Boyut"</string>
+    <string name="crosshair_opacity_title">Opaklık</string>
+    <string name="crosshair_offset_x_title">X ofseti</string>
+    <string name="crosshair_offset_y_title">Y ofseti</string>
+    <string name="crosshair_reset_position_title">Konumu sıfırla</string>
+    <string name="music_player_enabled_title">Oyun İçi Müzik Denetleyicisi</string>
+    <string name="music_player_enabled_summary">Yüzen kenar çubuğunda genel medya oynatma denetimlerini göster</string>
+    <string name="no_music_playing">Çalan müzik yok</string>
+    <string name="tap_to_play">Çalmaya başlamak için dokunun</string>
+</resources>

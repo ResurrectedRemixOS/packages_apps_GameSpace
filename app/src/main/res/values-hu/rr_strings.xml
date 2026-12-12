@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="panel_gauge_fps_unit">fps</string>
+    <string name="panel_gauge_battery">"Akkumulátor"</string>
+    <string name="panel_gauge_temp">Hőm.</string>
+    <string name="panel_auto_brightness">Automatikus fényerő</string>
+    <string name="game_driver_summary">%1$s illesztőprogram</string>
+    <string name="icon_idle_opacity_summary">Mennyire látszik a szélső fül játék közben</string>
+</resources>

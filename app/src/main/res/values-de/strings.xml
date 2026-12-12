@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Doppeltippen zum Schlafen deaktivieren</string>
+    <string name="double_tap_to_sleep_summary">Doppeltippen auf die Statusleiste zum Schlafen während des Spiels deaktivieren</string>
+    <string name="incoming_call">Eingehender Anruf…</string>
+    <string name="crosshair_settings_title">Eigenes Fadenkreuz</string>
+    <string name="crosshair_settings_summary">Zeigt zentrierte, eigene Zielhilfen auf dem Bildschirm an</string>
+    <string name="tile_crosshair">Fadenkreuz</string>
+    <string name="crosshair_style_title">Fadenkreuz-Stil</string>
+    <string name="crosshair_style_entry">Stil %1$d</string>
+    <string name="crosshair_color_title">Fadenkreuzfarbe</string>
+    <string name="crosshair_color_green">"Grün"</string>
+    <string name="crosshair_color_red">"Rot"</string>
+    <string name="crosshair_color_cyan">Cyan</string>
+    <string name="crosshair_color_yellow">"Gelb"</string>
+    <string name="crosshair_color_white">"Weiß"</string>
+    <string name="crosshair_color_blue">"Blau"</string>
+    <string name="crosshair_size_title">"Größe"</string>
+    <string name="crosshair_opacity_title">Deckkraft</string>
+    <string name="crosshair_offset_x_title">X-Versatz</string>
+    <string name="crosshair_offset_y_title">Y-Versatz</string>
+    <string name="crosshair_reset_position_title">Position zurücksetzen</string>
+    <string name="music_player_enabled_title">Musiksteuerung im Spiel</string>
+    <string name="music_player_enabled_summary">Zeigt globale Medienwiedergabesteuerung in der schwebenden Seitenleiste an</string>
+    <string name="no_music_playing">Keine Musik wird abgespielt</string>
+    <string name="tap_to_play">Zum Starten der Wiedergabe tippen</string>
+</resources>

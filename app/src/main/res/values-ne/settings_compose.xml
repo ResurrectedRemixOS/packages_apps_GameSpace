@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">"खेलहरू"</string>
+    <string name="settings_tab_settings">"सेटिङहरू"</string>
+    <string name="settings_options_subtitle">हरेक सत्र ठीक लाग्ने बनाउनुहोस्।</string>
+    <string name="settings_crosshair_subtitle">आफ्नो रिटिकल छान्नुहोस्। निशाना सूक्ष्म रूपमा मिलाउनुहोस्।</string>
+    <string name="settings_notifications">कल र सूचनाहरू</string>
+    <string name="settings_display">डिस्प्ले र जेस्चर</string>
+    <string name="settings_sidebar">साइडबार</string>
+    <string name="library_empty_title">खेलको लागि ठाउँ बनाउनुहोस्</string>
+    <string name="library_empty_summary">कार्यसम्पादन र इन-गेम नियन्त्रण व्यवस्थापन गर्न खेल थप्नुहोस्।</string>
+    <string name="library_hero_title">तयार हुनुहुन्छ भने सुरु गर्नुहोस्</string>
+    <string name="library_hero_summary">तपाईंका खेल र तिनका सेटिङ, सबै एउटै ठाउँमा।</string>
+    <string name="game_options_title">खेलका विकल्पहरू</string>
+    <string name="game_remove_title">खेल हटाउनुहोस्</string>
+    <string name="game_remove_message">के तपाईंको लाइब्रेरीबाट %1$s हटाउने हो?</string>
+    <string name="game_remove_action">हटाउनुहोस्</string>
+    <string name="game_launch_unavailable">यो गेम अहिले सुरु गर्न सकिँदैन।</string>
+    <string name="game_driver_default">"डिफल्ट"</string>
+    <string name="game_driver_native">"निवासी"</string>
+    <string name="app_picker_search">"एपहरू खोज्नुहोस्"</string>
+    <string name="app_picker_empty">देखाउन कुनै एप छैन</string>
+    <string name="app_picker_no_results">"कुनै पनि मिल्दो एप भेटिएन"</string>
+    <string name="app_picker_load_error">तपाईंका एपहरू लोड गर्न सकिएन</string>
+    <string name="action_retry">"फेरि प्रयास गर्नुहोस्"</string>
+    <string name="action_back">"पछाडि"</string>
+    <string name="search_clear">"खोजी सफा गर्नुहोस्"</string>
+    <string name="crosshair_preview">क्रसहेयर पूर्वावलोकन</string>
+    <string name="crosshair_appearance">"स्वरूप"</string>
+    <string name="crosshair_position">स्थिति</string>
+    <string name="settings_value_dp">%1$d dp</string>
+</resources>

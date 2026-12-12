@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_games">یارییەکان</string>
+    <string name="settings_tab_settings">ڕێکخستنەکان</string>
+    <string name="game_driver_default">بنەڕەتی</string>
+    <string name="game_driver_native">ڕەسەن (Native)</string>
+    <string name="app_picker_search">گەڕان لە بەرنامەکان</string>
+    <string name="app_picker_no_results">هیچ بەرنامەیەکی هاوشێوە نییە</string>
+    <string name="action_retry">دووبارە هەوڵ بدەرەوە</string>
+    <string name="action_back">گەڕانەوە</string>
+    <string name="search_clear">پاککردنەوەی گەڕان</string>
+    <string name="crosshair_appearance">ڕوکار</string>
+    <string name="crosshair_position">شوێن</string>
+</resources>

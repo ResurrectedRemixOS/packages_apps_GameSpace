@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Disattiva il tocco doppio per sospendere</string>
+    <string name="double_tap_to_sleep_summary">Disattiva il tocco doppio sulla barra di stato per sospendere durante il gioco</string>
+    <string name="incoming_call">Chiamata in arrivo…</string>
+    <string name="crosshair_settings_title">Mirino personalizzato</string>
+    <string name="crosshair_settings_summary">Mostra sullo schermo mirini personalizzati centrati</string>
+    <string name="tile_crosshair">Mirino</string>
+    <string name="crosshair_style_title">Stile mirino</string>
+    <string name="crosshair_style_entry">Stile %1$d</string>
+    <string name="crosshair_color_title">Colore mirino</string>
+    <string name="crosshair_color_green">"Verde"</string>
+    <string name="crosshair_color_red">"Rosso"</string>
+    <string name="crosshair_color_cyan">"Ciano"</string>
+    <string name="crosshair_color_yellow">"Giallo"</string>
+    <string name="crosshair_color_white">"Bianco"</string>
+    <string name="crosshair_color_blue">"Blu"</string>
+    <string name="crosshair_size_title">"Dimensioni"</string>
+    <string name="crosshair_opacity_title">Opacità</string>
+    <string name="crosshair_offset_x_title">Scostamento X</string>
+    <string name="crosshair_offset_y_title">Scostamento Y</string>
+    <string name="crosshair_reset_position_title">Ripristina posizione</string>
+    <string name="music_player_enabled_title">Controller musicale in gioco</string>
+    <string name="music_player_enabled_summary">Mostra i controlli di riproduzione multimediale globali nella barra laterale mobile</string>
+    <string name="no_music_playing">Nessuna musica in riproduzione</string>
+    <string name="tap_to_play">Tocca per iniziare la riproduzione</string>
+</resources>

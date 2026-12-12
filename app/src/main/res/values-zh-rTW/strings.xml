@@ -146,4 +146,28 @@
     <!-- Game auto-detect -->
     <string name="auto_game_detect_title">遊戲自動偵測</string>
     <string name="auto_game_detect_summary">自動新增開發者標記為遊戲的應用程式</string>
+    <string name="double_tap_to_sleep_title">停用雙擊喚醒螢幕</string>
+    <string name="double_tap_to_sleep_summary">遊戲中停用狀態列雙擊休眠</string>
+    <string name="incoming_call">來電…</string>
+    <string name="crosshair_settings_title">自定義準星</string>
+    <string name="crosshair_settings_summary">在螢幕中央顯示自定義瞄準準星疊加層</string>
+    <string name="tile_crosshair">準星</string>
+    <string name="crosshair_style_title">準星樣式</string>
+    <string name="crosshair_style_entry">樣式 %1$d</string>
+    <string name="crosshair_color_title">準星顏色</string>
+    <string name="crosshair_color_green">"綠色"</string>
+    <string name="crosshair_color_red">"紅色"</string>
+    <string name="crosshair_color_cyan">"青色"</string>
+    <string name="crosshair_color_yellow">"黃色"</string>
+    <string name="crosshair_color_white">"白色"</string>
+    <string name="crosshair_color_blue">"藍色"</string>
+    <string name="crosshair_size_title">"大小"</string>
+    <string name="crosshair_opacity_title">不透明度</string>
+    <string name="crosshair_offset_x_title">X 偏移</string>
+    <string name="crosshair_offset_y_title">Y 偏移</string>
+    <string name="crosshair_reset_position_title">重置位置</string>
+    <string name="music_player_enabled_title">遊戲內音樂控制器</string>
+    <string name="music_player_enabled_summary">在懸浮側邊欄中顯示全域性媒體播放控制元件</string>
+    <string name="no_music_playing">沒有正在播放的音樂</string>
+    <string name="tap_to_play">點按開始播放</string>
 </resources>

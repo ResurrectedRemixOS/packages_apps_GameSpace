@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="settings_tab_settings">تەڭشەكلەر</string>
+    <string name="game_driver_default">كۆڭۈلدىكى</string>
+    <string name="action_retry">قايتا سىنا</string>
+    <string name="action_back">قايت</string>
+    <string name="search_clear">ئىزدەشنى تازىلا</string>
+    <string name="crosshair_position">ئورنى</string>
+</resources>

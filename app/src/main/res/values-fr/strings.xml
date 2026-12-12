@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
+    <string name="double_tap_to_sleep_title">Désactiver la mise en veille par double appui</string>
+    <string name="double_tap_to_sleep_summary">Désactiver la mise en veille par double appui sur la barre d\'état pendant le jeu</string>
+    <string name="incoming_call">Appel entrant…</string>
+    <string name="crosshair_settings_title">Viseur personnalisé</string>
+    <string name="crosshair_settings_summary">Afficher des viseurs personnalisés centrés à l\'écran</string>
+    <string name="tile_crosshair">Viseur</string>
+    <string name="crosshair_style_title">Style de viseur</string>
+    <string name="crosshair_style_entry">Style %1$d</string>
+    <string name="crosshair_color_title">Couleur du viseur</string>
+    <string name="crosshair_color_green">"Vert"</string>
+    <string name="crosshair_color_red">"Rouge"</string>
+    <string name="crosshair_color_cyan">Cyan</string>
+    <string name="crosshair_color_yellow">"Jaune"</string>
+    <string name="crosshair_color_white">"Blanc"</string>
+    <string name="crosshair_color_blue">"Bleu"</string>
+    <string name="crosshair_size_title">"Taille"</string>
+    <string name="crosshair_opacity_title">Opacité</string>
+    <string name="crosshair_offset_x_title">Décalage X</string>
+    <string name="crosshair_offset_y_title">Décalage Y</string>
+    <string name="crosshair_reset_position_title">Réinitialiser la position</string>
+    <string name="music_player_enabled_title">Commande de musique en jeu</string>
+    <string name="music_player_enabled_summary">Afficher les commandes de lecture multimédia globales dans la barre latérale flottante</string>
+    <string name="no_music_playing">Aucune musique en cours</string>
+    <string name="tap_to_play">Appuyez pour lancer la lecture</string>
+</resources>
