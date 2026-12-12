@@ -32,7 +32,6 @@ import androidx.preference.PreferenceViewHolder
 import androidx.preference.SwitchPreferenceCompat
 
 import io.chaldeaprjkt.gamespace.R
-import io.chaldeaprjkt.gamespace.data.GameConfig
 import io.chaldeaprjkt.gamespace.data.SystemSettings
 import io.chaldeaprjkt.gamespace.data.UserGame
 import io.chaldeaprjkt.gamespace.settings.PerAppSettingsActivity
@@ -177,7 +176,7 @@ class AppListPreferences @JvmOverloads constructor(context: Context, attrs: Attr
             apps.add(UserGame(packageName))
         }
         systemSettings.userGames = apps
-        gameModeUtils.setIntervention(packageName, GameConfig.ModeBuilder.build())
+        gameModeUtils.ensureIntervention(packageName)
         updateAppList()
     }
 
@@ -190,7 +189,7 @@ class AppListPreferences @JvmOverloads constructor(context: Context, attrs: Attr
 
         apps.removeIf { it.packageName == packageName }
         systemSettings.userGames = apps
-        gameModeUtils.setIntervention(packageName, null)
+        gameModeUtils.clearIntervention(packageName)
         updateAppList()
     }
 

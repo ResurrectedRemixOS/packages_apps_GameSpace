@@ -27,7 +27,6 @@ import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import io.chaldeaprjkt.gamespace.R
 import io.chaldeaprjkt.gamespace.data.AppSettings
-import io.chaldeaprjkt.gamespace.data.GameConfig
 import io.chaldeaprjkt.gamespace.data.GameOptimizationManager
 import io.chaldeaprjkt.gamespace.data.SystemSettings
 import io.chaldeaprjkt.gamespace.data.UserGame
@@ -420,7 +419,7 @@ constructor(
         if (games.none { it.packageName == packageName }) {
             games.add(UserGame(packageName))
             systemSettings.userGames = games
-            gameModeUtils.setIntervention(packageName, GameConfig.ModeBuilder.build())
+            gameModeUtils.ensureIntervention(packageName)
         }
         loadRegisteredGames()
     }
@@ -439,7 +438,7 @@ constructor(
         gameModeUtils.setAngleDriverChoice(packageName, GameModeUtils.DRIVER_CHOICE_DEFAULT)
         systemSettings.userGames =
             systemSettings.userGames.filterNot { it.packageName == packageName }
-        gameModeUtils.setIntervention(packageName, null)
+        gameModeUtils.clearIntervention(packageName)
         loadRegisteredGames()
     }
 

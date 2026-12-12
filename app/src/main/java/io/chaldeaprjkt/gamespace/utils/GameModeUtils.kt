@@ -20,16 +20,21 @@ import android.content.Context
 import android.content.Intent
 import android.content.pm.ActivityInfo
 import android.content.pm.PackageManager
+import android.hardware.display.DisplayManager
 import android.os.IDeviceIdleController
 import android.os.RemoteException
 import android.os.ServiceManager
+import android.provider.DeviceConfig
 import android.provider.Settings
+import android.util.Log
+import android.view.Display
 import io.chaldeaprjkt.gamespace.R
 import io.chaldeaprjkt.gamespace.data.GameConfig
 import io.chaldeaprjkt.gamespace.data.GameConfig.Companion.asConfig
 import io.chaldeaprjkt.gamespace.data.SystemSettings
 import io.chaldeaprjkt.gamespace.data.UserGame
 import javax.inject.Inject
+import kotlin.math.roundToInt
 
 class GameModeUtils @Inject constructor(private val context: Context) {
 
@@ -44,16 +49,44 @@ class GameModeUtils @Inject constructor(private val context: Context) {
         manager = null
     }
 
-    fun setIntervention(packageName: String, modeData: List<GameConfig>? = null) {
-        // Separate key and value by ;; to identify them from
-        // com.android.server.app.GameManagerService for the device_config property.
-        // Example: com.libremobileos.game;;mode=2,downscaleFactor=0.7:mode=3,downscaleFactor=0.8
-        val configValue = "${packageName};;${modeData?.asConfig()}"
-        Settings.Secure.putString(
-                context.contentResolver,
-                "game_overlay",
-                configValue
-        )
+    fun ensureIntervention(packageName: String) {
+        try {
+            val config = GameConfig.ModeBuilder.build(ecoFrameRate()).asConfig()
+            val current =
+                DeviceConfig.getProperty(DeviceConfig.NAMESPACE_GAME_OVERLAY, packageName)
+            if (current.isNullOrEmpty() || (current != config && isOwnIntervention(current))) {
+                DeviceConfig.setProperty(
+                    DeviceConfig.NAMESPACE_GAME_OVERLAY, packageName, config, false
+                )
+            }
+        } catch (e: RuntimeException) {
+            Log.w(TAG, "Failed to set the intervention of $packageName", e)
+        }
+    }
+
+    fun clearIntervention(packageName: String) {
+        try {
+            val current =
+                DeviceConfig.getProperty(DeviceConfig.NAMESPACE_GAME_OVERLAY, packageName)
+            if (current != null && isOwnIntervention(current)) {
+                DeviceConfig.deleteProperty(DeviceConfig.NAMESPACE_GAME_OVERLAY, packageName)
+            }
+        } catch (e: RuntimeException) {
+            Log.w(TAG, "Failed to clear the intervention of $packageName", e)
+        }
+    }
+
+    private fun isOwnIntervention(config: String) =
+        config == GameConfig.ModeBuilder.build().asConfig() ||
+            config == GameConfig.ModeBuilder.build(ECO_FRAME_RATE).asConfig()
+
+    private fun ecoFrameRate(): Int {
+        val top = context.getSystemService(DisplayManager::class.java)
+            ?.getDisplay(Display.DEFAULT_DISPLAY)
+            ?.supportedModes
+            ?.maxOfOrNull { it.refreshRate }
+            ?: return 0
+        return if (top.roundToInt() > ECO_FRAME_RATE) ECO_FRAME_RATE else 0
     }
 
     fun setActiveGameMode(systemSettings: SystemSettings, mode: Int) {
@@ -147,6 +180,8 @@ class GameModeUtils @Inject constructor(private val context: Context) {
         )
 
     companion object {
+        private const val TAG = "GameModeUtils"
+        private const val ECO_FRAME_RATE = 60
         const val defaultPreferredMode = GameManager.GAME_MODE_STANDARD
         const val ACTION_ANGLE_FOR_ANDROID = "android.app.action.ANGLE_FOR_ANDROID"
         private const val DRIVER_SELECTION_PACKAGES = "angle_gl_driver_selection_pkgs"

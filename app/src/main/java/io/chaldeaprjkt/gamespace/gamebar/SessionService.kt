@@ -247,7 +247,8 @@ class SessionService : Hilt_SessionService() {
         val preferred = userGame?.mode ?: GameModeUtils.defaultPreferredMode
         
         gameModeUtils.activeGame = userGame
-        
+        gameModeUtils.ensureIntervention(app)
+
         val availableModes = gameManager.getAvailableGameModes(app)
         if (availableModes.contains(preferred)) {
             gameManager.setGameMode(app, preferred)
