@@ -12,10 +12,8 @@ import android.content.pm.ApplicationInfo
 import android.content.pm.PackageManager
 import android.database.ContentObserver
 import android.graphics.drawable.Drawable
-import android.os.Build
 import android.os.Handler
 import android.os.Looper
-import android.os.SystemProperties
 import android.os.UserHandle
 import android.provider.Settings
 import androidx.compose.runtime.getValue
@@ -123,8 +121,7 @@ constructor(
         private set
 
     val isBypassSupported =
-        Build.MANUFACTURER.equals("Google", ignoreCase = true) ||
-            SystemProperties.getBoolean("persist.sys.battery_bypass_supported", false)
+        Settings.Global.getInt(context.contentResolver, "rr_bypass_charge_supported", 0) == 1
 
     var autoGameDetect by mutableStateOf(systemSettings.autoGameDetect)
         private set
