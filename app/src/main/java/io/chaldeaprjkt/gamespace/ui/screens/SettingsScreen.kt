@@ -507,6 +507,12 @@ private fun OptionsPage(
                     viewModel.danmakuNotification,
                     viewModel::updateDanmakuNotification,
                 )
+                SettingsToggle(
+                    stringResource(R.string.notification_glow_title),
+                    stringResource(R.string.notification_glow_summary),
+                    viewModel.notificationGlow,
+                    viewModel::updateNotificationGlow,
+                )
             }
         }
         item(key = "display") {

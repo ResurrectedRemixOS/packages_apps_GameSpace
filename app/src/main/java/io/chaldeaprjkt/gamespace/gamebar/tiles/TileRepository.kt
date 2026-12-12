@@ -413,6 +413,7 @@ class TileRepository @Inject constructor(
                 setter = {
                     appSettings.danmakuNotification = it
                     systemSettings.headsup = !it
+                    if (it) systemSettings.gameGlow = false
                 }
             )
         )

@@ -102,6 +102,16 @@ class SystemSettings @Inject constructor(
             Settings.Global.putInt(resolver, "rr_game_refresh_active", value)
         }
 
+    var gameGlow
+        get() = Settings.System.getIntForUser(
+            resolver, "rr_game_glow", 0, UserHandle.USER_CURRENT
+        ) == 1
+        set(value) {
+            Settings.System.putIntForUser(
+                resolver, "rr_game_glow", if (value) 1 else 0, UserHandle.USER_CURRENT
+            )
+        }
+
     private fun getSystemString(name: String): String? =
         Settings.System.getStringForUser(resolver, name, UserHandle.USER_CURRENT)
 

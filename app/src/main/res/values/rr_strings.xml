@@ -14,4 +14,6 @@
     <string name="panel_refresh_rate_value">%1$d Hz</string>
     <string name="game_driver_summary">%1$s driver</string>
     <string name="icon_idle_opacity_summary">How visible the edge tab stays while you play</string>
+    <string name="notification_glow_title">Notification glow</string>
+    <string name="notification_glow_summary">Light up the screen edges for notifications while a game is active</string>
 </resources>

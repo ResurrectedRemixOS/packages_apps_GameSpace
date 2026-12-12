@@ -193,6 +193,11 @@ class SessionService : Hilt_SessionService() {
         currentPackage = packageName
         
         session.unregister()
+        if (settings.gameGlow && appSettings.danmakuNotification) {
+            appSettings.danmakuNotification = false
+            val danmakuTile = tileRepository.allAvailableTiles.find { it.id == "notification" } as? ToggleableTile
+            danmakuTile?.state?.value = false
+        }
         session.register(packageName)
         registerReceiver(
             screenReceiver,

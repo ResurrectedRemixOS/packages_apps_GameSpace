@@ -64,6 +64,9 @@ constructor(
     var danmakuNotification by mutableStateOf(appSettings.danmakuNotification)
         private set
 
+    var notificationGlow by mutableStateOf(systemSettings.gameGlow)
+        private set
+
     var callsMode by mutableIntStateOf(appSettings.callsMode)
         private set
 
@@ -174,6 +177,7 @@ constructor(
                 "bypass_charge_enabled",
                 "rr_game_profile_default",
                 "rr_game_overdrive_list",
+                "rr_game_glow",
             )
             .forEach {
                 context.contentResolver.registerContentObserver(
@@ -193,6 +197,7 @@ constructor(
     private fun refreshPreferences() {
         callOverlayEnabled = appSettings.callOverlayEnabled
         danmakuNotification = appSettings.danmakuNotification
+        notificationGlow = systemSettings.gameGlow
         callsMode = appSettings.callsMode
         ringerMode = appSettings.ringerMode
         noAutoBrightness = appSettings.noAutoBrightness
@@ -284,6 +289,13 @@ constructor(
     fun updateDanmakuNotification(enabled: Boolean) {
         danmakuNotification = enabled
         appSettings.danmakuNotification = enabled
+        if (enabled) updateNotificationGlow(false)
+    }
+
+    fun updateNotificationGlow(enabled: Boolean) {
+        notificationGlow = enabled
+        systemSettings.gameGlow = enabled
+        if (enabled) updateDanmakuNotification(false)
     }
 
     fun updateCallsMode(mode: Int) {
