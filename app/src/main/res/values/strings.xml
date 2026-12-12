@@ -89,6 +89,13 @@
     <string name="game_mode_balanced">Balanced</string>
     <string name="game_mode_performance">Performance</string>
     <string name="game_mode_battery">Battery</string>
+    <string name="game_profile_title">Profile</string>
+    <string name="game_profile_eco">Eco</string>
+    <string name="game_profile_balance">Balance</string>
+    <string name="game_profile_rise">Rise</string>
+    <string name="game_profile_overdrive">Overdrive</string>
+    <string name="game_profile_default">Default (%1$s)</string>
+    <string name="game_profile_cooling">Cooling</string>
 
     <!-- Game Panel -->
     <string name="save">Save</string>

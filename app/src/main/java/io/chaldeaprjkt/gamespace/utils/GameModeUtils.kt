@@ -24,6 +24,7 @@ import android.hardware.display.DisplayManager
 import android.os.IDeviceIdleController
 import android.os.RemoteException
 import android.os.ServiceManager
+import android.os.UserHandle
 import android.provider.DeviceConfig
 import android.provider.Settings
 import android.util.Log
@@ -31,6 +32,7 @@ import android.view.Display
 import io.chaldeaprjkt.gamespace.R
 import io.chaldeaprjkt.gamespace.data.GameConfig
 import io.chaldeaprjkt.gamespace.data.GameConfig.Companion.asConfig
+import io.chaldeaprjkt.gamespace.data.GameProfile
 import io.chaldeaprjkt.gamespace.data.SystemSettings
 import io.chaldeaprjkt.gamespace.data.UserGame
 import javax.inject.Inject
@@ -89,10 +91,87 @@ class GameModeUtils @Inject constructor(private val context: Context) {
         return if (top.roundToInt() > ECO_FRAME_RATE) ECO_FRAME_RATE else 0
     }
 
-    fun setActiveGameMode(systemSettings: SystemSettings, mode: Int) {
+    val isOverdriveSupported
+        get() = Settings.Global.getInt(context.contentResolver, KEY_OVERDRIVE_SUPPORTED, 0) == 1
+
+    val defaultProfile: GameProfile
+        get() {
+            val id = Settings.System.getIntForUser(
+                context.contentResolver, KEY_PROFILE_DEFAULT, GameProfile.Balance.id,
+                UserHandle.USER_CURRENT
+            )
+            return supported(GameProfile.values().firstOrNull { it.id == id } ?: GameProfile.Balance)
+        }
+
+    private var overdriveGames: Set<String>
+        get() = Settings.System.getStringForUser(
+            context.contentResolver, KEY_OVERDRIVE_LIST, UserHandle.USER_CURRENT
+        ).orEmpty().split(';').map { it.trim() }.filter { it.isNotEmpty() }.toSet()
+        set(games) {
+            Settings.System.putStringForUser(
+                context.contentResolver, KEY_OVERDRIVE_LIST, games.joinToString(";"),
+                UserHandle.USER_CURRENT
+            )
+        }
+
+    private fun supported(profile: GameProfile) =
+        if (profile == GameProfile.Overdrive && !isOverdriveSupported) GameProfile.Rise else profile
+
+    fun ownProfileOf(game: UserGame?): GameProfile? = when (game?.mode) {
+        GameManager.GAME_MODE_BATTERY -> GameProfile.Eco
+        GameManager.GAME_MODE_STANDARD -> GameProfile.Balance
+        GameManager.GAME_MODE_PERFORMANCE -> supported(
+            if (game.packageName in overdriveGames) GameProfile.Overdrive else GameProfile.Rise
+        )
+        else -> null
+    }
+
+    fun profileOf(game: UserGame?) = ownProfileOf(game) ?: defaultProfile
+
+    fun applyProfile(packageName: String, game: UserGame?) {
+        ensureIntervention(packageName)
+        setGameMode(packageName, profileOf(game).gameMode)
+    }
+
+    private fun setGameMode(packageName: String, mode: Int) {
+        try {
+            (manager ?: context.getSystemService(GameManager::class.java))
+                ?.setGameMode(packageName, mode)
+        } catch (e: RuntimeException) {
+            Log.w(TAG, "Failed to set the game mode of $packageName", e)
+        }
+    }
+
+    fun setProfileFor(
+        packageName: String,
+        systemSettings: SystemSettings,
+        profile: GameProfile?
+    ): UserGame {
+        val overdrive = overdriveGames
+        if (profile == GameProfile.Overdrive && packageName !in overdrive) {
+            overdriveGames = overdrive + packageName
+        }
+        val game = setGameModeFor(
+            packageName, systemSettings, profile?.gameMode ?: GameManager.GAME_MODE_UNSUPPORTED
+        )
+        if (profile != GameProfile.Overdrive && packageName in overdrive) {
+            overdriveGames = overdrive - packageName
+        }
+        applyProfile(packageName, game)
+        return game
+    }
+
+    fun clearProfile(packageName: String) {
+        setGameMode(packageName, GameManager.GAME_MODE_STANDARD)
+        val overdrive = overdriveGames
+        if (packageName in overdrive) {
+            overdriveGames = overdrive - packageName
+        }
+    }
+
+    fun setActiveProfile(systemSettings: SystemSettings, profile: GameProfile) {
         val packageName = activeGame?.packageName ?: return
-        manager?.setGameMode(packageName, mode)
-        activeGame = setGameModeFor(packageName, systemSettings, mode)
+        activeGame = setProfileFor(packageName, systemSettings, profile)
     }
 
     fun setGameModeFor(packageName: String, systemSettings: SystemSettings, mode: Int): UserGame {
@@ -182,6 +261,9 @@ class GameModeUtils @Inject constructor(private val context: Context) {
     companion object {
         private const val TAG = "GameModeUtils"
         private const val ECO_FRAME_RATE = 60
+        private const val KEY_PROFILE_DEFAULT = "rr_game_profile_default"
+        private const val KEY_OVERDRIVE_LIST = "rr_game_overdrive_list"
+        private const val KEY_OVERDRIVE_SUPPORTED = "rr_game_overdrive_supported"
         const val defaultPreferredMode = GameManager.GAME_MODE_STANDARD
         const val ACTION_ANGLE_FOR_ANDROID = "android.app.action.ANGLE_FOR_ANDROID"
         private const val DRIVER_SELECTION_PACKAGES = "angle_gl_driver_selection_pkgs"

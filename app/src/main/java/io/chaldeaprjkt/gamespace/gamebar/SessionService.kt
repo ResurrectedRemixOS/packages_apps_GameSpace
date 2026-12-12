@@ -244,15 +244,9 @@ class SessionService : Hilt_SessionService() {
 
     private fun applyGameModeConfig(app: String) {
         val userGame = settings.userGames.firstOrNull { it.packageName == app }
-        val preferred = userGame?.mode ?: GameModeUtils.defaultPreferredMode
-        
-        gameModeUtils.activeGame = userGame
-        gameModeUtils.ensureIntervention(app)
 
-        val availableModes = gameManager.getAvailableGameModes(app)
-        if (availableModes.contains(preferred)) {
-            gameManager.setGameMode(app, preferred)
-        }
+        gameModeUtils.activeGame = userGame
+        gameModeUtils.applyProfile(app, userGame)
     }
 
     override fun onDestroy() {

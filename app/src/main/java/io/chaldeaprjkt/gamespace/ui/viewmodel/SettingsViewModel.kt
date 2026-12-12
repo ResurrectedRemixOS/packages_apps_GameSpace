@@ -28,6 +28,7 @@ import dagger.hilt.android.qualifiers.ApplicationContext
 import io.chaldeaprjkt.gamespace.R
 import io.chaldeaprjkt.gamespace.data.AppSettings
 import io.chaldeaprjkt.gamespace.data.GameOptimizationManager
+import io.chaldeaprjkt.gamespace.data.GameProfile
 import io.chaldeaprjkt.gamespace.data.SystemSettings
 import io.chaldeaprjkt.gamespace.data.UserGame
 import io.chaldeaprjkt.gamespace.utils.GameModeUtils
@@ -41,7 +42,8 @@ data class RegisteredGame(
     val packageName: String,
     val label: String,
     val icon: Drawable?,
-    val mode: Int,
+    val profile: GameProfile,
+    val ownProfile: GameProfile?,
     val driver: String,
 )
 
@@ -122,6 +124,11 @@ constructor(
     val isBypassSupported =
         Settings.Global.getInt(context.contentResolver, "rr_bypass_charge_supported", 0) == 1
 
+    val isOverdriveSupported = gameModeUtils.isOverdriveSupported
+
+    var defaultProfile by mutableStateOf(gameModeUtils.defaultProfile)
+        private set
+
     var autoGameDetect by mutableStateOf(systemSettings.autoGameDetect)
         private set
 
@@ -161,7 +168,13 @@ constructor(
 
     init {
         appSettings.registerListener(preferenceListener)
-        listOf("gamespace_game_list", "gamespace_auto_game_detect", "bypass_charge_enabled")
+        listOf(
+                "gamespace_game_list",
+                "gamespace_auto_game_detect",
+                "bypass_charge_enabled",
+                "rr_game_profile_default",
+                "rr_game_overdrive_list",
+            )
             .forEach {
                 context.contentResolver.registerContentObserver(
                     Settings.System.getUriFor(it),
@@ -199,6 +212,7 @@ constructor(
         crosshairOffsetX = appSettings.crosshairOffsetX
         crosshairOffsetY = appSettings.crosshairOffsetY
         autoGameDetect = systemSettings.autoGameDetect
+        defaultProfile = gameModeUtils.defaultProfile
         lockGesture = appSettings.lockGesture
         memoryManagement = gameOptimization.isMemoryManagementEnabled
         cacheManagement = gameOptimization.isCacheManagementEnabled
@@ -346,7 +360,8 @@ constructor(
                                         game.packageName,
                                         info.loadLabel(pm).toString(),
                                         info.loadIcon(pm),
-                                        game.mode,
+                                        gameModeUtils.profileOf(game),
+                                        gameModeUtils.ownProfileOf(game),
                                         gameModeUtils.getAngleDriverChoice(game.packageName),
                                     )
                                 } catch (_: PackageManager.NameNotFoundException) {
@@ -436,6 +451,7 @@ constructor(
             }
         if (info?.category == ApplicationInfo.CATEGORY_GAME) updateDeniedList(packageName, true)
         gameModeUtils.setAngleDriverChoice(packageName, GameModeUtils.DRIVER_CHOICE_DEFAULT)
+        gameModeUtils.clearProfile(packageName)
         systemSettings.userGames =
             systemSettings.userGames.filterNot { it.packageName == packageName }
         gameModeUtils.clearIntervention(packageName)
@@ -461,8 +477,8 @@ constructor(
         message = null
     }
 
-    fun updateGameMode(packageName: String, mode: Int) {
-        gameModeUtils.setGameModeFor(packageName, systemSettings, mode)
+    fun updateGameProfile(packageName: String, profile: GameProfile?) {
+        gameModeUtils.setProfileFor(packageName, systemSettings, profile)
         loadRegisteredGames()
     }
 

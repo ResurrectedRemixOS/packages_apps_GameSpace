@@ -45,6 +45,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import io.chaldeaprjkt.gamespace.R
+import io.chaldeaprjkt.gamespace.data.GameProfile
 import io.chaldeaprjkt.gamespace.ui.components.*
 import io.chaldeaprjkt.gamespace.ui.theme.NeonCaps
 import io.chaldeaprjkt.gamespace.ui.theme.NeonText
@@ -281,7 +282,7 @@ private fun GamesPage(
                                 horizontalArrangement = Arrangement.spacedBy(6.dp),
                                 verticalAlignment = Alignment.CenterVertically,
                             ) {
-                                GameModeChip(game.mode)
+                                GameProfileChip(game.profile)
                                 Text(
                                     stringResource(
                                         R.string.game_driver_summary,
@@ -407,12 +408,12 @@ private fun LibraryHero(count: Int, onAdd: () -> Unit) {
 }
 
 @Composable
-private fun GameModeChip(mode: Int) {
-    val performance = mode == 2
+private fun GameProfileChip(profile: GameProfile) {
+    val performance = profile == GameProfile.Rise || profile == GameProfile.Overdrive
     val accent = neonColors().accent
     val scheme = MaterialTheme.colorScheme
     Text(
-        gameModeLabel(mode),
+        stringResource(profile.label),
         Modifier.border(
                 1.dp,
                 if (performance) accent.copy(alpha = 0.6f) else scheme.onSurface.copy(alpha = 0.14f),
@@ -623,16 +624,6 @@ private fun OptionsPage(
             }
     }
 }
-
-@Composable
-internal fun gameModeLabel(mode: Int): String =
-    stringResource(
-        when (mode) {
-            2 -> R.string.game_mode_performance
-            3 -> R.string.game_mode_battery
-            else -> R.string.game_mode_balanced
-        }
-    )
 
 @Composable
 private fun gameDriverLabel(choice: String): String =

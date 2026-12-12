@@ -30,6 +30,7 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import io.chaldeaprjkt.gamespace.R
+import io.chaldeaprjkt.gamespace.data.GameProfile
 import io.chaldeaprjkt.gamespace.ui.components.*
 import io.chaldeaprjkt.gamespace.ui.theme.neonColors
 import io.chaldeaprjkt.gamespace.ui.viewmodel.RegisteredGame
@@ -219,7 +220,17 @@ fun GameOptionsSheet(game: RegisteredGame, viewModel: SettingsViewModel, onDismi
             mutableStateOf(viewModel.getAngleDriverChoice(game.packageName))
         }
     val hasAngle = remember(game.packageName) { viewModel.angleFeatureAvailable }
-    val modes = listOf(1 to gameModeLabel(1), 2 to gameModeLabel(2), 3 to gameModeLabel(3))
+    val profiles: List<Pair<GameProfile?, String>> =
+        listOf<Pair<GameProfile?, String>>(
+            null to
+                stringResource(
+                    R.string.game_profile_default,
+                    stringResource(viewModel.defaultProfile.label),
+                )
+        ) +
+            GameProfile.values()
+                .filter { it != GameProfile.Overdrive || viewModel.isOverdriveSupported }
+                .map { it to stringResource(it.label) }
     val drivers =
         listOf(
             GameModeUtils.DRIVER_CHOICE_DEFAULT to stringResource(R.string.game_driver_default),
@@ -267,8 +278,8 @@ fun GameOptionsSheet(game: RegisteredGame, viewModel: SettingsViewModel, onDismi
             }
             SettingsGroup(stringResource(R.string.game_options_title)) {
                 SettingsAction(
-                    stringResource(R.string.per_app_mode_title),
-                    gameModeLabel(game.mode),
+                    stringResource(R.string.game_profile_title),
+                    profiles.firstOrNull { it.first == game.ownProfile }?.second,
                 ) {
                     modeDialog = true
                 }
@@ -295,10 +306,10 @@ fun GameOptionsSheet(game: RegisteredGame, viewModel: SettingsViewModel, onDismi
     }
     if (modeDialog) {
         SettingsChoiceDialog(
-            stringResource(R.string.per_app_mode_title),
-            modes,
-            game.mode,
-            { viewModel.updateGameMode(game.packageName, it) },
+            stringResource(R.string.game_profile_title),
+            profiles,
+            game.ownProfile,
+            { viewModel.updateGameProfile(game.packageName, it) },
         ) {
             modeDialog = false
         }

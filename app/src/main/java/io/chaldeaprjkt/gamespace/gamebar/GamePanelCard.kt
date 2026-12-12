@@ -24,7 +24,10 @@ import android.graphics.Point
 import android.graphics.Rect
 import android.graphics.drawable.*
 import android.net.Uri
+import android.database.ContentObserver
 import android.os.BatteryManager
+import android.os.Handler
+import android.os.Looper
 import android.os.UserHandle
 import android.provider.Settings
 import android.util.Log
@@ -47,8 +50,10 @@ import androidx.compose.foundation.shape.*
 import androidx.compose.material3.*
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.filled.AcUnit
 import androidx.compose.material.icons.filled.ElectricBolt
 import androidx.compose.material.icons.filled.EnergySavingsLeaf
+import androidx.compose.material.icons.filled.RocketLaunch
 import androidx.compose.material.icons.filled.SportsEsports
 import androidx.compose.material.icons.rounded.Add
 import androidx.compose.material.icons.rounded.Remove
@@ -78,6 +83,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.input.pointer.*
 import io.chaldeaprjkt.gamespace.R
 import io.chaldeaprjkt.gamespace.data.AppSettings
+import io.chaldeaprjkt.gamespace.data.GameProfile
 import io.chaldeaprjkt.gamespace.data.SystemSettings
 import io.chaldeaprjkt.gamespace.gamebar.brightness.*
 import io.chaldeaprjkt.gamespace.gamebar.fps.*
@@ -125,10 +131,10 @@ fun GamePanelCard(
     val context = LocalContext.current
     val colors = neonColors()
 
-    val initialMode = remember {
-        fromSystemGameMode(gameModeUtils.activeGame?.mode ?: GameManager.GAME_MODE_STANDARD)
+    val overdriveSupported = remember { gameModeUtils.isOverdriveSupported }
+    var selectedMode by remember {
+        mutableStateOf(gameModeUtils.profileOf(gameModeUtils.activeGame))
     }
-    var selectedMode by remember { mutableStateOf(initialMode) }
     val gameLabel = remember {
         val packageName = appSettings.activeGamePackage ?: gameModeUtils.activeGame?.packageName
         packageName?.let {
@@ -169,9 +175,10 @@ fun GamePanelCard(
             apps = apps,
             gameLabel = gameLabel,
             selectedMode = selectedMode,
+            overdriveSupported = overdriveSupported,
             onModeChange = { mode ->
                 selectedMode = mode
-                gameModeUtils.setActiveGameMode(systemSettings, mode.toSystemGameMode())
+                gameModeUtils.setActiveProfile(systemSettings, mode)
             },
             interactor = interactor,
             fpsInteractor = fpsInteractor,
@@ -190,8 +197,9 @@ fun GamePanelContent(
     musicController: MusicController,
     apps: List<AppInfo>,
     gameLabel: String,
-    selectedMode: GameMode,
-    onModeChange: (GameMode) -> Unit,
+    selectedMode: GameProfile,
+    overdriveSupported: Boolean,
+    onModeChange: (GameProfile) -> Unit,
     interactor: BrightnessInteractor,
     fpsInteractor: FpsInteractor,
     time: String,
@@ -243,6 +251,7 @@ fun GamePanelContent(
 
                 GameModeSelector(
                     selectedMode = selectedMode,
+                    overdriveSupported = overdriveSupported,
                     onModeSelected = onModeChange
                 )
 
@@ -319,7 +328,7 @@ fun GamePanelContent(
 fun PanelContent(
     interactor: BrightnessInteractor,
     tileRepository: TileRepository,
-    currentMode: GameMode,
+    currentMode: GameProfile,
     onEditClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -1353,11 +1362,13 @@ fun FpsGraph(
 
 @Composable
 fun GameModeSelector(
-    selectedMode: GameMode,
-    onModeSelected: (GameMode) -> Unit
+    selectedMode: GameProfile,
+    overdriveSupported: Boolean,
+    onModeSelected: (GameProfile) -> Unit
 ) {
     val colors = neonColors()
-    val modes = listOf(GameMode.PowerSave, GameMode.Balanced, GameMode.Performance)
+    val modes = GameProfile.values().filter { it != GameProfile.Overdrive || overdriveSupported }
+    val cooling = if (overdriveSupported) rememberOverdriveCooling() else false
     val haptic = LocalHapticFeedback.current
     val shape = RoundedCornerShape(18.dp)
 
@@ -1368,6 +1379,7 @@ fun GameModeSelector(
     ) {
         modes.forEach { mode ->
             val isSelected = mode == selectedMode
+            val isCooling = cooling && mode == GameProfile.Overdrive
 
             Column(
                 modifier = Modifier
@@ -1394,7 +1406,7 @@ fun GameModeSelector(
                 verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically)
             ) {
                 Icon(
-                    imageVector = mode.icon,
+                    imageVector = if (isCooling) Icons.Filled.AcUnit else mode.icon,
                     contentDescription = null,
                     tint = if (isSelected) colors.bright else NeonLabel,
                     modifier = Modifier
@@ -1402,7 +1414,9 @@ fun GameModeSelector(
                         .then(if (isSelected) Modifier.neonHalo(colors.accent) else Modifier)
                 )
                 Text(
-                    text = mode.displayName,
+                    text = stringResource(
+                        if (isCooling) R.string.game_profile_cooling else mode.label
+                    ),
                     color = if (isSelected) Color.White else NeonLabel,
                     fontFamily = Poppins,
                     fontWeight = FontWeight.SemiBold,
@@ -1601,22 +1615,31 @@ private fun getPercentage(value: Double, min: Float, max: Float): Double {
     return ((value - min) / (max - min)).coerceIn(0.0, 1.0)
 }
 
-enum class GameMode(val displayName: String, val icon: ImageVector) {
-    Balanced("Balanced", Icons.Filled.SportsEsports),
-    PowerSave("Power Save", Icons.Filled.EnergySavingsLeaf),
-    Performance("Performance", Icons.Filled.ElectricBolt)
-}
+private val GameProfile.icon: ImageVector
+    get() = when (this) {
+        GameProfile.Eco -> Icons.Filled.EnergySavingsLeaf
+        GameProfile.Balance -> Icons.Filled.SportsEsports
+        GameProfile.Rise -> Icons.Filled.ElectricBolt
+        GameProfile.Overdrive -> Icons.Filled.RocketLaunch
+    }
 
-fun GameMode.toSystemGameMode(): Int = when (this) {
-    GameMode.Balanced -> GameManager.GAME_MODE_STANDARD
-    GameMode.PowerSave -> GameManager.GAME_MODE_BATTERY
-    GameMode.Performance -> GameManager.GAME_MODE_PERFORMANCE
-}
-
-fun fromSystemGameMode(value: Int): GameMode = when (value) {
-    GameManager.GAME_MODE_PERFORMANCE -> GameMode.Performance
-    GameManager.GAME_MODE_BATTERY -> GameMode.PowerSave
-    else -> GameMode.Balanced
+@Composable
+private fun rememberOverdriveCooling(): Boolean {
+    val resolver = LocalContext.current.contentResolver
+    var cooling by remember { mutableStateOf(false) }
+    DisposableEffect(resolver) {
+        val observer = object : ContentObserver(Handler(Looper.getMainLooper())) {
+            override fun onChange(selfChange: Boolean) {
+                cooling = Settings.Global.getInt(resolver, "rr_game_profile_throttled", 0) == 1
+            }
+        }
+        resolver.registerContentObserver(
+            Settings.Global.getUriFor("rr_game_profile_throttled"), false, observer
+        )
+        cooling = Settings.Global.getInt(resolver, "rr_game_profile_throttled", 0) == 1
+        onDispose { resolver.unregisterContentObserver(observer) }
+    }
+    return cooling
 }
 
 data class AppInfo(
