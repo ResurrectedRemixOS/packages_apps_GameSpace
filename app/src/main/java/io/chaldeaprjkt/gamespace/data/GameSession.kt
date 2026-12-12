@@ -17,9 +17,11 @@
  */
 package io.chaldeaprjkt.gamespace.data
 
+import android.app.ActivityManager
 import android.content.Context
 import android.hardware.display.DisplayManager
 import android.media.AudioManager
+import android.os.UserHandle
 import android.view.Display
 import com.google.gson.Gson
 import javax.inject.Inject
@@ -130,7 +132,9 @@ class GameSession @Inject constructor(
 
     fun pauseRefreshRate() = releaseRefreshRate()
 
-    fun resumeRefreshRate() = holdRefreshRate()
+    fun resumeRefreshRate() {
+        if (ActivityManager.getCurrentUser() == UserHandle.myUserId()) holdRefreshRate()
+    }
 
     private fun refreshModes(): Map<Int, Float> {
         val display = displayManager?.getDisplay(Display.DEFAULT_DISPLAY) ?: return emptyMap()

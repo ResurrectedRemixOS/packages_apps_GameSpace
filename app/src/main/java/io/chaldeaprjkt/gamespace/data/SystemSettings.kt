@@ -113,16 +113,16 @@ class SystemSettings @Inject constructor(
         }
 
     private fun getSystemString(name: String): String? =
-        Settings.System.getStringForUser(resolver, name, UserHandle.USER_CURRENT)
+        Settings.System.getStringForUser(resolver, name, UserHandle.myUserId())
 
     private fun putSystemString(name: String, value: String?) {
         if (value != null) {
-            Settings.System.putStringForUser(resolver, name, value, UserHandle.USER_CURRENT)
+            Settings.System.putStringForUser(resolver, name, value, UserHandle.myUserId())
         } else {
             resolver.call(
                 Settings.System.CONTENT_URI, Settings.CALL_METHOD_DELETE_SYSTEM, name,
                 Bundle().apply {
-                    putInt(Settings.CALL_METHOD_USER_KEY, UserHandle.USER_CURRENT)
+                    putInt(Settings.CALL_METHOD_USER_KEY, UserHandle.myUserId())
                 }
             )
         }
