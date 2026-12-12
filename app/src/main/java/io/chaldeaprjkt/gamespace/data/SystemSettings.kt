@@ -18,6 +18,7 @@ package io.chaldeaprjkt.gamespace.data
 
 import android.annotation.SuppressLint
 import android.content.Context
+import android.os.Bundle
 import android.os.PowerManager
 import android.os.UserHandle
 import android.provider.Settings
@@ -81,6 +82,41 @@ class SystemSettings @Inject constructor(
                 if (value) 1 else 0, UserHandle.USER_CURRENT
             )
         }
+
+    var peakRefreshRate: String?
+        get() = getSystemString(Settings.System.PEAK_REFRESH_RATE)
+        set(value) = putSystemString(Settings.System.PEAK_REFRESH_RATE, value)
+
+    var minRefreshRate: String?
+        get() = getSystemString(Settings.System.MIN_REFRESH_RATE)
+        set(value) = putSystemString(Settings.System.MIN_REFRESH_RATE, value)
+
+    val gameRefreshDefault
+        get() = Settings.System.getIntForUser(
+            resolver, "rr_game_refresh_default", 0, UserHandle.USER_CURRENT
+        )
+
+    var gameRefreshActive
+        get() = Settings.Global.getInt(resolver, "rr_game_refresh_active", 0)
+        set(value) {
+            Settings.Global.putInt(resolver, "rr_game_refresh_active", value)
+        }
+
+    private fun getSystemString(name: String): String? =
+        Settings.System.getStringForUser(resolver, name, UserHandle.USER_CURRENT)
+
+    private fun putSystemString(name: String, value: String?) {
+        if (value != null) {
+            Settings.System.putStringForUser(resolver, name, value, UserHandle.USER_CURRENT)
+        } else {
+            resolver.call(
+                Settings.System.CONTENT_URI, Settings.CALL_METHOD_DELETE_SYSTEM, name,
+                Bundle().apply {
+                    putInt(Settings.CALL_METHOD_USER_KEY, UserHandle.USER_CURRENT)
+                }
+            )
+        }
+    }
 
     var stayAwake: Boolean
         get() = wakelock.isHeld

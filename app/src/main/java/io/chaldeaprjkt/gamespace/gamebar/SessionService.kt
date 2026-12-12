@@ -21,8 +21,10 @@ import android.annotation.SuppressLint
 import android.app.GameManager
 import android.app.NotificationManager
 import android.app.Service
+import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import android.content.IntentFilter
 import android.content.res.Configuration
 import android.os.Handler
 import android.os.IBinder
@@ -100,6 +102,16 @@ class SessionService : Hilt_SessionService() {
         }
     }
 
+    private var screenReceiverRegistered = false
+    private val screenReceiver = object : BroadcastReceiver() {
+        override fun onReceive(context: Context?, intent: Intent?) {
+            when (intent?.action) {
+                Intent.ACTION_SCREEN_OFF -> session.pauseRefreshRate()
+                Intent.ACTION_SCREEN_ON -> session.resumeRefreshRate()
+            }
+        }
+    }
+
     private var dndEnabledByUs = false
     private var previousDndFilter = NotificationManager.INTERRUPTION_FILTER_ALL
 
@@ -144,6 +156,7 @@ class SessionService : Hilt_SessionService() {
             platform = platform,
             mapperController = mapperController,
             musicController = musicController,
+            session = session,
         )
         sidebar.onCreate()
     }
@@ -181,7 +194,13 @@ class SessionService : Hilt_SessionService() {
         
         session.unregister()
         session.register(packageName)
-        
+        registerReceiver(
+            screenReceiver,
+            IntentFilter(Intent.ACTION_SCREEN_OFF).apply { addAction(Intent.ACTION_SCREEN_ON) },
+            Context.RECEIVER_NOT_EXPORTED
+        )
+        screenReceiverRegistered = true
+
         applyGameModeConfig(packageName)
         
         applyAutoDnd()
@@ -215,6 +234,10 @@ class SessionService : Hilt_SessionService() {
         musicController.unregister()
 
         sidebar.onGameLeave()
+        if (screenReceiverRegistered) {
+            unregisterReceiver(screenReceiver)
+            screenReceiverRegistered = false
+        }
         session.unregister()
         callListener.destroy()
         fpsInteractor.dispose()

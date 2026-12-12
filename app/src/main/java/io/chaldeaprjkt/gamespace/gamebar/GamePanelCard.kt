@@ -25,12 +25,14 @@ import android.graphics.Rect
 import android.graphics.drawable.*
 import android.net.Uri
 import android.database.ContentObserver
+import android.hardware.display.DisplayManager
 import android.os.BatteryManager
 import android.os.Handler
 import android.os.Looper
 import android.os.UserHandle
 import android.provider.Settings
 import android.util.Log
+import android.view.Display
 import android.view.WindowManager
 import android.widget.Toast
 import com.android.settingslib.display.BrightnessUtils.*
@@ -84,6 +86,7 @@ import androidx.compose.ui.input.pointer.*
 import io.chaldeaprjkt.gamespace.R
 import io.chaldeaprjkt.gamespace.data.AppSettings
 import io.chaldeaprjkt.gamespace.data.GameProfile
+import io.chaldeaprjkt.gamespace.data.GameSession
 import io.chaldeaprjkt.gamespace.data.SystemSettings
 import io.chaldeaprjkt.gamespace.gamebar.brightness.*
 import io.chaldeaprjkt.gamespace.gamebar.fps.*
@@ -122,6 +125,7 @@ fun GamePanelCard(
     apps: List<AppInfo>,
     gameModeUtils: GameModeUtils,
     systemSettings: SystemSettings,
+    session: GameSession,
     tileRepository: TileRepository,
     panelWidth: Dp,
     twoColumns: Boolean,
@@ -135,6 +139,8 @@ fun GamePanelCard(
     var selectedMode by remember {
         mutableStateOf(gameModeUtils.profileOf(gameModeUtils.activeGame))
     }
+    val refreshRates = remember { session.refreshRates }
+    var selectedRefreshRate by remember { mutableIntStateOf(session.refreshRate) }
     val gameLabel = remember {
         val packageName = appSettings.activeGamePackage ?: gameModeUtils.activeGame?.packageName
         packageName?.let {
@@ -180,6 +186,12 @@ fun GamePanelCard(
                 selectedMode = mode
                 gameModeUtils.setActiveProfile(systemSettings, mode)
             },
+            refreshRates = refreshRates,
+            selectedRefreshRate = selectedRefreshRate,
+            onRefreshRateChange = { rate ->
+                selectedRefreshRate = rate
+                session.setRefreshRate(rate)
+            },
             interactor = interactor,
             fpsInteractor = fpsInteractor,
             time = time,
@@ -200,6 +212,9 @@ fun GamePanelContent(
     selectedMode: GameProfile,
     overdriveSupported: Boolean,
     onModeChange: (GameProfile) -> Unit,
+    refreshRates: List<Int>,
+    selectedRefreshRate: Int,
+    onRefreshRateChange: (Int) -> Unit,
     interactor: BrightnessInteractor,
     fpsInteractor: FpsInteractor,
     time: String,
@@ -254,6 +269,14 @@ fun GamePanelContent(
                     overdriveSupported = overdriveSupported,
                     onModeSelected = onModeChange
                 )
+
+                if (refreshRates.size > 1) {
+                    RefreshRateSelector(
+                        rates = refreshRates,
+                        selectedRate = selectedRefreshRate,
+                        onRateSelected = onRefreshRateChange
+                    )
+                }
 
                 if (tileRepository.isMusicPlayerVisible.value) {
                     MusicPlayerCard(musicController = musicController)
@@ -1429,6 +1452,126 @@ fun GameModeSelector(
             }
         }
     }
+}
+
+@Composable
+fun RefreshRateSelector(
+    rates: List<Int>,
+    selectedRate: Int,
+    onRateSelected: (Int) -> Unit
+) {
+    val colors = neonColors()
+    val haptic = LocalHapticFeedback.current
+    val shape = RoundedCornerShape(12.dp)
+    val choices = listOf(0) + rates
+    val scrolls = choices.size > 6
+    val currentRate = rememberDisplayRefreshRate()
+
+    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 2.dp),
+            horizontalArrangement = Arrangement.SpaceBetween,
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            NeonCaps(
+                stringResource(R.string.panel_refresh_rate).uppercase(Locale.getDefault()),
+                NeonLabel
+            )
+            if (currentRate > 0) {
+                Text(
+                    text = stringResource(R.string.panel_refresh_rate_value, currentRate),
+                    color = Color.White,
+                    fontFamily = Poppins,
+                    fontWeight = FontWeight.SemiBold,
+                    fontSize = 10.sp,
+                    lineHeight = 10.sp,
+                    maxLines = 1,
+                    style = Tight
+                )
+            }
+        }
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .then(if (scrolls) Modifier.horizontalScroll(rememberScrollState()) else Modifier),
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            choices.forEach { rate ->
+                val isSelected = rate == selectedRate
+
+                Box(
+                    modifier = (if (scrolls) Modifier.widthIn(min = 44.dp) else Modifier.weight(1f))
+                        .height(32.dp)
+                        .clip(shape)
+                        .then(
+                            if (isSelected) Modifier.neonFill(colors.accent, 0.38f, 0.12f, reach = 0.63f)
+                            else Modifier.background(Color.White.copy(alpha = 0.05f))
+                        )
+                        .border(
+                            1.dp,
+                            if (isSelected) colors.accent.copy(alpha = 0.6f) else Color.White.copy(alpha = 0.07f),
+                            shape
+                        )
+                        .clickable {
+                            if (!isSelected) {
+                                onRateSelected(rate)
+                                haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                            }
+                        }
+                        .padding(horizontal = 8.dp),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text(
+                        text = if (rate == 0) stringResource(R.string.panel_refresh_rate_auto)
+                        else rate.toString(),
+                        color = if (isSelected) Color.White else NeonLabel,
+                        fontFamily = Poppins,
+                        fontWeight = FontWeight.SemiBold,
+                        fontSize = 10.sp,
+                        lineHeight = 10.sp,
+                        maxLines = 1,
+                        softWrap = false,
+                        style = Tight
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun rememberDisplayRefreshRate(): Int {
+    val context = LocalContext.current
+    var rate by remember { mutableIntStateOf(0) }
+    DisposableEffect(context) {
+        val displayManager = context.getSystemService(DisplayManager::class.java)
+        val read = {
+            displayManager?.getDisplay(Display.DEFAULT_DISPLAY)?.refreshRate?.roundToInt() ?: 0
+        }
+        val listener = object : DisplayManager.DisplayListener {
+            override fun onDisplayAdded(displayId: Int) {}
+
+            override fun onDisplayRemoved(displayId: Int) {}
+
+            override fun onDisplayChanged(displayId: Int) {
+                if (displayId == Display.DEFAULT_DISPLAY) {
+                    rate = read()
+                }
+            }
+        }
+        displayManager?.registerDisplayListener(
+            listener,
+            Handler(Looper.getMainLooper()),
+            DisplayManager.EVENT_TYPE_DISPLAY_CHANGED or
+                DisplayManager.EVENT_TYPE_DISPLAY_REFRESH_RATE
+        )
+        rate = read()
+        onDispose { displayManager?.unregisterDisplayListener(listener) }
+    }
+    return rate
 }
 
 @Composable

@@ -155,6 +155,11 @@ class AppSettings @Inject constructor(private val context: Context) {
         get() = db.getBoolean(KEY_MUSIC_PLAYER_ENABLED, false)
         set(value) = db.edit().putBoolean(KEY_MUSIC_PLAYER_ENABLED, value).apply()
 
+    fun getRefreshRate(packageName: String) = db.getInt("${packageName}_$KEY_REFRESH_RATE", -1)
+
+    fun setRefreshRate(packageName: String, rate: Int) =
+        db.edit().putInt("${packageName}_$KEY_REFRESH_RATE", rate).apply()
+
     companion object {
         const val KEY_AUTO_BRIGHTNESS_DISABLE = "gamespace_auto_brightness_disabled"
         const val KEY_3SCREENSHOT_DISABLE = "gamespace_tfgesture_disabled"
@@ -181,5 +186,6 @@ class AppSettings @Inject constructor(private val context: Context) {
         const val KEY_CROSSHAIR_OFFSET_X = "gamespace_crosshair_offset_x"
         const val KEY_CROSSHAIR_OFFSET_Y = "gamespace_crosshair_offset_y"
         const val KEY_MUSIC_PLAYER_ENABLED = "gamespace_music_player_enabled"
+        const val KEY_REFRESH_RATE = "gamespace_refresh_rate"
     }
 }

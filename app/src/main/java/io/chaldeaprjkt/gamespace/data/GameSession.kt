@@ -18,9 +18,12 @@
 package io.chaldeaprjkt.gamespace.data
 
 import android.content.Context
+import android.hardware.display.DisplayManager
 import android.media.AudioManager
+import android.view.Display
 import com.google.gson.Gson
 import javax.inject.Inject
+import kotlin.math.roundToInt
 
 class GameSession @Inject constructor(
     private val context: Context,
@@ -31,6 +34,7 @@ class GameSession @Inject constructor(
 
     private val db by lazy { context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE) }
     private val audioManager by lazy { context.getSystemService(Context.AUDIO_SERVICE) as AudioManager }
+    private val displayManager by lazy { context.getSystemService(DisplayManager::class.java) }
 
     private var state
         get() = db.getString(KEY_SAVED_SESSION, "")
@@ -52,7 +56,14 @@ class GameSession @Inject constructor(
             } ?: "")
             .apply()
 
+    val refreshRates: List<Int>
+        get() = refreshModes().keys.sorted().takeIf { it.size > 1 } ?: emptyList()
+
+    val refreshRate
+        get() = state?.refreshRate ?: 0
+
     fun register(sessionName: String) {
+        releaseRefreshRate()
         if (state?.packageName != sessionName) unregister()
 
         state = SessionState(
@@ -63,6 +74,7 @@ class GameSession @Inject constructor(
             ringerMode = audioManager.ringerModeInternal,
             doubleTapToSleep =
                 if (appSettings.noDoubleTapToSleep) systemSettings.doubleTapToSleep else null,
+            refreshRate = chosenRefreshRate(sessionName),
         )
         if (appSettings.noAutoBrightness) {
             systemSettings.autoBrightness = false
@@ -82,9 +94,11 @@ class GameSession @Inject constructor(
         if (appSettings.stayAwake) {
             systemSettings.stayAwake = true
         }
+        holdRefreshRate()
     }
 
     fun unregister() {
+        releaseRefreshRate()
         val orig = state?.copy() ?: return
         if (appSettings.noAutoBrightness) {
             orig.autoBrightness?.let { systemSettings.autoBrightness = it }
@@ -105,6 +119,83 @@ class GameSession @Inject constructor(
 
     fun finalize() {
         unregister()
+    }
+
+    fun setRefreshRate(rate: Int) {
+        val current = state ?: return
+        appSettings.setRefreshRate(current.packageName, rate)
+        state = current.copy(refreshRate = if (rate in refreshRates) rate else 0)
+        holdRefreshRate()
+    }
+
+    fun pauseRefreshRate() = releaseRefreshRate()
+
+    fun resumeRefreshRate() = holdRefreshRate()
+
+    private fun refreshModes(): Map<Int, Float> {
+        val display = displayManager?.getDisplay(Display.DEFAULT_DISPLAY) ?: return emptyMap()
+        val current = display.mode
+        return display.supportedModes
+            .filter {
+                it.physicalWidth == current.physicalWidth &&
+                    it.physicalHeight == current.physicalHeight
+            }
+            .groupBy({ it.refreshRate.roundToInt() }, { it.refreshRate })
+            .mapValues { it.value.max() }
+    }
+
+    private fun chosenRefreshRate(packageName: String): Int {
+        val own = appSettings.getRefreshRate(packageName)
+        val rate = if (own >= 0) own else systemSettings.gameRefreshDefault
+        return if (rate in refreshRates) rate else 0
+    }
+
+    private fun holdRefreshRate() {
+        val current = state ?: return
+        val value = refreshModes()[current.refreshRate]
+        if (current.refreshRate <= 0 || value == null) {
+            releaseRefreshRate()
+            return
+        }
+        val held = current.heldRefreshRate > 0f
+        val next = current.copy(
+            heldRefreshRate = value,
+            peakRefreshRate = if (held) current.peakRefreshRate else systemSettings.peakRefreshRate,
+            minRefreshRate = if (held) current.minRefreshRate else systemSettings.minRefreshRate,
+        )
+        val saved = try {
+            gson.toJson(next)
+        } catch (e: RuntimeException) {
+            return
+        }
+        if (!db.edit().putString(KEY_SAVED_SESSION, saved).commit()) {
+            state = current
+            return
+        }
+        systemSettings.gameRefreshActive = current.refreshRate
+        systemSettings.minRefreshRate = value.toString()
+        systemSettings.peakRefreshRate = value.toString()
+    }
+
+    private fun releaseRefreshRate() {
+        val current = state
+        val held = current?.heldRefreshRate ?: 0f
+        if (current != null && held > 0f) {
+            if (systemSettings.minRefreshRate?.toFloatOrNull() == held) {
+                systemSettings.minRefreshRate = current.minRefreshRate
+            }
+            if (systemSettings.peakRefreshRate?.toFloatOrNull() == held) {
+                systemSettings.peakRefreshRate = current.peakRefreshRate
+            }
+            state = current.copy(
+                heldRefreshRate = 0f,
+                peakRefreshRate = null,
+                minRefreshRate = null,
+            )
+        }
+        if (systemSettings.gameRefreshActive != 0) {
+            systemSettings.gameRefreshActive = 0
+        }
     }
 
     companion object {

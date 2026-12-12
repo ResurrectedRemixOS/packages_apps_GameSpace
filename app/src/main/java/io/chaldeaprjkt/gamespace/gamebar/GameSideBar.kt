@@ -58,6 +58,7 @@ import com.android.axion.platform.AxPlatformClient
 import io.chaldeaprjkt.gamespace.BuildFlags
 import io.chaldeaprjkt.gamespace.R
 import io.chaldeaprjkt.gamespace.data.AppSettings
+import io.chaldeaprjkt.gamespace.data.GameSession
 import io.chaldeaprjkt.gamespace.data.SystemSettings
 import io.chaldeaprjkt.gamespace.gamebar.brightness.*
 import io.chaldeaprjkt.gamespace.gamebar.fps.*
@@ -82,6 +83,7 @@ class GameSidebar(
     private val platform: AxPlatformClient,
     private val mapperController: MapperController,
     private val musicController: MusicController,
+    private val session: GameSession,
 ) {
     private val gameBarLayoutParam = createGameBarLayoutParam()
     private val panelLayoutParam = createPanelLayoutParam()
@@ -476,6 +478,7 @@ class GameSidebar(
                     apps = apps,
                     gameModeUtils = gameModeUtils,
                     systemSettings = settings,
+                    session = session,
                     tileRepository = tileRepository,
                     panelWidth = panelWidth,
                     twoColumns = landscape,

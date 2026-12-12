@@ -27,4 +27,8 @@ data class SessionState(
     var threeScreenshot: Int = 0,
     var ringerMode: Int = AudioManager.RINGER_MODE_NORMAL,
     var doubleTapToSleep: Boolean? = null,
+    var refreshRate: Int = 0,
+    var heldRefreshRate: Float = 0f,
+    var peakRefreshRate: String? = null,
+    var minRefreshRate: String? = null,
 )
